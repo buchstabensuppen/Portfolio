@@ -7,7 +7,7 @@
     [["img", "4:5"], ["img", "4:5"], ["gif", "16:9"], ["img", "3:2"], ["film", "4:5"], ["img", "16:9"], ["img", "1:1"], ["img", "3:2"]]
   ];
   const STK = [["dots", 1.0], ["100", 2.699], ["arrows", 1.04], ["coffee-time", 2.377], ["end-with-magic", 1.222], ["feedback-please", 2.745], ["happy-face", .639], ["hashtag", 1.208], ["high-five", .847], ["hive-mind", 1.451], ["recap", 3.386], ["lets-do-it", 1.528], ["yesss", 3.556], ["lets-start", 1.794], ["lets-talk", 1.574], ["newbie", 4.254], ["question", .762], ["sad-face", .665]];
-  const F = {"pile": ["pile.jpg", 1600, 996, null], "flag": ["flag.jpg", 1600, 995, null], "scarf": ["scarf.jpg", 1600, 900, null], "cardstill": ["cardstill.jpg", 900, 1366, null], "values1": ["values1.jpg", 563, 1000, null], "values2": ["values2.jpg", 563, 1000, null], "values3": ["values3.jpg", 563, 1000, null], "values4": ["values4.jpg", 372, 1000, null], "tip1": ["tip1.jpg", 900, 900, null], "tip2": ["tip2.jpg", 900, 900, null], "tip3": ["tip3.jpg", 900, 900, null], "slogan1": ["slogan1.jpg", 1920, 1080, null], "slogan2": ["slogan2.jpg", 1920, 1080, null], "stickers": ["stickers.jpg", 1282, 1185, null], "icons-grid": ["icons-grid.jpg", 1920, 1284, null], "book": ["book.jpg", 1000, 1000, null], "poster": ["poster.jpg", 884, 1000, null], "social1": ["social1.jpg", 1920, 750, null], "stickerpile": ["stickerpile.jpg", 1600, 996, null], "social2": ["social2.jpg", 1920, 799, null], "typebook": ["typebook.jpg", 1600, 996, null], "hoodie": ["hoodie.jpg", 1000, 1000, null], "studio1": ["studio1.jpg", 1000, 1000, null], "studio2": ["studio2.jpg", 1000, 1000, null], "studio3": ["studio3.jpg", 1000, 1000, null], "studio4": ["studio4.jpg", 1000, 1000, null], "stairs": ["stairs.jpg", 1080, 1080, null], "door": ["door.jpg", 1600, 900, null], "tip-mobile": ["tip-mobile.jpg", 1000, 1000, null], "egos": ["egos.jpg", 1000, 1000, null], "hashtag": ["hashtag.webp", 223, 223, "hashtag-still.webp"], "tips": ["tips.jpg", 1000, 1000, null], "logo": ["logo.jpg", 1600, 900, null], "slide": ["slide.jpg", 1600, 900, null], "ask": ["ask.jpg", 1600, 900, null], "deck": ["deck.jpg", 1600, 900, null], "st-82": ["st-82.webp", 550, 220, "st-82-still.webp"], "st-yes": ["st-yes.webp", 720, 220, "st-yes-still.webp"], "st-88": ["st-88.webp", 250, 220, "st-88-still.webp"], "v-lasting": ["v-lasting.jpg", 900, 1600, null], "v-sync": ["v-sync.jpg", 900, 1600, null], "v-process": ["v-process.jpg", 900, 1600, null], "book": ["book.jpg", 1500, 1500, null], "question": ["question.webp", 600, 600, "question-still.webp"], "arrow-purple": ["arrow-purple.webp", 600, 600, "arrow-purple-still.webp"], "arrow-green": ["arrow-green.webp", 600, 600, "arrow-green-still.webp"], "j": ["j.webp", 600, 600, "j-still.webp"], "socks": ["socks.jpg", 1500, 1500, null], "st-do": ["st-do.webp", 236, 177, "st-do-still.webp"], "st-smile": ["st-smile.webp", 467, 477, "st-smile-still.webp"]};
+  const F = {"pile": ["pile.jpg", 1600, 996, null], "flag": ["flag.jpg", 1600, 995, null], "scarf": ["scarf.jpg", 1600, 900, null], "cardstill": ["cardstill.jpg", 900, 1366, null], "values1": ["values1.jpg", 563, 1000, null], "values2": ["values2.jpg", 563, 1000, null], "values3": ["values3.jpg", 563, 1000, null], "values4": ["values4.jpg", 563, 1000, null], "tip1": ["tip1.jpg", 900, 900, null], "tip2": ["tip2.jpg", 900, 900, null], "tip3": ["tip3.jpg", 900, 900, null], "slogan1": ["slogan1.jpg", 1920, 1080, null], "slogan2": ["slogan2.jpg", 1920, 1080, null], "stickers": ["stickers.jpg", 1282, 1185, null], "icons-grid": ["icons-grid.jpg", 1920, 1284, null], "book": ["book.jpg", 1000, 1000, null], "poster": ["poster.jpg", 884, 1000, null], "social1": ["social1.jpg", 1920, 750, null], "stickerpile": ["stickerpile.jpg", 1600, 996, null], "social2": ["social2.jpg", 1920, 799, null], "typebook": ["typebook.jpg", 1600, 996, null], "hoodie": ["hoodie.jpg", 1000, 1000, null], "studio1": ["studio1.jpg", 1000, 1000, null], "studio2": ["studio2.jpg", 1000, 1000, null], "studio3": ["studio3.jpg", 1000, 1000, null], "studio4": ["studio4.jpg", 1000, 1000, null], "stairs": ["stairs.jpg", 1080, 1080, null], "door": ["door.jpg", 1600, 900, null], "tip-mobile": ["tip-mobile.jpg", 1000, 1000, null], "egos": ["egos.jpg", 1000, 1000, null], "hashtag": ["hashtag.webp", 223, 223, "hashtag-still.webp"], "tips": ["tips.jpg", 1000, 1000, null], "logo": ["logo.jpg", 1600, 900, null], "slide": ["slide.jpg", 1600, 900, null], "ask": ["ask.jpg", 1600, 900, null], "deck": ["deck.jpg", 1600, 900, null], "st-82": ["st-82.webp", 550, 220, "st-82-still.webp"], "st-yes": ["st-yes.webp", 720, 220, "st-yes-still.webp"], "st-88": ["st-88.webp", 250, 220, "st-88-still.webp"], "v-lasting": ["v-lasting.jpg", 900, 1600, null], "v-sync": ["v-sync.jpg", 900, 1600, null], "v-process": ["v-process.jpg", 900, 1600, null], "book": ["book.jpg", 1500, 1500, null], "question": ["question.webp", 600, 600, "question-still.webp"], "arrow-purple": ["arrow-purple.webp", 600, 600, "arrow-purple-still.webp"], "arrow-green": ["arrow-green.webp", 600, 600, "arrow-green-still.webp"], "j": ["j.webp", 600, 600, "j-still.webp"], "socks": ["socks.jpg", 1500, 1500, null], "st-do": ["st-do.webp", 236, 177, "st-do-still.webp"], "st-smile": ["st-smile.webp", 467, 477, "st-smile-still.webp"]};
   const JUST = {
     order: ["logo", "j", "deck", "slide", "ask", "v-lasting", "v-sync", "v-process", "tip-mobile", "egos", "tips", "st-yes", "hashtag", "question", "arrow-purple", "arrow-green", "st-82", "st-do", "book", "socks", "flag", "stairs", "door"],
     text: [["Challenge", "Designing a new identity for the agency you work at is a different kind of challenge. During my time at JUST, I experienced a studio full of energy, curiosity and creative ambition. Yet its visual identity didn\u2019t quite capture that spirit. We wanted to create an identity that felt as much like JUST on the outside as it did on the inside."], ["Idea", "Start with logic. End with magic. The new identity is built around two principles that guide JUST\u2019s creative process: Simplicity and Wonder. Every project starts by stripping things back to their essence, creating a clear foundation from which unexpected ideas can emerge. Rather than choosing between simplicity and expressiveness, we embraced the tension between the two."], ["Execution", "The contrast between Simplicity and Wonder runs through every element of the identity. From the expressive letterforms in the logo to the combination of clean typography, vibrant colours and playful illustrations. Moving away from the monochrome minimalism typical of design studios, we created a visual language that reflects the energy of the people behind it. A flexible collection of graphic elements and stickers brings little moments of wonder to everything from presentations and Figma files to laptops and the studio itself."]],
@@ -157,17 +157,31 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
       },
       jfonts: () => {
         const FT = [["parabola", "Parabole", 803, 586], ["offbit", "Offbit", 738, 575], ["ten-point", "Ten Point", 799, 610], ["bubble-pixel", "Bubble Pixel", 768, 634], ["purple-haze", "Purple Haze", 827, 626], ["mona", "Mona", 736, 591], ["mondwest", "PP Mondwest", 700, 560]], N = FT.length;
-        /* the film's last frame; the blue half then cycles through the typefaces, black on blue */
+        /* one stage: the two-sided card turns, then it becomes the film's last frame, then the blue half cycles through the typefaces */
         const base = el("img", { class: "jf-base", src: App.img("idea-end.jpg"), alt: "Start with logic. End with magic.", width: 1280, height: 720 });
         const ov = el("div", { class: "jf-ov", "aria-hidden": "true" }), sl = FT.map((f, i) => { const d = el("div", { class: "jf-s" }, el("img", { src: App.img("ft-" + f[0] + ".svg"), alt: "", width: f[2], height: f[3], loading: "lazy", decoding: "async" })); ov.append(d); return d; });
-        const sec = el("section", { class: "cs-sec cs-jfonts" }, el("div", { class: "jf-stick" }, base, ov));
-        if (calm) { sec.classList.add("calm"); ov.remove(); return sec; }
-        const K = x => Math.max(0, Math.min(1, x)); let seen = false, q = 0, cur = -2; 
+        const lay = el("div", { class: "jf-lent", role: "img", "aria-label": "Lenticular postcard: Start with logic on one side, End with magic on the other" }), card = el("div", { class: "jx-card" });
+        const A = el("img", { class: "jx-a", src: App.img("card-logic.jpg"), alt: "", width: 720, height: 1008, decoding: "async" }), B = el("img", { class: "jx-b", src: App.img("card-magic.jpg"), alt: "", width: 720, height: 1008, decoding: "async" }), sh = el("div", { class: "jx-sheen" });
+        card.append(A, B, sh); lay.append(card);
+        const sec = el("section", { class: "cs-sec cs-jfonts" }, el("div", { class: "jf-stick" }, base, ov, lay));
+        if (calm) { sec.classList.add("calm"); ov.remove(); lay.remove(); return sec; }
+        const K = x => Math.max(0, Math.min(1, x)), IO = x => x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2, W = 6, T1 = .26, T2 = .31;
+        const mk = w => { const x = w.toFixed(2); return "repeating-linear-gradient(90deg,#000 0px " + x + "px,transparent " + x + "px " + W + "px)"; };
+        let seen = false, q = 0, cur = -2;
         const draw = () => {
           if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
           const r = sec.getBoundingClientRect(), span = r.height - sec.firstChild.offsetHeight, p = span > 0 ? K((-r.top + 56) / span) : 0;
-          const i = Math.min(N - 1, Math.floor(K(p) * N));
-          if (i !== cur) { cur = i; ov.classList.add("on"); sl.forEach((d, j) => { d.style.opacity = j === i ? 1 : 0; }); }
+          /* phase 1: the card turns */
+          const pc = K(p / T1), f = IO(K((pc - .12) / .76)), wB = W * f;
+          B.style.webkitMaskImage = B.style.maskImage = f <= 0 ? "linear-gradient(#0000,#0000)" : f >= 1 ? "linear-gradient(#000,#000)" : mk(wB);
+          A.style.webkitMaskImage = A.style.maskImage = f >= 1 ? "linear-gradient(#0000,#0000)" : f <= 0 ? "linear-gradient(#000,#000)" : "repeating-linear-gradient(90deg,transparent 0px " + wB.toFixed(2) + "px,#000 " + wB.toFixed(2) + "px " + W + "px)";
+          card.style.transform = "rotateY(" + (-24 + 48 * pc).toFixed(2) + "deg)";
+          sh.style.backgroundPosition = (100 - pc * 100).toFixed(1) + "% 0"; sh.style.opacity = (.5 * Math.sin(Math.PI * pc)).toFixed(3);
+          /* phase 2: card gives way to the film's last frame */
+          lay.style.opacity = (1 - K((p - T1) / (T2 - T1))).toFixed(3); lay.style.visibility = p > T2 ? "hidden" : "visible";
+          /* phase 3: the typefaces */
+          const i = p < T2 ? -1 : Math.min(N - 1, Math.floor(K((p - T2) / (1 - T2)) * N));
+          if (i !== cur) { cur = i; ov.classList.toggle("on", i >= 0); sl.forEach((d, j) => { d.style.opacity = j === i ? 1 : 0; }); }
         };
         const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
         addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); requestAnimationFrame(draw); return sec;
@@ -232,14 +246,17 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         return sec;
       },
       jscarf: (k) => {
-        const sec = asset(k); sec.classList.add("cs-jscarf");
-        const im = sec.querySelector("img,video"); if (!im || calm) return sec;
-        const K = x => Math.max(0, Math.min(1, x)); let seen = false, q = 0;
-        /* the scarf sways in 3D as it passes through the viewport */
+        const a = asset(k), im = a.querySelector("img,video"); if (!im) return a;
+        const sec = el("section", { class: "cs-sec cs-jscarf" }), st = el("div", { class: "sc-stick" }), tw = el("div", { class: "sc-turn" }), fr = el("div", { class: "sc-f sc-front" }), bk = el("div", { class: "sc-f sc-back" });
+        const im2 = im.cloneNode(true); im2.removeAttribute("loading"); im2.setAttribute("alt", ""); im2.setAttribute("aria-hidden", "true");
+        fr.append(im); bk.append(im2); tw.append(fr, bk); st.append(tw); sec.append(st);
+        if (calm) { sec.classList.add("calm"); bk.remove(); return sec; }
+        const K = x => Math.max(0, Math.min(1, x)), IO = x => x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; let seen = false, q = 0;
+        /* the scarf turns over as you scroll: one side, then the other */
         const draw = () => {
           if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
-          const r = sec.getBoundingClientRect(), p = K((innerHeight - r.top) / (innerHeight + r.height)), t = p - .5;
-          im.style.transform = "perspective(1500px) rotateY(" + (t * -26).toFixed(2) + "deg) rotateX(" + (t * 9).toFixed(2) + "deg) rotateZ(" + (t * -2.5).toFixed(2) + "deg) scale(" + (1 + .05 * (1 - Math.abs(t) * 2)).toFixed(3) + ")";
+          const r = sec.getBoundingClientRect(), span = r.height - st.offsetHeight, p = span > 0 ? K((-r.top + 56) / span) : 0, f = IO(K((p - .12) / .76));
+          tw.style.transform = "rotateY(" + (f * 180).toFixed(2) + "deg) rotateZ(" + (Math.sin(Math.PI * f) * -3).toFixed(2) + "deg)";
         };
         const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
         addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); requestAnimationFrame(draw); return sec;

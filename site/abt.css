@@ -958,3 +958,37 @@ main.cs-page>section.cs-nav{margin-bottom:0!important;margin-top:0!important}
 .cs-jposts .jg-ft .jg-bm{margin-left:auto}
 .cs-jposts .jg-meta{padding:0 12px 12px;font:13px/1.4 Helvetica,Arial,sans-serif}.cs-jposts .jg-meta p{margin:0 0 3px}.cs-jposts .jg-meta .jg-likes{font-weight:700}.cs-jposts .jg-meta .jg-time{color:#737373;font-size:10.5px;text-transform:uppercase;margin-top:5px}
 @media (max-width:700px){.cs-jposts{flex-direction:column}}
+
+/* card + split frame + typefaces in one stage */
+.cs-jfonts{height:900vh}.cs-jfonts.calm{height:auto}
+.cs-jfonts .jf-lent{position:absolute;left:0;top:0;width:100%;height:100%;background:#fff;perspective:1400px;z-index:3}
+.cs-jfonts .jf-lent .jx-card{position:absolute;left:0;right:0;top:0;bottom:0;margin:auto;width:33.75%;height:auto;aspect-ratio:5/7;transform-style:preserve-3d;will-change:transform}
+.cs-jfonts .jf-lent .jx-card img{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.cs-jfonts .jf-lent .jx-sheen{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;background:linear-gradient(100deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);background-size:300% 100%;mix-blend-mode:soft-light}
+.cs-jfonts.calm .jf-stick{display:grid;grid-template-columns:1fr 1fr;aspect-ratio:auto;background:none}
+
+/* no overlap; laptop photo sits on the page without its white box */
+.cs-jstkp>.jlp-panel{grid-column:1/7!important}
+.cs-jstkp>.jlp-wrap{grid-column:7/13!important;margin-top:8%;transform:translateY(calc(var(--p) * 40px)) rotate(-2deg)}
+.cs-jstkp .jlp-img{mix-blend-mode:multiply}
+/* friday tips: playful, each post set a little differently */
+.cs-jposts{align-items:flex-start;gap:clamp(20px,4vw,64px)}
+.cs-jposts>.jg-post{transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.cs-jposts>.jg-post:nth-child(1){transform:rotate(-2.4deg) translateY(0)}
+.cs-jposts>.jg-post:nth-child(2){transform:rotate(1.8deg) translateY(clamp(24px,6vw,110px))}
+.cs-jposts>.jg-post:nth-child(3){transform:rotate(-1.2deg) translateY(clamp(6px,2vw,34px))}
+.cs-jposts>.jg-post:hover{transform:rotate(0) translateY(-6px)}
+.cs-jposts{padding-bottom:clamp(24px,6vw,110px)}
+@media (max-width:700px){.cs-jposts>.jg-post:nth-child(n){transform:none}.cs-jstkp>.jlp-wrap{margin-top:8%}}
+@media (prefers-reduced-motion:reduce){.cs-jposts>.jg-post{transition:none}}
+
+.cs-jscarf{height:260vh;position:relative;overflow:visible}
+.cs-jscarf.calm{height:auto}
+.cs-jscarf .sc-stick{position:sticky;top:56px;height:calc(100vh - 56px);display:flex;align-items:center;justify-content:center;perspective:1600px}
+.cs-jscarf.calm .sc-stick{position:relative;top:0;height:auto;display:block}
+.cs-jscarf .sc-turn{position:relative;width:min(100%,calc((100vh - 90px) * 1.8));transform-style:preserve-3d;will-change:transform}
+.cs-jscarf .sc-f{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.cs-jscarf .sc-f img{display:block;width:100%;height:auto;transform:none!important}
+.cs-jscarf .sc-back{position:absolute;left:0;top:0;width:100%;transform:rotateY(180deg)}
+.cs-jscarf .sc-back img{transform:none!important}
+.cs-jscarf.calm .sc-turn{width:100%}

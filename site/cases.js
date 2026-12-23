@@ -526,9 +526,6 @@ window.CASE_LAYOUTS = {
     "Start with logic. End with magic."
    ],
    [
-    "jlent"
-   ],
-   [
     "jfonts"
    ],
    [
@@ -550,6 +547,21 @@ window.CASE_LAYOUTS = {
     "Hiring film for JUST"
    ],
    [
+    "jrow",
+    "jr-st",
+    "values1",
+    "values2",
+    "values3",
+    "values4"
+   ],
+   [
+    "jposts",
+    "jr-tip",
+    "tip1",
+    "tip2",
+    "tip3"
+   ],
+   [
     "cakes",
     [
      "ic-infinity.mp4",
@@ -569,21 +581,6 @@ window.CASE_LAYOUTS = {
    ],
    [
     "jdeck"
-   ],
-   [
-    "jrow",
-    "jr-st",
-    "values1",
-    "values2",
-    "values3",
-    "values4"
-   ],
-   [
-    "jposts",
-    "jr-tip",
-    "tip1",
-    "tip2",
-    "tip3"
    ],
    [
     "full",
