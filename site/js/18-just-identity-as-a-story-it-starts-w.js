@@ -4,7 +4,7 @@
   window.CASES = window.CASES || {};
   window.CASES["just-identity"] = el => {
     const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const src = (key, frozen) => "just/" + (frozen || (calm && F[key][3]) ? F[key][3] || F[key][0] : F[key][0]);
+    const src = (key, frozen) => App.img((frozen || (calm && F[key][3]) ? F[key][3] || F[key][0] : F[key][0]));
     const pic = (key, alt, cls) => el("img", { src: src(key), alt, width: F[key][1], height: F[key][2], class: cls || "", loading: "lazy", decoding: "async", draggable: "false" });
     const svg = (tag, attrs, ...kids) => { const n = document.createElementNS("http://www.w3.org/2000/svg", tag); Object.entries(attrs).forEach(([k, v]) => n.setAttribute(k, v)); n.append(...kids); return n; };
     const vars = (node, o) => { Object.entries(o).forEach(([k, v]) => node.style.setProperty(k, v)); return node; };
@@ -25,7 +25,7 @@
     /* 1. Logic: four letters find their place on a grid. */
     const LET = [[236, 447, -130, 0], [507, 764, 0, -190], [817, 1085, 0, 190], [1119, 1373, 130, 0]];
     const word = el("div", { class: "media j-word", role: "img", "aria-label": "JUST" }, LET.map(([a, b, x, y], i) => {
-      const s = svg("svg", { viewBox: `${a} 289 ${b - a} 322`, "aria-hidden": "true" }, svg("image", { href: "just/logo.jpg", width: 1600, height: 900 }));
+      const s = svg("svg", { viewBox: `${a} 289 ${b - a} 322`, "aria-hidden": "true" }, svg("image", { href: App.img("logo.jpg"), width: 1600, height: 900 }));
       s.style.left = (a - 236) / 11.37 + "%"; s.style.width = (b - a) / 11.37 + "%";
       return vars(s, { "--x": x + "%", "--y": y + "%", "--i": i });
     }));
@@ -110,7 +110,7 @@
       el("div", { class: "w-credits" }, el("dl", { "aria-label": "Credits" }, credits.map(([k, v]) => el("div", {}, el("dt", {}, k), el("dd", {}, v))))));
 
     const body = [
-      read("Challenge", "Designing a new visual identity for the agency you love and work at is no easy task."),
+      read("Challenge", "How do you make an agency’s personality visible?"),
       read("Idea", "At JUST, we’ve crafted our new identity around two core design principles: Simplicity and Wonder. These values guide every step of the creative process and are embodied in JUST’s mantra: “Start with logic. End with magic.”"),
       tidy, magic,
       read("Execution", "Breaking away from the standard black-and-white minimalism typical of design studios, JUST embraces vibrant color to reflect the energy and spirit of our culture. Alongside the bold use of color, we’ve developed a rich set of illustrations and stickers, adding a sense of wonder to everything from presentations and Figma files to our team’s laptops."),

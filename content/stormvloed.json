@@ -11,7 +11,7 @@
   ],
   "discipline": "Branding & Website",
   "cover": {
-    "src": "media/covers/stormvloed.jpg",
+    "src": "images/covers/stormvloed.jpg",
     "ratio": "3:2",
     "alt": ""
   },
@@ -55,10 +55,10 @@
     }
   ],
   "more": [
-    "media/previews/stormvloed.jpg"
+    "images/previews/stormvloed.jpg"
   ],
   "wide": {
-    "src": "media/covers/stormvloed-wide.jpg"
+    "src": "images/covers/stormvloed-wide.jpg"
   },
   "challenge": "How to make consultancy less corporate?",
   "tagline": "How to make consultancy less corporate?"

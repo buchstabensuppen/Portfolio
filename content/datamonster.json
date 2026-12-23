@@ -13,7 +13,7 @@
     "media/placeholders/datamonster-2.svg"
   ],
   "cover": {
-    "src": "media/covers/datamonster.jpg",
+    "src": "images/covers/datamonster.jpg",
     "ratio": "429:540",
     "alt": "Mijn lieve Datamonster"
   }

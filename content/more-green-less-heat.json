@@ -11,7 +11,7 @@
   "discipline": "Awareness Campaign",
   "year": "2026",
   "cover": {
-    "src": "media/covers/more-green-less-heat.jpg",
+    "src": "images/covers/more-green-less-heat.jpg",
     "ratio": "3:2",
     "alt": ""
   },
@@ -79,10 +79,10 @@
     }
   ],
   "more": [
-    "media/previews/more-green-less-heat.jpg"
+    "images/previews/more-green-less-heat.jpg"
   ],
   "wide": {
-    "src": "media/covers/more-green-less-heat.jpg"
+    "src": "images/covers/more-green-less-heat.jpg"
   },
   "challenge": "How do you make a greener city tangible?",
   "role": "Art Direction",

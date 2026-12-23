@@ -1,5 +1,12 @@
 /* Small shared helpers. */
 window.App = window.App || {};
+/* Where a picture or film lives: images/<case>/<file>. The file name starts with the case it belongs to. */
+App.img = function (name) {
+  var dirs = [["gz-", "more-green-less-heat"], ["sv-", "stormvloed"], ["sd-", "summer-of-dreams"], ["sc-", "suffrage-cake"], ["kbw-", "kinderboekenweek"], ["ooo-", "out-of-office"], ["fc-", "flat-country"]];
+  for (var i = 0; i < dirs.length; i++) if (name.indexOf(dirs[i][0]) === 0) return "images/" + dirs[i][1] + "/" + name;
+  return "images/just-identity/" + name;
+};
+
 (function (App) {
   App.reduced = matchMedia("(prefers-reduced-motion: reduce)");
   App.hover = matchMedia("(hover: hover) and (pointer: fine)");

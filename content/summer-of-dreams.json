@@ -11,7 +11,7 @@
   "discipline": "Campaign",
   "year": "2020",
   "cover": {
-    "src": "media/covers/summer-of-dreams.jpg",
+    "src": "images/covers/summer-of-dreams.jpg",
     "ratio": "1400:990",
     "alt": ""
   },
@@ -61,10 +61,10 @@
     }
   ],
   "more": [
-    "media/previews/summer-of-dreams.jpg"
+    "images/previews/summer-of-dreams.jpg"
   ],
   "wide": {
-    "src": "media/covers/summer-of-dreams-wide.jpg"
+    "src": "images/covers/summer-of-dreams-wide.jpg"
   },
   "challenge": "How do you escape without going anywhere?",
   "tagline": "How do you escape without going anywhere?"

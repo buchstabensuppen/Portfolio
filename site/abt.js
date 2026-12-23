@@ -523,11 +523,11 @@
     var fr=mk("div","c3-face c3-front"),bk=mk("div","c3-face c3-back");
     img.removeAttribute("width");img.removeAttribute("height");fr.appendChild(img);
     var land=mk("div","c3-land");
-    var bi=document.createElement("img");bi.src="just/fc-stroop-back.jpg";bi.alt="Stroopalp (18.4 cm), back of the postcard";bi.decoding="async";land.appendChild(bi);
+    var bi=document.createElement("img");bi.src="images/flat-country/fc-stroop-back.jpg";bi.alt="Stroopalp (18.4 cm), back of the postcard";bi.decoding="async";land.appendChild(bi);
     bk.appendChild(land);card.appendChild(fr);card.appendChild(bk);
     var frame=mk("div","c3-frame");
-    var st=mk("div","c3-stamp");var si=document.createElement("img");si.src="just/fc-stamp.png";si.alt="";st.appendChild(si);
-    var pm=mk("div","c3-pm");var pi=document.createElement("img");pi.src="just/fc-postmark.png";pi.alt="";pm.appendChild(pi);
+    var st=mk("div","c3-stamp");var si=document.createElement("img");si.src="images/flat-country/fc-stamp.png";si.alt="";st.appendChild(si);
+    var pm=mk("div","c3-pm");var pi=document.createElement("img");pi.src="images/flat-country/fc-postmark.png";pi.alt="";pm.appendChild(pi);
     var note=mk("div","c3-note");var chars=[];
     NOTE.forEach(function(t,li){
       var p=mk("p");var slope=-3+(seed(li+9)-.5)*2+li*.6;

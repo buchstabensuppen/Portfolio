@@ -13,7 +13,7 @@
   "year": "2019",
   "location": "The Netherlands",
   "cover": {
-    "src": "media/covers/suffrage-cake.gif",
+    "src": "images/covers/suffrage-cake.gif",
     "ratio": "1:1",
     "alt": ""
   },
@@ -71,10 +71,10 @@
     }
   ],
   "more": [
-    "media/previews/suffrage-cake.gif"
+    "images/previews/suffrage-cake.gif"
   ],
   "wide": {
-    "src": "media/covers/suffrage-cake-wide.jpg"
+    "src": "images/covers/suffrage-cake-wide.jpg"
   },
   "challenge": "How do you celebrate 100 years of women’s suffrage?",
   "tagline": "How do you celebrate 100 years of women’s suffrage?"

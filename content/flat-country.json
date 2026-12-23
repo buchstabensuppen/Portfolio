@@ -15,7 +15,7 @@
   ],
   "discipline": "Personal project, photography",
   "cover": {
-    "src": "media/covers/flat-country.jpg",
+    "src": "images/covers/flat-country.jpg",
     "ratio": "491:565",
     "alt": "Greetings from a flat country"
   },
@@ -39,6 +39,6 @@
   "experience": "flat-country",
   "challenge": "How to give flatland some peaks?",
   "more": [
-    "just/fc-bitter-front.jpg"
+    "images/flat-country/fc-bitter-front.jpg"
   ]
 }

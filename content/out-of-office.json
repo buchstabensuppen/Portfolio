@@ -14,7 +14,7 @@
   ],
   "discipline": "Activism, digital communication",
   "cover": {
-    "src": "media/covers/out-of-office.jpg",
+    "src": "images/covers/out-of-office.jpg",
     "ratio": "562:563",
     "alt": "Out of Office"
   },
@@ -49,7 +49,7 @@
     }
   ],
   "more": [
-    "just/ooo-group.jpg"
+    "images/out-of-office/ooo-group.jpg"
   ],
   "challenge": "How to make a statement when nobody is in the office?"
 }

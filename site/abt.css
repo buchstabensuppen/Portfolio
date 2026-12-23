@@ -427,7 +427,7 @@ main:has(.cs-whole)>.cs-whole{padding-top:clamp(24px,4vw,48px)}
 .cs-pair.gz-pd{grid-template-columns:50% 40%;justify-content:space-between;padding:0 3% 0 0}.cs-pair.gz-pd>:nth-child(2){margin-top:10%}
 @media (max-width:700px){.cs-pair.gz-pd{grid-template-columns:54% 40%;padding:0}}
 
-@font-face{font-family:"HNHv";src:url(just/gz-hv.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:"HNHv";src:url(images/more-green-less-heat/gz-hv.woff2) format("woff2");font-weight:900;font-display:swap}
 .gz-typo{padding:0}
 .gz-tl{font:900 clamp(44px,14.5vw,300px)/1.08 "HNHv","Helvetica Neue",Helvetica,Arial,sans-serif;color:#00324f;display:flex;flex-direction:column;letter-spacing:-.01em}
 .gz-mid{display:block;height:1.3em;margin:-.11em 0;overflow:hidden;color:#80b31f}

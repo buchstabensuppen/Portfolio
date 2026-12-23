@@ -17,7 +17,7 @@ window.PROJECTS = [
     ],
     "discipline": "Personal project, photography",
     "cover": {
-      "src": "media/covers/flat-country.jpg",
+      "src": "images/covers/flat-country.jpg",
       "ratio": "491:565",
       "alt": "Greetings from a flat country"
     },
@@ -41,7 +41,7 @@ window.PROJECTS = [
     "experience": "flat-country",
     "challenge": "How to give flatland some peaks?",
     "more": [
-      "just/fc-bitter-front.jpg"
+      "images/flat-country/fc-bitter-front.jpg"
     ]
   },
   {
@@ -128,7 +128,7 @@ window.PROJECTS = [
       "media/placeholders/datamonster-2.svg"
     ],
     "cover": {
-      "src": "media/covers/datamonster.jpg",
+      "src": "images/covers/datamonster.jpg",
       "ratio": "429:540",
       "alt": "Mijn lieve Datamonster"
     }
@@ -145,7 +145,7 @@ window.PROJECTS = [
     ],
     "discipline": "Campaign",
     "cover": {
-      "src": "media/covers/arte-re.jpg",
+      "src": "images/covers/arte-re.jpg",
       "ratio": "563:563",
       "alt": "Arte RE:"
     },
@@ -208,7 +208,7 @@ window.PROJECTS = [
     "year": "2019",
     "location": "The Netherlands",
     "cover": {
-      "src": "media/covers/suffrage-cake.gif",
+      "src": "images/covers/suffrage-cake.gif",
       "ratio": "1:1",
       "alt": ""
     },
@@ -266,10 +266,10 @@ window.PROJECTS = [
       }
     ],
     "more": [
-      "media/previews/suffrage-cake.gif"
+      "images/previews/suffrage-cake.gif"
     ],
     "wide": {
-      "src": "media/covers/suffrage-cake-wide.jpg"
+      "src": "images/covers/suffrage-cake-wide.jpg"
     },
     "challenge": "How do you celebrate 100 years of women’s suffrage?",
     "tagline": "How do you celebrate 100 years of women’s suffrage?"
@@ -288,7 +288,7 @@ window.PROJECTS = [
     ],
     "discipline": "Campaign, analog photography",
     "cover": {
-      "src": "media/covers/summer-of-brothers-sisters.jpg",
+      "src": "images/covers/summer-of-brothers-sisters.jpg",
       "ratio": "835:540",
       "alt": "Summer of Brothers & Sisters"
     },
@@ -469,7 +469,7 @@ window.PROJECTS = [
     "discipline": "Campaign & Visual Identity",
     "year": "2018, 2019",
     "cover": {
-      "src": "media/covers/kinderboekenweek.jpg",
+      "src": "images/covers/kinderboekenweek.jpg",
       "ratio": "5:7",
       "alt": ""
     },
@@ -518,10 +518,10 @@ window.PROJECTS = [
       }
     ],
     "more": [
-      "media/covers/kinderboekenweek-wide.jpg"
+      "images/covers/kinderboekenweek-wide.jpg"
     ],
     "wide": {
-      "src": "media/covers/kinderboekenweek-wide.jpg"
+      "src": "images/covers/kinderboekenweek-wide.jpg"
     },
     "challenge": "How do you get little people excited about big stories?",
     "tagline": "Small readers. Big adventures."
@@ -594,7 +594,7 @@ window.PROJECTS = [
     ],
     "discipline": "Digital brand experience",
     "cover": {
-      "src": "media/covers/citizenm.jpg",
+      "src": "images/covers/citizenm.jpg",
       "ratio": "540:479",
       "alt": "citizenM"
     },
@@ -657,7 +657,7 @@ window.PROJECTS = [
     ],
     "discipline": "Visual identity",
     "cover": {
-      "src": "media/covers/just-identity.jpg",
+      "src": "images/covers/just-identity.jpg",
       "ratio": "540:540",
       "alt": "JUST identity"
     },
@@ -676,11 +676,11 @@ window.PROJECTS = [
       ],
       [
         "Creative directors",
-        "Merijn Straathof, Alessandro Carosso"
+        "Merijn Straathof + Alessandro Carosso"
       ],
       [
         "Designers",
-        "Roland Cos, Simone van Delft, Melissa Akkoc"
+        "Roland Cos + Simone van Delft, Melissa Akkoc"
       ],
       [
         "Animation",
@@ -1050,7 +1050,7 @@ window.PROJECTS = [
     ],
     "discipline": "Branding & Website",
     "cover": {
-      "src": "media/covers/stormvloed.jpg",
+      "src": "images/covers/stormvloed.jpg",
       "ratio": "3:2",
       "alt": ""
     },
@@ -1094,10 +1094,10 @@ window.PROJECTS = [
       }
     ],
     "more": [
-      "media/previews/stormvloed.jpg"
+      "images/previews/stormvloed.jpg"
     ],
     "wide": {
-      "src": "media/covers/stormvloed-wide.jpg"
+      "src": "images/covers/stormvloed-wide.jpg"
     },
     "challenge": "How to make consultancy less corporate?",
     "tagline": "How to make consultancy less corporate?"
@@ -1115,7 +1115,7 @@ window.PROJECTS = [
     "discipline": "Campaign",
     "year": "2020",
     "cover": {
-      "src": "media/covers/summer-of-dreams.jpg",
+      "src": "images/covers/summer-of-dreams.jpg",
       "ratio": "1400:990",
       "alt": ""
     },
@@ -1165,10 +1165,10 @@ window.PROJECTS = [
       }
     ],
     "more": [
-      "media/previews/summer-of-dreams.jpg"
+      "images/previews/summer-of-dreams.jpg"
     ],
     "wide": {
-      "src": "media/covers/summer-of-dreams-wide.jpg"
+      "src": "images/covers/summer-of-dreams-wide.jpg"
     },
     "challenge": "How do you escape without going anywhere?",
     "tagline": "How do you escape without going anywhere?"
@@ -1445,7 +1445,7 @@ window.PROJECTS = [
     ],
     "discipline": "Activism, digital communication",
     "cover": {
-      "src": "media/covers/out-of-office.jpg",
+      "src": "images/covers/out-of-office.jpg",
       "ratio": "562:563",
       "alt": "Out of Office"
     },
@@ -1480,7 +1480,7 @@ window.PROJECTS = [
       }
     ],
     "more": [
-      "just/ooo-group.jpg"
+      "images/out-of-office/ooo-group.jpg"
     ],
     "challenge": "How to make a statement when nobody is in the office?"
   },
@@ -1497,7 +1497,7 @@ window.PROJECTS = [
     "discipline": "Awareness Campaign",
     "year": "2026",
     "cover": {
-      "src": "media/covers/more-green-less-heat.jpg",
+      "src": "images/covers/more-green-less-heat.jpg",
       "ratio": "3:2",
       "alt": ""
     },
@@ -1565,10 +1565,10 @@ window.PROJECTS = [
       }
     ],
     "more": [
-      "media/previews/more-green-less-heat.jpg"
+      "images/previews/more-green-less-heat.jpg"
     ],
     "wide": {
-      "src": "media/covers/more-green-less-heat.jpg"
+      "src": "images/covers/more-green-less-heat.jpg"
     },
     "challenge": "How do you make a greener city tangible?",
     "role": "Art Direction",
