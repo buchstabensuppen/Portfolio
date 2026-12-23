@@ -681,8 +681,8 @@ window.PROJECTS = [
     ],
     "discipline": "Digital Brand Experience",
     "cover": {
-      "src": "images/covers/citizenm.jpg",
-      "ratio": "540:479",
+      "src": "images/covers/citizenm.gif",
+      "ratio": "480:480",
       "alt": "citizenM"
     },
     "collaborators": [
