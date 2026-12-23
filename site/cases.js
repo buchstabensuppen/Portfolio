@@ -720,14 +720,21 @@ window.CASE_LAYOUTS = {
     1.2204
    ],
    [
+    "vimeo3",
+    "Summer of Brothers & Sisters, the short films",
+    "1257654700",
+    "1257654701",
+    "1257654702"
+   ],
+   [
     "full",
     "sb-coat-l"
    ],
    [
-    "trio",
-    "sb-coat-p",
+    "pair",
     "sb-fridge",
-    "sb-marker"
+    "sb-marker",
+    "sb-hs"
    ]
   ],
   "zoom": [
@@ -735,7 +742,6 @@ window.CASE_LAYOUTS = {
    "sb-street2",
    "sb-street",
    "sb-coat-l",
-   "sb-coat-p",
    "sb-fridge",
    "sb-marker"
   ]

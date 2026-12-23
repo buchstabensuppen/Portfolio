@@ -1125,3 +1125,7 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 
 .cs-two3.sb-sm.r{padding-right:clamp(0px,16vw,260px)}
 @media(max-width:760px){.cs-two3.sb-sm.r{padding-right:6%}}
+
+.cs-pair.sb-hs{align-items:start}
+.cs-pair.sb-hs>:nth-child(2){margin-top:clamp(40px,7vw,110px)}
+@media(max-width:760px){.cs-pair.sb-hs>:nth-child(2){margin-top:clamp(20px,6vw,48px)}}
