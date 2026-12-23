@@ -510,6 +510,10 @@ window.CASE_LAYOUTS = {
     "Start with logic. End with magic."
    ],
    [
+    "full",
+    "typebook"
+   ],
+   [
     "text",
     2
    ],
