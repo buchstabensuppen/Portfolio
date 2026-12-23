@@ -750,16 +750,15 @@ window.CASE_LAYOUTS = {
   "blocks": [
    [
     "open",
-    "re-logo"
+    "re-parent"
    ],
    [
     "text",
     0
    ],
    [
-    "two3",
-    "re-poster",
-    "r re-sm"
+    "full",
+    "re-logo"
    ],
    [
     "text",
@@ -798,15 +797,10 @@ window.CASE_LAYOUTS = {
     "re-worker",
     "re-follow",
     "re-hs"
-   ],
-   [
-    "full",
-    "re-parent"
    ]
   ],
   "zoom": [
    "re-parent",
-   "re-poster",
    "re-hunter",
    "re-courier",
    "re-worker",
