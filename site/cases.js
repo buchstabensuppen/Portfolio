@@ -697,7 +697,7 @@ window.CASE_LAYOUTS = {
    [
     "two3",
     "sb-coat-hang",
-    "l"
+    "l sb-sm"
    ],
    [
     "text",
