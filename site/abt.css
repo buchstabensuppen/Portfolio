@@ -1074,3 +1074,8 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-pair.fp-st>:nth-child(1){justify-self:start}
 .cs-pair.fp-st>:nth-child(2){justify-self:end}
 @media (max-width:700px){.cs-pair.fp-st>*{width:100%}}
+
+/* vimeo: no player interface; a click toggles play/pause */
+.cs-vbox{position:relative}
+.cs-vbox>iframe{pointer-events:none}
+.cs-vbox>.cs-vclick{position:absolute;inset:0;cursor:pointer;background:none;border:0;padding:0}

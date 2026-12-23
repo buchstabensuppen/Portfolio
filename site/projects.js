@@ -337,7 +337,7 @@ window.PROJECTS = [
       {
         "type": "text",
         "heading": "Execution",
-        "body": "Through a short film, GIFs and campaign visuals, we created a world in which women consistently receive 15% less. Less coffee, less lunch, less working material and even less presentation time. Carefully composed scenes, a nostalgic office aesthetic and a touch of dry humour make the inequality immediately visible. The art direction deliberately avoids dramatic imagery, letting the absurdity of each situation speak for itself. In 2021, the wage gap had narrowed to 14%. We updated selected campaign assets accordingly. Slightly less unequal. Just as absurd."
+        "body": "Through a short film, GIFs and campaign visuals, we created a world in which women consistently receive 15% less. Less coffee, less lunch, less working material and even less presentation time. Carefully composed scenes, a nostalgic office aesthetic and a touch of dry humour make the inequality immediately visible. The art direction deliberately avoids dramatic imagery, letting the absurdity of each situation speak for itself."
       }
     ],
     "more": [
