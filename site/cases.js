@@ -665,7 +665,8 @@ window.CASE_LAYOUTS = {
     "fp-pl"
    ],
    [
-    "pair",
+    "fpposts",
+    "x",
     "fp-sheet1",
     "fp-sheet2"
    ]

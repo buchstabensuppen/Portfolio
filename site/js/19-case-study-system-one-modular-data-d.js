@@ -248,6 +248,13 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         });
         return sec;
       },
+      fpposts: (cls, ...ks) => {
+        const sec = B.jposts("fp-po " + cls, ...ks);
+        sec.querySelectorAll(".jg-av").forEach(av => { av.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#000"/><circle cx="16" cy="16" r="4.2" fill="#fff"/></svg>'; });
+        sec.querySelectorAll(".jg-nm").forEach(n => { n.innerHTML = ""; n.append(el("b", {}, "WOMEN Inc")); });
+        sec.querySelectorAll(".jg-likes").forEach(n => { n.textContent = "Liked by others"; });
+        return sec;
+      },
       jscarf: (k) => el("section", { class: "cs-sec cs-jscarf" }, asset(k)),
       jrow: (cls, ...ks) => {
         const sec = el("section", { class: "cs-sec cs-jrow " + cls });
