@@ -872,55 +872,6 @@ window.CASE_LAYOUTS = {
     2
    ],
    [
-    "rec",
-    1,
-    "citizenM, screen recording, login"
-   ],
-   [
-    "rec",
-    2,
-    "citizenM, screen recording, design for the people"
-   ],
-   [
-    "two3",
-    "cm-shot",
-    "l cm-md"
-   ],
-   [
-    "recs",
-    "sm",
-    [
-     3,
-     "citizenM, screen recording, reading"
-    ],
-    [
-     4,
-     "citizenM, screen recording, in real life on buildings"
-    ]
-   ],
-   [
-    "rec",
-    5,
-    "citizenM, screen recording, objects",
-    "rs"
-   ],
-   [
-    "rec",
-    6,
-    "citizenM, screen recording, accommodating but unapologetic",
-    "rl"
-   ],
-   [
-    "rec",
-    7,
-    "citizenM, screen recording, error 404"
-   ],
-   [
-    "rec",
-    8,
-    "citizenM, screen recording, full experience"
-   ],
-   [
     "room",
     [
      "cm-banana",
@@ -986,6 +937,55 @@ window.CASE_LAYOUTS = {
      30,
      10
     ]
+   ],
+   [
+    "rec",
+    7,
+    "citizenM, screen recording, error 404"
+   ],
+   [
+    "rec",
+    1,
+    "citizenM, screen recording, login"
+   ],
+   [
+    "rec",
+    2,
+    "citizenM, screen recording, design for the people"
+   ],
+   [
+    "two3",
+    "cm-shot",
+    "l cm-md"
+   ],
+   [
+    "recs",
+    "sm",
+    [
+     3,
+     "citizenM, screen recording, reading"
+    ],
+    [
+     4,
+     "citizenM, screen recording, in real life on buildings"
+    ]
+   ],
+   [
+    "rec",
+    5,
+    "citizenM, screen recording, objects",
+    "rs"
+   ],
+   [
+    "rec",
+    6,
+    "citizenM, screen recording, accommodating but unapologetic",
+    "rl"
+   ],
+   [
+    "rec",
+    8,
+    "citizenM, screen recording, full experience"
    ]
   ],
   "zoom": [
