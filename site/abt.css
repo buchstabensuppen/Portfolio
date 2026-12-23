@@ -1354,3 +1354,4 @@ main.cs-page{--dh:min(calc(min(100vw - 2*var(--m,20px),1100px)/1.6),calc(100vh -
 main.cs-page>section.cs-dsk{margin-top:calc(var(--s1) - var(--sd) - 22px)}
 main.cs-page>section.cs-phs{margin-top:calc(var(--s1) - (var(--sd) - 22px) - (var(--sp) + 22px))}
 main.cs-page>section.cs-phs+section{margin-top:calc(var(--s1) - (var(--sp) - 22px))}
+.cs-room .cs-rm,.cs-room .cs-rm :is(img,video,picture){border-radius:18px;overflow:hidden}
