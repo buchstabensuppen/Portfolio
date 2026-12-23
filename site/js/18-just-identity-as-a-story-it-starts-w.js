@@ -112,9 +112,8 @@
     const body = [
       read("Challenge", "Designing a new identity for the agency you work at is a different kind of challenge. During my time at JUST, I experienced a studio full of energy, curiosity and creative ambition. Yet its visual identity didn’t quite capture that spirit. We wanted to create an identity that felt as much like JUST on the outside as it did on the inside."),
       read("Idea", "Start with logic. End with magic. The new identity is built around two principles that guide JUST’s creative process: Simplicity and Wonder. Every project starts by stripping things back to their essence, creating a clear foundation from which unexpected ideas can emerge. Rather than choosing between simplicity and expressiveness, we embraced the tension between the two."),
-      tidy, magic,
       read("Execution", "The contrast between Simplicity and Wonder runs through every element of the identity. From the expressive letterforms in the logo to the combination of clean typography, vibrant colours and playful illustrations. Moving away from the monochrome minimalism typical of design studios, we created a visual language that reflects the energy of the people behind it. A flexible collection of graphic elements and stickers brings little moments of wonder to everything from presentations and Figma files to laptops and the studio itself."),
-      laptop, ask, social, flag, stairs, socks, book, door, end];
+      end];
 
     function start() {
       let wait = 0;
