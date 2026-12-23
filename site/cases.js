@@ -860,6 +860,10 @@ window.CASE_LAYOUTS = {
     1
    ],
    [
+    "text",
+    2
+   ],
+   [
     "urltype",
     "citizenm.design"
    ],
@@ -886,8 +890,26 @@ window.CASE_LAYOUTS = {
     "citizenM, screen recording, in real life on buildings"
    ],
    [
-    "text",
-    2
+    "rec",
+    5,
+    "citizenM, screen recording, objects",
+    "rs"
+   ],
+   [
+    "rec",
+    6,
+    "citizenM, screen recording, accommodating but unapologetic",
+    "rl"
+   ],
+   [
+    "rec",
+    7,
+    "citizenM, screen recording, error 404"
+   ],
+   [
+    "rec",
+    8,
+    "citizenM, screen recording, full experience"
    ],
    [
     "objs",
@@ -955,28 +977,6 @@ window.CASE_LAYOUTS = {
      10,
      -0.1
     ]
-   ],
-   [
-    "rec",
-    5,
-    "citizenM, screen recording, objects",
-    "rs"
-   ],
-   [
-    "rec",
-    6,
-    "citizenM, screen recording, accommodating but unapologetic",
-    "rl"
-   ],
-   [
-    "rec",
-    7,
-    "citizenM, screen recording, error 404"
-   ],
-   [
-    "rec",
-    8,
-    "citizenM, screen recording, full experience"
    ]
   ],
   "zoom": [
