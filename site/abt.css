@@ -1088,3 +1088,22 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-fpend .fe-n{font-variant-numeric:tabular-nums}
 .cs-fpend .fe-s{font-weight:700;font-size:clamp(22px,3.4vw,48px);line-height:1.15;font-family:inherit;letter-spacing:-.02em;margin-top:clamp(28px,4vw,56px)}
 .cs-fpend .fe-f{font-weight:400;font-size:14px;line-height:1.4;font-family:inherit;margin-top:clamp(24px,3vw,40px)}
+
+/* 15% less: six years later, two cups */
+.cs-fpend{max-width:none;background:#ab5a37;color:#fff;padding:clamp(40px,7vw,104px) clamp(20px,5vw,80px);text-align:center}
+.cs-fpend .fe-l{font-size:clamp(32px,6vw,92px);text-align:center}
+.cs-fpend .fe-cups{display:flex;justify-content:center;gap:clamp(40px,12vw,200px);margin-top:clamp(36px,6vw,88px)}
+.cs-fpend .fe-c{width:min(34%,300px)}
+.cs-fpend .fe-cup{display:block;width:100%;height:auto}
+.cs-fpend .fe-p{display:block;margin-top:clamp(14px,2vw,28px);font-weight:700;font-size:clamp(28px,4.4vw,64px);letter-spacing:-.03em;font-variant-numeric:tabular-nums;font-family:inherit}
+.cs-fpend .fe-s{margin-top:clamp(36px,5vw,72px)}
+.cs-fpend .fe-f{margin-top:clamp(14px,2vw,24px)}
+
+/* 15% less: the missing corner (supersedes the cups) */
+.cs-fpend{background:none;color:#000;padding:0;text-align:left;max-width:none}
+.cs-fpend .fe-box{background:#000;color:#fff;padding:clamp(36px,6vw,96px) clamp(24px,5vw,80px);min-height:clamp(340px,52vw,720px);display:flex;flex-direction:column;justify-content:center}
+.cs-fpend .fe-a{font-size:clamp(22px,3.4vw,52px);letter-spacing:-.02em}
+.cs-fpend .fe-b{font-size:clamp(72px,17vw,260px);letter-spacing:-.05em;margin-top:.12em}
+.cs-fpend .fe-s{margin-top:clamp(28px,4vw,56px);font-size:clamp(22px,3.4vw,48px)}
+.cs-fpend .fe-f{margin-top:clamp(14px,2vw,24px);font-size:14px}
+.cs-fpend .fe-l{text-align:left}

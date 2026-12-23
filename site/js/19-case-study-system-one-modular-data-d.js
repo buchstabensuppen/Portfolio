@@ -250,11 +250,14 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         return sec;
       },
       fpend: () => {
-        const sec = el("section", { class: "cs-sec cs-fpend" }), num = el("span", { class: "fe-n" }, "9.8%");
-        sec.append(el("p", { class: "fe-l" }, "Six years later."), el("p", { class: "fe-l" }, num, " less."), el("p", { class: "fe-s" }, "We\u2019d rather this campaign became irrelevant."), el("p", { class: "fe-f" }, "* Still 9.8% too much."));
+        const sec = el("section", { class: "cs-sec cs-fpend" }), box = el("div", { class: "fe-box" }), C = Math.sqrt(.098) * 100;
+        const cut = c => { const k = (100 - c).toFixed(2) + "%"; box.style.clipPath = "polygon(0 0,100% 0,100% " + k + "," + k + " " + k + "," + k + " 100%,0 100%)"; };
+        box.append(el("p", { class: "fe-l fe-a" }, "Six years later."), el("p", { class: "fe-l fe-b" }, "9.8% less."));
+        sec.append(box, el("p", { class: "fe-s" }, "We\u2019d rather this campaign became irrelevant."), el("p", { class: "fe-f" }, "* Looking forward to removing this case from my portfolio."));
+        cut(C);
         if (!calm && "IntersectionObserver" in window) {
-          num.textContent = "15%"; let done = false;
-          const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting || done) return; done = true; io.disconnect(); const t0 = performance.now(), D = 1600; const tick = t => { const k = Math.min(1, (t - t0) / D), v = 15 - (15 - 9.8) * (1 - Math.pow(1 - k, 3)); num.textContent = (k >= 1 ? "9.8" : v.toFixed(1).replace(/\.0$/, "")) + "%"; if (k < 1) requestAnimationFrame(tick); }; setTimeout(() => requestAnimationFrame(tick), 500); }), { threshold: .6 });
+          cut(0); let done = false;
+          const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting || done) return; done = true; io.disconnect(); const t0 = performance.now(), D = 1400; const tick = t => { const k = Math.min(1, (t - t0) / D); cut(C * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(tick); }; setTimeout(() => requestAnimationFrame(tick), 700); }), { threshold: .6 });
           io.observe(sec);
         }
         return sec;
