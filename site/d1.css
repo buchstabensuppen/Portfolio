@@ -1,0 +1,10 @@
+/* What are you curious about? Four blades, one handle. */
+.ask[open] ul.d1-off{display:none}
+.d1{margin:14px 0 0;display:block}
+.d1-box{position:relative;height:clamp(64px,9vw,112px)}
+.d1-pv{position:absolute;left:0;bottom:calc(clamp(30px,5.2vw,60px)*.2);width:.9em;height:.9em;border-radius:50%;background:var(--ink,#000);font-size:clamp(22px,3vw,34px);width:clamp(10px,1.4vw,16px);height:clamp(10px,1.4vw,16px)}
+.d1-bl{position:absolute;left:clamp(22px,2.6vw,34px);bottom:0;white-space:nowrap;font-size:clamp(30px,5.4vw,60px);font-weight:700;letter-spacing:-.045em;line-height:1.05;transform-origin:-14px 100%;opacity:0;visibility:hidden;color:var(--ink,#000);will-change:transform}
+.d1-sel{display:flex;gap:6px 24px;flex-wrap:wrap;margin-top:10px}
+.d1-sel button{font:inherit;font-size:clamp(14px,1.4vw,17px);color:#8a8a8a;background:none;border:0;cursor:pointer;padding:6px 0;min-height:36px;letter-spacing:-.01em}
+.d1-sel button[aria-pressed="true"]{color:var(--ink,#000);font-weight:700}
+.d1-note{margin-top:6px;font-size:14px;min-height:1.4em}

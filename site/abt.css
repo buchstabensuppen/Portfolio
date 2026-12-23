@@ -1,0 +1,630 @@
+/* About: full-screen skills fan */
+.abt-sk{position:relative;height:340vh;background:#fff;color:#000}
+.abt-sk-st{position:sticky;top:var(--xh-head,60px);height:calc(100vh - var(--xh-head,60px));overflow:hidden}
+.abt-fw{position:absolute;left:0;top:0;white-space:nowrap;line-height:1;font-weight:700;letter-spacing:-.04em;cursor:pointer;color:#000;background:none;border:0;font-family:inherit;will-change:transform;transition:opacity .3s}
+.abt-fw.dim{opacity:.22}
+.abt-pv{position:absolute;left:0;top:0;border-radius:50%;background:#000;pointer-events:none}
+.abt-cap{position:absolute;left:clamp(16px,3vw,48px);top:clamp(16px,3vh,40px);max-width:min(30em,46vw);font-size:clamp(16px,1.7vw,24px);line-height:1.3;min-height:3.9em}
+.abt-hint{position:absolute;left:clamp(16px,3vw,48px);top:clamp(16px,3vh,40px);font-size:14px;color:#777;transition:opacity .3s;opacity:0}
+.abt-n{font-size:14px;margin-top:2.4em}
+@media (max-width:820px){.abt-cap{max-width:calc(100% - 32px);font-size:15px}.abt-sk{height:300vh}}
+body[data-view="about"] .ender-main{display:none}
+
+.abt-cur{position:fixed;left:0;top:0;width:min(370px,36vh);aspect-ratio:2/3;overflow:hidden;pointer-events:none;z-index:9999;opacity:0;transition:opacity .25s;will-change:transform;background:#000}
+.abt-cur.show{opacity:1}
+.abt-cur img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+html.abt-nocur,html.abt-nocur *{cursor:none!important}
+@media (hover:none),(pointer:coarse){.abt-cur{display:none}}
+
+.ab2 .b.tri{font-size:calc(var(--d) * .5);font-weight:700;letter-spacing:-.045em;line-height:1.04;max-width:none;white-space:pre-line}
+.ab2 .rl{font-size:var(--d);font-weight:700;letter-spacing:-.045em;line-height:1.02;margin:0 0 .5em;opacity:0;transform:translateY(.4em);transition:opacity .6s,transform .6s cubic-bezier(.2,.8,.2,1)}
+.ab2 .rl.on{opacity:1;transform:none}
+
+/* the homepage footer, at the end of Who's this */
+.abt-ft{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(48px,9vh,110px) var(--m,24px) clamp(40px,8vh,90px);background:#fff;color:#000}
+.abt-x{position:relative;width:clamp(56px,8vw,104px);aspect-ratio:1;margin-bottom:clamp(10px,2vh,22px)}
+.abt-x i{position:absolute;background:#000}
+.abt-x i:nth-child(1){left:50%;top:0;bottom:0;width:3px;margin-left:-1.5px}
+.abt-x i:nth-child(2){top:50%;left:0;right:0;height:3px;margin-top:-1.5px}
+.abt-un{font-size:clamp(64px,15vw,230px);font-weight:700;letter-spacing:-.06em;line-height:.9;margin:0}
+.abt-tg{display:block;position:relative;font-size:clamp(18px,2.6vw,38px);font-weight:700;letter-spacing:-.04em;margin:.15em 0 .5em;line-height:1}
+.abt-tgi{display:inline-block;transform-origin:0 100%;white-space:nowrap;transform:rotate(-4deg)}
+.abt-tp{font-size:var(--b,17px);line-height:1.4;max-width:34em}
+.abt-cr{display:flex;flex-direction:column;align-items:stretch;gap:0;width:min(520px,86vw);margin-top:clamp(18px,4vh,36px)}
+.abt-cc{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-top:var(--line-hairline) solid var(--ink);padding:.42em 0;color:#000;text-decoration:none;text-align:left}
+.abt-cc .hv{display:inline-block;transform-origin:0 100%;transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
+.abt-cc:hover .hv,.abt-cc:focus-visible .hv{transform:rotate(-5deg)}
+.abt-cc b{font-size:13px;letter-spacing:-.01em;font-weight:700;display:block}
+.abt-cc b i{font-style:normal}
+.abt-cc small{display:block;font-size:12px;margin:0;letter-spacing:0}
+.abt-tp,.abt-cc small{font-weight:400}
+
+/* "Basically, a creative Swiss pocket knife.": no illustration, the text takes the full width */
+@media (min-width:821px){
+.ab2 .ab2-ch.full{position:relative;z-index:3;gap:.5em}
+.ab2 .ab2-ch.full .d{font-size:clamp(56px,10.5vw,190px);letter-spacing:-.06em;line-height:.92}
+.ab2 .ab2-ch.full .b{font-size:clamp(22px,3vw,46px);line-height:1.18;letter-spacing:-.025em;font-weight:700;max-width:26em}
+}
+@media (max-width:820px){
+.ab2 .ab2-ch.full .d{font-size:clamp(40px,13vw,80px);letter-spacing:-.055em;line-height:.95}
+.ab2 .ab2-ch.full .b{font-size:20px;font-weight:700;letter-spacing:-.02em}
+}
+
+/* Previous / Next project: blade-style opening */
+.cs-pn .cs-wd{display:inline-block;will-change:transform}
+.cs-pn .cs-ar{display:inline-block}
+.cs-pn{position:relative}
+.cs-pn .abt-pd{display:inline-block;position:static;width:min(22px,.2em);height:min(22px,.2em);margin:0 .14em;border-radius:50%;background:#000;pointer-events:none;vertical-align:.14em}
+@media (min-width:821px){.ab2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ab2-copy{min-width:0}}
+@media (max-width:820px){.ab2 .ab2-ch.full{position:relative;z-index:3;background:#fff}}
+
+/* header blades: hover */
+.kx .kb{pointer-events:auto;cursor:pointer}
+.kx .kb .kt{display:inline-block;transform-origin:0 100%;transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.kx .kb:hover .kt{transform:rotate(-6deg)}
+.kx .kb .kd{transition:transform .35s cubic-bezier(.3,1.7,.5,1);transform-origin:50% 50%}
+.kx .kb:hover .kd{transform:scale(1.9)}
+@media (prefers-reduced-motion:reduce){.kx .kb .kt,.kx .kb .kd{transition:none}.kx .kb:hover .kt{transform:none}}
+
+/* home footer: contacts as rows, same scale as the credits table */
+.ink .fx nav{flex-direction:column;align-items:stretch;gap:0;width:calc(100% - var(--m) * 2);max-width:none;margin:clamp(10px,2vh,24px) auto 0;display:flex}
+.ink .fx nav a{flex-direction:row;justify-content:space-between;align-items:center;gap:16px;border-top:var(--line-rule) solid var(--ink);padding:clamp(4px,1vh,12px) 0 clamp(4px,1.1vh,14px);text-align:left}
+.ink .fx nav a:last-child{border-bottom:0}
+.ink .fx{bottom:72px}
+.ink .fx nav{margin-top:auto!important}
+.ink .fx nav b{flex:0 0 38%;font-size:var(--fs-credit-role);font-weight:400;letter-spacing:0;gap:6px}
+.ink .fx nav small{flex:1;text-align:right;margin:0;font-size:var(--fs-credit-name);font-weight:700;letter-spacing:-.045em;line-height:1.02;transform-origin:100% 100%;transition:rotate .45s cubic-bezier(.3,1.6,.5,1)}
+.ink .fx nav a::after{display:none}
+.ink .fx nav a:hover small,.ink .fx nav a:focus-visible small{rotate:-6deg;text-decoration:none}
+.ink.full .fx nav a{animation:abtRow .6s cubic-bezier(.3,1.35,.5,1) both;animation-delay:calc(450ms + var(--i,0) * 110ms)}
+@keyframes abtRow{from{opacity:0;transform:rotate(-70deg)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ink.full .fx nav a{animation:none}}
+
+.abt-line{display:flex;justify-content:space-between;align-items:center;gap:12px;align-self:stretch;margin-top:clamp(40px,9vh,90px);padding:12px 0 16px;border-top:var(--line-hairline) solid var(--ink);font-size:11px;font-weight:400;letter-spacing:0;color:#000;background:#fff}
+.abt-ft .abt-line{margin-left:0}
+.abt-up{border:0;background:none;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:.25em;padding:0}
+.abt-line-cs{margin:0 var(--m,24px);padding-bottom:8px}
+body[data-view="about"] .ender{display:none!important}
+.fx nav em,.abt-cc i{display:none!important}
+
+/* flat country: turning postcards (sticky: photo, turn, back stays readable) */
+.cs-flip{--fh:clamp(340px,80vh,780px);height:calc(var(--fh) + 150vh);margin:0}
+.cs-flip .cs-fbox{position:sticky;top:max(56px,calc((100vh - var(--fh)) / 2));height:var(--fh);perspective:1800px}
+.cs-flip .cs-fbox>figure{position:absolute;left:50%;top:50%;margin:0;height:100%;width:auto;max-width:100%;aspect-ratio:var(--r);backface-visibility:hidden;transform:translate(-50%,-50%)}
+.cs-flip .cs-fbox>figure img{display:block;width:auto;height:100%;max-width:100%;object-fit:contain}
+.cs-flip .cs-bface{pointer-events:none;box-shadow:0 0 0 1px #000;visibility:hidden}
+@media (max-width:699px){.cs-flip{--fh:clamp(300px,66vh,640px);height:calc(var(--fh) + 130vh)}}
+
+/* flat country: opening reel, postcards dropped one on top of the other */
+.cs-reel{height:calc(var(--n) * 70vh + 30vh);margin:0}
+.cs-reel .cs-rbox{position:sticky;top:56px;height:calc(100vh - 80px);overflow:hidden}
+.cs-reel .cs-rimg{position:absolute;left:50%;top:50%;margin:0;width:max-content;padding:0;box-shadow:0 8px 28px rgba(0,0,0,.16),0 1px 3px rgba(0,0,0,.1);transform:translate(-50%,-50%) translateY(-120vh) rotate(var(--a));will-change:transform}
+.cs-reel .cs-rimg:first-child{transform:translate(-50%,-50%) rotate(var(--a))}
+.cs-reel .cs-rimg img{display:block;height:calc(100vh - 80px - 130px);width:auto;aspect-ratio:4/5;object-fit:cover;max-width:calc(100vw - 48px)}
+.cs-reel .cs-rimg figcaption{display:none;padding:10px 2px 12px;font-family:Georgia,"Times New Roman",serif;line-height:1.15}
+.cs-reel .cs-rimg figcaption span{display:block;font-size:13px}
+.cs-reel .cs-rimg figcaption b{display:block;font-size:20px;font-weight:700;margin-top:2px}
+/* credits: the dots stay put, fixed underneath the headline */
+.cs-cred .cs-huge{order:0}
+.cs-cred .cs-dots{order:1;position:static;transform:none!important;translate:none!important}
+.cs-cred .cs-dot{transform:none!important;translate:none!important}
+
+/* flat country: handwritten greeting over the opening photo */
+@font-face{font-family:"Caveat Hand";src:url("caveat.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+.cs-hand{margin:0;padding:0;height:320vh;position:relative}
+svg.cs-hw{display:block;position:sticky;top:max(60px,calc(50vh - 24vw));width:100%;height:auto;overflow:visible;transform:rotate(-3.2deg);transform-origin:50% 50%}
+/* the first postcard, alone */
+.cs-card1{margin:0;padding:clamp(36px,9vh,90px) 0;display:flex;justify-content:center}
+.cs-card1 figure{margin:0;padding:0;box-shadow:0 8px 28px rgba(0,0,0,.16),0 1px 3px rgba(0,0,0,.1);transform:rotate(-2.4deg)}
+.cs-card1 img{display:block;height:calc(100vh - 150px);width:auto;aspect-ratio:4/5;object-fit:cover;max-width:calc(100vw - 72px)}
+
+/* the pile, held together with the black rubber band */
+.cs-cover{margin:0;padding:clamp(36px,9vh,90px) 0;display:flex;justify-content:center}
+.cs-sec.cs-cover img{display:block;height:calc(100vh - 130px);width:auto;max-width:100%;object-fit:contain;transform:translateY(24vh) rotate(5deg) scale(.92);opacity:0;transition:transform 1.1s cubic-bezier(.2,.7,.2,1),opacity .8s}
+.cs-cover.in img{transform:none;opacity:1}
+@media (prefers-reduced-motion:reduce){.cs-cover img{transform:none;opacity:1;transition:none}}
+
+/* the four peaks, set beside the postcards */
+@font-face{font-family:"KG";src:url(kg.woff2) format("woff2");font-display:swap}
+.cs-rlist{list-style:none;margin:0;padding:0;font-family:inherit;font-size:clamp(14px,1.25vw,19px);line-height:1.5;color:#9a9a9a}
+.cs-rlist li{transition:color .3s}.cs-rlist li.on{color:#000;font-weight:700}
+.cs-rlist li::before{content:"* "}
+.cs-reel .cs-rlist{position:absolute;left:0;bottom:12px;z-index:60}
+.cs-card1{position:relative}
+.cs-sec.cs-card1 img{width:auto;height:calc(100vh - 150px)}
+.cs-card1 .cs-rlist{z-index:5;position:absolute;left:0;bottom:clamp(36px,9vh,90px)}
+@media (max-width:760px){.cs-reel .cs-rlist,.cs-card1 .cs-rlist{font-size:12px;bottom:6px}}
+
+/* flat country: postcards one after another with big sliding type */
+.cs-pk{margin:0}
+.cs-pks{margin:0;padding:clamp(40px,10vh,110px) 0 0;overflow:hidden}
+.cs-pks h2.cs-pkb{margin:0 0 clamp(18px,4vh,40px);padding:0 24px;font-family:inherit;font-weight:700;font-size:clamp(56px,14vw,250px);line-height:.86;letter-spacing:-.05em;color:#000;rotate:-2deg;transform-origin:left center}
+.cs-pks:nth-child(even) h2.cs-pkb{rotate:1.6deg;transform-origin:right center}
+.cs-pks h2.cs-pkb span,.cs-pks h2.cs-pkb small{display:block;font-size:1em;font-weight:700;color:#000;will-change:transform;transform:translateX(-110vw)}
+.cs-pks h2.cs-pkb small{text-align:right;transform:translateX(110vw)}
+.cs-pks figure.cs-pkf{margin:0 0 clamp(20px,6vh,70px);padding:0;width:max-content;max-width:100%;box-shadow:0 8px 28px rgba(0,0,0,.16),0 1px 3px rgba(0,0,0,.1);transform:rotate(var(--a))}
+.cs-pks figure.cs-pkf.l{margin-left:clamp(0px,8vw,140px)}
+.cs-pks figure.cs-pkf.r{margin-left:auto;margin-right:clamp(0px,8vw,140px)}
+.cs-sec.cs-pks figure.cs-pkf img{display:block;width:auto;height:min(82vh,calc(100vw * 1.15));aspect-ratio:4/5;object-fit:cover;max-width:calc(100vw - 48px)}
+@media (prefers-reduced-motion:reduce){.cs-pks h2.cs-pkb span,.cs-pks h2.cs-pkb small{transform:none!important}}
+
+/* flat country: the series overview */
+.cs-series{margin:0;padding:clamp(60px,14vh,140px) 0 clamp(40px,8vh,90px)}
+.cs-series h2{margin:0 0 clamp(20px,5vh,48px);font-family:inherit;font-weight:700;font-size:clamp(44px,9vw,150px);line-height:.9;letter-spacing:-.045em;color:#000}
+.cs-sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,44px) clamp(14px,2.4vw,36px)}
+.cs-sgrid figure{margin:0}
+.cs-scard{position:relative;aspect-ratio:2/3;perspective:1200px;box-shadow:0 8px 28px rgba(0,0,0,.16),0 1px 3px rgba(0,0,0,.1);transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.cs-sec .cs-scard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;backface-visibility:hidden}
+.cs-scard img.bk{transform:rotateY(180deg)}
+.cs-scard.flips{cursor:pointer}
+.cs-scard.flips:hover,.cs-scard.flips.on{transform:rotateY(180deg)}
+@media (hover:hover){.cs-scard.flips.on:hover{transform:rotateY(180deg)}}
+.cs-sgrid figcaption{margin-top:10px;font-size:clamp(13px,1.2vw,18px);font-weight:700;color:#000}
+@media (max-width:760px){.cs-sgrid{grid-template-columns:repeat(2,1fr)}}
+
+/* previous / next project: same hover as the header (tilt + underline) */
+.cs-nav .cs-pn .cs-wd{display:inline-block;transform-origin:0 100%!important;transition:rotate .45s cubic-bezier(.3,1.6,.5,1);text-decoration:underline;text-decoration-color:transparent;text-underline-offset:.08em;text-decoration-thickness:.05em}
+.cs-nav .cs-pn.next .cs-wd{transform-origin:100% 100%!important}
+.cs-nav .cs-pn:hover,.cs-nav .cs-pn:focus-visible{text-decoration:none}
+.cs-nav .cs-pn:hover .cs-wd,.cs-nav .cs-pn:focus-visible .cs-wd{rotate:-6deg;text-decoration-color:currentColor}
+@media (prefers-reduced-motion:reduce){.cs-nav .cs-pn .cs-wd{transition:none}.cs-nav .cs-pn:hover .cs-wd{rotate:none}}
+
+/* postcard titles: letters form a ridge, height sits on the summit */
+.cs-pks h2.cs-pkb{display:flex;flex-direction:column-reverse;align-items:center;text-align:center;rotate:none!important;padding:0 12px}
+.cs-pks h2.cs-pkb span,.cs-pks h2.cs-pkb small{text-align:center}
+.cs-pks h2.cs-pkb span i{display:inline-block;font-style:normal}
+
+/* Stroopalp: 3D card that turns, lies down, gets a stamp and a note */
+.cs-pks.has3d{overflow:visible}
+.c3-wrap{height:560vh;margin:0}
+.c3-stick{position:sticky;top:56px;height:calc(100vh - 80px);display:flex;align-items:center;justify-content:center;--W:min(54vh,58vw)}
+.c3-stage{position:relative;width:calc(var(--W)*1.5);height:calc(var(--W)*1.5);display:flex;align-items:center;justify-content:center;perspective:1600px}
+.c3-card{position:relative;width:var(--W);height:calc(var(--W)*1.5);transform-style:preserve-3d;will-change:transform}
+.c3-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 10px 32px rgba(0,0,0,.18),0 1px 3px rgba(0,0,0,.12);overflow:hidden}
+.c3-face img{width:100%!important;height:100%!important;object-fit:cover;display:block}
+.c3-back{transform:rotateY(180deg);background:#eeede9}
+.c3-land{position:absolute;left:50%;top:50%;width:calc(var(--W)*1.5);height:var(--W);transform:translate(-50%,-50%) rotate(90deg)}
+.c3-land img{position:absolute;inset:0;width:100%!important;height:100%!important;object-fit:cover}
+.c3-frame{position:absolute;left:0;transform-origin:50% 50%;top:50%;width:calc(var(--W)*1.5);height:var(--W);transform:translateY(-50%);pointer-events:none}
+.c3-stamp{position:absolute;right:3.5%;top:6%;width:calc(var(--W)*.255);opacity:0;filter:drop-shadow(0 2px 3px rgba(0,0,0,.3));transform-origin:50% 50%}
+.c3-stamp img{display:block;width:100%;height:auto}
+.c3-pm{position:absolute;right:-1%;top:3%;width:calc(var(--W)*.63);opacity:0;mix-blend-mode:multiply;transform-origin:30% 50%}
+.c3-pm img{display:block;width:100%;height:auto}
+.c3-note{position:absolute;left:8%;top:36%;width:41%;font-family:KG,"Comic Sans MS",cursive;font-size:calc(var(--W)*.052);line-height:1.42;color:#1d2a4a;mix-blend-mode:multiply;filter:url(#c3ink);transform:rotate(-5deg);transform-origin:0 0}
+.c3-note p{margin:0;white-space:nowrap}
+.c3-ch{display:inline-block;text-shadow:0 0 .5px rgba(29,42,74,.55)}
+@media (prefers-reduced-motion:reduce){.c3-wrap{height:auto}.c3-stick{position:static}}
+/* links: tilt like the header */
+.tl{display:inline-block;max-width:100%;transform-origin:0 100%;transition:rotate .45s cubic-bezier(.3,1.6,.5,1)}
+a:hover>.tl,a:focus-visible>.tl{rotate:-6deg;text-decoration:underline;text-decoration-thickness:.08em;text-underline-offset:.16em}
+@media (prefers-reduced-motion:reduce){.tl{transition:none}a:hover>.tl{rotate:none}}
+/* credits: only names that are links tilt (no underline); roles and plain names stay put */
+.cs-people li.on b{text-decoration:none!important}
+.cs-people li span{rotate:none!important}
+.cs-people a b{display:inline-block;transform-origin:0 100%;transition:rotate .45s cubic-bezier(.3,1.6,.5,1)}
+.cs-people a:hover b,.cs-people a:focus-visible b{rotate:-6deg}
+
+.c3-order{display:flex;justify-content:center;padding:10px 20px 90px}
+.c3-btn{display:inline-block;background:#000;color:#fff;padding:18px 28px;font-weight:700;font-size:clamp(16px,1.5vw,22px);letter-spacing:-.02em;text-decoration:none;border-radius:0}
+.c3-btn:focus-visible{outline:var(--line-outline) solid var(--ink);outline-offset:3px}
+.c3-btn{white-space:nowrap;overflow:visible}.c3-btn .tl{max-width:none}
+.c3-btn{display:inline-block!important;width:auto!important;background:transparent!important;color:#000!important;border:var(--line-outline) solid var(--ink);padding:20px 30px;overflow:visible}
+/* work filter bar: everything centred on one line, readout closer */
+@media (min-width:700px){
+  #view-work>.filters{align-items:center;padding-bottom:0}
+  #view-work>.filters .curious-open{top:0;margin-top:0;margin-bottom:0}
+  #view-work>.filters .scales{align-self:center;margin-top:0;margin-bottom:0}
+  #view-work>.filters .scales button{display:flex;align-items:center;justify-content:center;align-self:center}
+  #view-work>.filters .scales i{display:block;align-self:center;justify-self:center;margin:0;position:static}
+  #view-work>.tools{align-items:center}
+}
+
+.c3-order{padding:30px 24px 120px}
+.c3-btn,.c3-btn:hover{border:0!important;padding:0!important;font-size:clamp(56px,10vw,150px)!important;line-height:.9;letter-spacing:-.06em;font-weight:700;text-align:center;color:#000!important;background:none!important}
+.c3-btn:hover .tl{text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:.1em}
+.c3-btn .tl{transform-origin:0 100%}
+/* flat country: no picture under the credits */
+.cs-whole.nosheet .cs-sheet-box>.ng-row,.cs-whole.nosheet .cs-sheet-box .ng-row{display:none!important}
+.cs-whole.nosheet .cs-sheet-wrap{height:auto!important;min-height:0!important}
+/* credits: spec table */
+.cs-cred.v4.spec{display:block}
+.cs-cred.v4.spec .cs-dots{display:none}
+.cs-cred.v4.spec .cs-huge{max-width:none;width:auto;grid-column:auto;font-size:var(--fs-credits-title);margin-bottom:clamp(18px,3vh,32px)}
+.cs-cred.v4.spec .cs-people{display:block;margin:0;width:100%}
+.cs-cred.v4.spec .cs-people li{display:flex;align-items:center;justify-content:space-between;gap:20px;border:0;border-top:var(--line-rule) solid var(--ink);padding:12px 0 14px}
+.cs-cred.v4.spec .cs-people li:last-child{border-bottom:var(--line-rule) solid var(--ink)}
+.cs-cred.v4.spec .cs-people li span{order:0;flex:0 0 38%;font-size:var(--fs-credit-role);color:#000;margin:0}
+.cs-cred.v4.spec .cs-people li b{order:1;flex:1;text-align:right;font-size:var(--fs-credit-name);letter-spacing:-.045em;line-height:1.02;font-weight:700;text-decoration:none!important;transform-origin:100% 100%}
+.cs-cred.v4.spec .cs-small{margin:14px 0 0}
+.cs-cred.v4.spec:not(.open) .cs-people li b{rotate:-80deg;opacity:0}
+.cs-cred.v4.spec:not(.open) .cs-people li span{opacity:0}
+.cs-cred.v4.spec .cs-people li b{transition:rotate .9s cubic-bezier(.3,1.5,.5,1) var(--d,0s),opacity .4s ease var(--d,0s)}
+.cs-cred.v4.spec .cs-people li span{transition:opacity .5s ease calc(var(--d,0s) + .5s)}
+@media (max-width:760px){.cs-cred.v4.spec .cs-people li{flex-direction:column;align-items:flex-start;gap:4px}.cs-cred.v4.spec .cs-people li b{text-align:left;transform-origin:0 100%}.cs-cred.v4.spec .cs-people li span{flex:none}}
+@media (prefers-reduced-motion:reduce){.cs-cred.v4.spec .cs-people li b,.cs-cred.v4.spec .cs-people li span{transition:none;rotate:none!important;opacity:1!important}}
+.cs-whole.nosheet .cs-sheet-box{transform:none!important;opacity:1!important;width:auto!important;height:auto!important}
+.cs-whole.nosheet,.cs-whole.nosheet .cs-sheet-wrap{overflow:visible!important}
+/* order link in an outline box */
+.c3-order{padding:30px 24px 120px}
+.c3-btn,.c3-btn:hover{display:inline-block!important;border:0!important;padding:0!important;background:none!important;color:#000!important;font-size:var(--fs-order-link)!important;line-height:.9;letter-spacing:-.06em;text-align:center}
+.c3-btn .tl{transform-origin:0 100%}
+.c3-btn:hover .tl{text-decoration:underline;text-decoration-thickness:.05em;text-underline-offset:.1em}
+/* design system sync: dots not squares, previous/next without underline and with 4:3 preview, "Fold it back up." tilts */
+.head-nav a::before,.filters button::before{border-radius:var(--radius-dot)}
+.cs-nav .cs-pn:hover .cs-wd,.cs-nav .cs-pn:focus-visible .cs-wd{text-decoration-color:transparent}
+.cs-pv p{display:none}
+.cs-pv img,.cs-pv svg{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.to-top{text-decoration:none}
+.to-top>span{display:inline-block;transform-origin:0 100%;transition:rotate .45s cubic-bezier(.3,1.6,.5,1);text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px}
+.to-top:hover>span,.to-top:focus-visible>span{rotate:-6deg;text-decoration-color:currentColor}
+@media (prefers-reduced-motion:reduce){.to-top>span{transition:none}.to-top:hover>span{rotate:none}}
+.cs-ovb,.cs-head .cs-strip{display:none!important}
+
+.abt-copy{margin:0 auto;font-size:var(--fs-caption);color:var(--ink)}
+
+/* nothing hangs below the bottom line */
+main:has(.abt-line){padding-bottom:0!important}
+.abt-line{padding-bottom:16px!important}
+.ender{padding-bottom:16px!important}
+
+/* footer always fits one screen: sizes follow the height as well as the width */
+.ink .fx .cross{width:clamp(36px,8vh,120px);margin-bottom:clamp(4px,1vh,14px)}
+.ink .fx h2{font-size:clamp(44px,min(14vw,15vh),220px)}
+.ink .fx h3{font-size:clamp(15px,min(1.7vw,2.8vh),26px)}
+.ink .fx p{font-size:clamp(12px,min(1.15vw,1.9vh),18px);margin-top:4px;line-height:1.3}
+.ink .fx .copy{margin-top:clamp(4px,1vh,14px)}
+.ink .fx nav small{font-size:clamp(18px,min(3.4vw,5vh),52px)}
+.ink .fx nav a{padding:clamp(3px,.8vh,12px) 0 clamp(3px,.9vh,14px)}
+.ink .fx h2{margin-bottom:.12em}
+.ink .fx .cross{margin-top:clamp(4px,1.2vh,14px)}
+.ink .fx nav small{font-size:var(--fs-header-name);letter-spacing:-.035em}
+/* footer text = the size of the name in the header */
+.ink .fx{--hn:clamp(16px,2.5vw,50px)}
+@media (max-width:699px){.ink .fx{--hn:20px}}
+.ink .fx nav small,.ink .fx h3,.ink .fx p{font-size:var(--hn)!important;letter-spacing:-.035em}
+.ink .fx p{font-weight:400;line-height:1.25;letter-spacing:-.02em;max-width:26em}
+.ink .fx h3{line-height:1.1}
+.ink .fx h2{font-size:clamp(40px,min(14vw,11.5vh),200px);margin-bottom:.2em}
+.ink .fx .cross{width:clamp(28px,6vh,100px)}
+.ink .fx p{max-width:44em}
+.ink .fx nav a{padding:clamp(2px,.5vh,10px) 0 clamp(2px,.6vh,12px)}
+/* calm entrance for the contact rows: a short fade, no swing */
+@keyframes abtRow{from{opacity:0}to{opacity:1}}
+.ink.full .fx nav a{animation:abtRow .3s ease-out both;animation-delay:calc(200ms + var(--i,0) * 50ms)}
+.ink .fx h2{margin-bottom:.32em}
+/* footer copy: straight, black, bold; more air around the headline; a bigger cross */
+.ink .fx .copy h3,.ink .fx .copy p{rotate:none!important;transform:none!important;color:#000;font-weight:700}
+.ink .fx h2{margin-bottom:.4em}
+.ink .fx .cross{width:clamp(40px,8.5vh,130px);margin-bottom:clamp(8px,2vh,24px)}
+.ink .fx .copy{margin-top:clamp(4px,1.2vh,16px)}
+@media (max-height:620px){.ink .fx h2{margin-bottom:.22em}.ink .fx .cross{margin-bottom:4px;width:clamp(32px,7vh,60px)}}
+/* the headline is the highlight; the copy under it is bold but small */
+.ink .fx .copy h3,.ink .fx .copy p{font-size:calc(var(--hn) * .6)!important;line-height:1.2;letter-spacing:-.02em}
+.ink .fx p{margin-top:2px;max-width:40em}
+.ink .fx h2{font-size:clamp(56px,min(18vw,23vh),300px);margin-bottom:.12em}
+@media (max-height:620px){.ink .fx h2{font-size:clamp(48px,min(17vw,16vh),280px);margin-bottom:.1em}}
+.ink .fx{opacity:clamp(0,calc((var(--a,0) - .55) * 2.2),1)}
+.ink .fx .cross{margin-top:auto}
+/* plus and word are one unit: the plus is sized from the headline and sits right on it */
+.ink .fx{--hs:clamp(56px,min(18vw,23vh),300px)}
+@media (max-height:620px){.ink .fx{--hs:clamp(48px,min(17vw,16vh),280px)}}
+.ink .fx h2{font-size:var(--hs);margin-bottom:.12em}
+.ink .fx .cross{width:calc(var(--hs) * .42);margin-bottom:calc(var(--hs) * .08)}
+/* in the footer nothing moves in the header: the pulsing dot holds still */
+body:has(.ink:not(.off)) .head-name .dot{animation-play-state:paused!important}
+/* footer: the grid underneath never reacts; the big word has no hover effect */
+body:has(.ink:not(.off)) #view-work .grid,body:has(.ink:not(.off)) #view-work .filters{pointer-events:none!important}
+/* the cross is a bit thicker, in proportion to the word */
+.ink .fx .cross{background:linear-gradient(#000,#000) center/100% max(4px,calc(var(--hs) * .03)) no-repeat,linear-gradient(#000,#000) center/max(4px,calc(var(--hs) * .03)) 100% no-repeat}
+/* content scales with the tile while it opens (container units of the panel) */
+.ink .fx{--hs:clamp(56px,min(18cqw,23cqh),300px);--hn:clamp(16px,2.5cqw,50px)}
+@media (max-height:620px){.ink .fx{--hs:clamp(48px,min(17cqw,16cqh),280px)}}
+@media (max-width:699px){.ink .fx{--hn:20px}}
+.ink .fx .cross{margin-bottom:calc(var(--hs) * .14)}
+.ink .fx h2{margin-bottom:.3em}
+/* the plus on the small tile: no black circle; it simply turns, like the cross in the footer */
+.ink .panel-one a.plus{transition:transform .5s cubic-bezier(.3,1.5,.5,1)!important}
+.ink .panel-one.rest a.plus:hover,.ink .panel-one.rest a.plus:focus-visible,.ink .panel-one a.plus:hover,.ink .panel-one a.plus:focus-visible{background:none!important;transform:translate(-50%,-50%) rotate(90deg)!important}
+.ink .panel-one.rest a.plus:hover::before,.ink .panel-one.rest a.plus:hover::after,.ink .panel-one.rest a.plus:focus-visible::before,.ink .panel-one.rest a.plus:focus-visible::after{opacity:0!important}
+@media (prefers-reduced-motion:reduce){.ink .panel-one a.plus{transition:none!important}}
+/* mobile footer: label above value, so the email always fits; calmer spacing */
+@media (max-width:699px){
+  .ink .fx nav a{flex-direction:column;align-items:flex-start;gap:0;padding:clamp(8px,1.6vh,14px) 0 clamp(8px,1.8vh,16px)}
+  .ink .fx nav b{flex:none;font-size:12px}
+  .ink .fx nav small{flex:none;align-self:stretch;text-align:left;font-size:clamp(15px,5.2vw,22px)!important;white-space:nowrap;transform-origin:0 100%}
+  .abt-copy{margin:0}
+  .ink .fx .cross{width:calc(var(--hs) * .5)}
+}
+/* no black circle anywhere: the invisible grid plus stays still, even on keyboard focus */
+.tile-plus:hover,.tile-plus:focus-visible,.grid .tile .tile-plus:hover,.grid .tile .tile-plus:focus-visible{background:transparent!important;transform:none!important;outline:none}
+.tile-plus:hover::before,.tile-plus:hover::after,.tile-plus:focus-visible::before,.tile-plus:focus-visible::after{opacity:0!important}
+
+/* Say hello: the contact table drops in under the header, same rows as the footer */
+.hello{position:fixed;left:0;right:0;z-index:25;background:#fff;color:#000;padding:0 var(--m,24px);border-bottom:var(--line-rule) solid #000;clip-path:inset(0 0 100% 0);transition:clip-path .45s cubic-bezier(.3,0,.2,1)}
+.hello.in{clip-path:inset(0)}
+.hello a{display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:var(--line-rule) solid #000;padding:clamp(10px,1.6vh,18px) 0 clamp(11px,1.8vh,20px);color:#000;text-decoration:none}
+.hello a:first-child{border-top:0}
+.hello b{flex:0 0 38%;font-size:var(--fs-credit-role);font-weight:400;letter-spacing:0}
+.hello small{flex:1;text-align:right;font-size:var(--fs-header-name);font-weight:700;letter-spacing:-.035em;line-height:1.02;transform-origin:100% 100%;transition:rotate .45s cubic-bezier(.3,1.6,.5,1)}
+.hello a:hover small,.hello a:focus-visible small{rotate:-6deg}
+@media (max-width:699px){.hello a{flex-direction:column;align-items:flex-start;gap:0}.hello b{flex:none;font-size:12px}.hello small{flex:none;text-align:left;transform-origin:0 100%;font-size:clamp(15px,5.2vw,22px)}}
+@media (prefers-reduced-motion:reduce){.hello{transition:none}.hello small{transition:none}.hello a:hover small{rotate:none}}
+/* credits on the project pages: same sizes as the contact table */
+.cs-cred.v4.spec .cs-people li b{font-size:var(--fs-header-name);letter-spacing:-.035em}
+@media (max-width:699px){.cs-cred.v4.spec .cs-people li b{font-size:20px}}
+.abt-line-cs{margin-left:var(--m);margin-right:var(--m)}
+.swap{display:none!important}
+
+/* About: the full footer as a static section (same look as the Work footer) */
+.abt-ft2{--hs:clamp(56px,min(18vw,26vh),300px);--hn:clamp(16px,2.5vw,50px);align-items:stretch;text-align:center;min-height:calc(100vh - var(--head,60px));min-height:calc(100svh - var(--head,60px));padding:clamp(32px,6vh,80px) var(--m,24px) 0;border-top:var(--line-rule) solid #000;display:flex;flex-direction:column}
+.abt-ft2 .abt-cross{align-self:center;margin-top:auto;width:calc(var(--hs)*.42);aspect-ratio:1;margin-bottom:calc(var(--hs)*.14);background:linear-gradient(#000,#000) center/100% max(4px,calc(var(--hs)*.03)) no-repeat,linear-gradient(#000,#000) center/max(4px,calc(var(--hs)*.03)) 100% no-repeat}
+.abt-ft2 h2{margin:0 0 .3em;font-size:var(--hs);font-weight:700;letter-spacing:-.05em;line-height:.9;white-space:nowrap}
+.abt-ft2 .abt-copy2{margin-bottom:clamp(24px,5vh,56px)}
+.abt-ft2 .abt-copy2 h3,.abt-ft2 .abt-copy2 p{margin:0 auto;font-size:calc(var(--hn)*.6);font-weight:700;color:#000;line-height:1.2;letter-spacing:-.02em}
+.abt-ft2 .abt-copy2 p{max-width:40em;margin-top:2px}
+.abt-ft2 .abt-rows{display:flex;flex-direction:column;margin-top:auto}
+.abt-ft2 .abt-rows a{display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:var(--line-rule) solid #000;padding:clamp(8px,1.4vh,14px) 0 clamp(9px,1.6vh,16px);color:#000;text-decoration:none;text-align:left}
+.abt-ft2 .abt-rows a:last-child{border-bottom:0}
+.abt-ft2 .abt-rows b{flex:0 0 38%;font-size:var(--fs-credit-role);font-weight:400;letter-spacing:0}
+.abt-ft2 .abt-rows small{flex:1;text-align:right;font-size:var(--hn);font-weight:700;letter-spacing:-.035em;line-height:1.02;transform-origin:100% 100%;transition:rotate .45s cubic-bezier(.3,1.6,.5,1)}
+.abt-ft2 .abt-rows a:hover small,.abt-ft2 .abt-rows a:focus-visible small{rotate:-6deg}
+.abt-ft2 .abt-line{margin-top:0;border-top:var(--line-rule) solid #000;gap:12px}
+@media (max-width:699px){.abt-ft2{--hn:20px}.abt-ft2 .abt-rows a{flex-direction:column;align-items:flex-start;gap:0}.abt-ft2 .abt-rows b{flex:none;font-size:12px}.abt-ft2 .abt-rows small{flex:none;text-align:left;transform-origin:0 100%;font-size:clamp(15px,5.2vw,22px);white-space:nowrap}.abt-ft2 .abt-cross{width:calc(var(--hs)*.5)}}
+@media (prefers-reduced-motion:reduce){.abt-ft2 .abt-rows small{transition:none}.abt-ft2 .abt-rows a:hover small{rotate:none}}
+.abt-ft2{--hs:clamp(56px,min(18vw,20vh),300px);padding-top:clamp(20px,3vh,48px)}
+.abt-ft2 .abt-rows a{padding:clamp(6px,1.1vh,12px) 0 clamp(7px,1.3vh,14px)}
+.abt-ft2 .abt-copy2{margin-bottom:clamp(16px,3vh,40px)}
+@media (max-width:699px){.abt-ft2 .abt-line{white-space:nowrap;font-size:11px}.abt-ft2 .abt-line .abt-tm{display:none}.abt-ft2 .abt-line{justify-content:space-between}}
+.ink .fx p{max-width:min(64em,100%)}.abt-ft2 .abt-copy2 p{max-width:min(64em,100%)}
+.abt-line-cs{margin-left:0!important;margin-right:0!important}
+@media (max-width:699px){.abt-line .abt-copy{display:none}.abt-line{justify-content:space-between}}
+/* small footer: no underline (it only appears on hover, with the -6deg tilt), and the line always sits at the very bottom of the screen */
+.abt-up{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:.25em;display:inline-block;transform-origin:0 100%;transition:rotate .45s cubic-bezier(.3,1.6,.5,1),text-decoration-color .2s}
+.abt-up:hover,.abt-up:focus-visible{rotate:-6deg;text-decoration-color:currentColor}
+@media (prefers-reduced-motion:reduce){.abt-up{transition:none}.abt-up:hover{rotate:none}}
+main.cs-page{position:relative;min-height:100vh;min-height:100svh;padding-bottom:48px!important;box-sizing:border-box}
+main.cs-page>.abt-line-cs{position:absolute;left:var(--m,24px);right:var(--m,24px);bottom:0;margin:0!important}
+/* Who's this?: the line under the header is the progress bar (grey track, black fill, same 1px) */
+body[data-view="about"] .head{border-bottom-color:#d9d9d9}
+body[data-view="about"] .head::after{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:calc(var(--aprog,0) * 100%);background:#000;pointer-events:none}
+
+
+/* End of a case: credits, previous / next, footer. One rhythm, 48 / 8 / 48 (variant "tight"). */
+.cs-sec.cs-cred{padding-bottom:0!important;margin-bottom:0!important}
+.cs-sec.cs-nav{padding:48px 0 48px!important;gap:8px!important}
+.cs-sec.ending{padding:0!important}
+
+/* No "All assets" overview on any case. */
+
+/* More green. Less heat.: the type animations and drawings sit staggered, not in a row. */
+.cs-detail.gz-t1 .cs-a{margin-left:6%!important;width:36%!important}
+.cs-detail.gz-t2 .cs-a{margin-left:auto!important;margin-right:8%!important;width:42%!important}
+.cs-detail.gz-t3 .cs-a{margin-left:22%!important;width:34%!important}
+.cs-pair.gz-pa{grid-template-columns:50% 40%;justify-content:space-between;padding:0 4% 0 0}.cs-pair.gz-pa>:nth-child(2){margin-top:14%}
+.cs-pair.gz-pb{grid-template-columns:40% 50%;justify-content:space-between;padding:0 0 0 4%}.cs-pair.gz-pb>:nth-child(1){margin-top:10%}
+@media (max-width:700px){.cs-detail.gz-t1 .cs-a{margin-left:4%!important;width:54%!important}.cs-detail.gz-t2 .cs-a{margin-right:4%!important;width:54%!important}.cs-detail.gz-t3 .cs-a{margin-left:20%!important;width:54%!important}.cs-pair.gz-pa{grid-template-columns:54% 40%}.cs-pair.gz-pb{grid-template-columns:40% 54%}}
+
+.cs-loop video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#d9f7ff}
+
+/* The bee: the one special thing in More green. Less heat. */
+.cs-bee{height:0!important;margin:0!important;padding:0!important;border:0}
+.gz-bee{position:fixed;left:0;top:0;z-index:30;height:auto;pointer-events:auto;cursor:pointer;will-change:transform;-webkit-user-drag:none;user-select:none}
+.cs-pair.gz-pc{grid-template-columns:46% 38%;justify-content:space-between;padding:0 6% 0 0}.cs-pair.gz-pc>:nth-child(2){margin-top:12%}
+@media (max-width:700px){.cs-pair.gz-pc{grid-template-columns:54% 40%;padding:0}}
+.cs-pair.gz-pv{grid-template-columns:34% 34%;justify-content:space-around;align-items:start}.cs-pair.gz-pv .cs-film{margin:0}.cs-pair.gz-pv video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#d9f7ff}.cs-pair.gz-pv>:nth-child(2){margin-top:12%}
+@media (max-width:700px){.cs-pair.gz-pv{grid-template-columns:44% 44%}}
+
+/* Stand drawings stacked; each one is drawn in from the left, tied to the scroll position. */
+.gz-plans{display:grid;gap:clamp(28px,6vh,72px)}
+.gz-row{--p:0}.gz-row:not(.drawn)>*{clip-path:inset(0 calc((1 - var(--p,0)) * 100%) 0 0);opacity:calc(.15 + var(--p,0) * .85)}
+.gz-row img{width:100%;height:auto;display:block}
+@media (prefers-reduced-motion:reduce){.gz-row>*{clip-path:none;opacity:1;transform:none}}
+/* More green. Less heat.: roomier gaps between the pictures (standard is 30px). */
+main:has(.cs-whole) .gz-plans{gap:clamp(48px,7vw,104px)}
+.cs-sec.cs-loop video{width:76%;margin-left:auto}
+@media (max-width:700px){.cs-sec.cs-loop video{width:88%}}
+main:has(.cs-whole)>.cs-whole{padding-top:clamp(24px,4vw,48px)}
+.cs-pair.gz-pd{grid-template-columns:50% 40%;justify-content:space-between;padding:0 3% 0 0}.cs-pair.gz-pd>:nth-child(2){margin-top:10%}
+@media (max-width:700px){.cs-pair.gz-pd{grid-template-columns:54% 40%;padding:0}}
+
+@font-face{font-family:"HNHv";src:url(just/gz-hv.woff2) format("woff2");font-weight:900;font-display:swap}
+.gz-typo{padding:0}
+.gz-tl{font:900 clamp(44px,14.5vw,300px)/1.08 "HNHv","Helvetica Neue",Helvetica,Arial,sans-serif;color:#00324f;display:flex;flex-direction:column;letter-spacing:-.01em}
+.gz-mid{display:block;height:1.3em;margin:-.11em 0;overflow:hidden;color:#80b31f}
+.gz-band{display:block}.gz-band>span{display:block;height:1.3em;line-height:1.3}
+
+.gz-row.drawn{position:relative}
+.gz-row.drawn .gz-still{position:absolute;inset:0;opacity:0;z-index:2}.gz-row.drawn .gz-svg{pointer-events:none}
+.gz-svg{display:block;width:100%;height:auto;overflow:visible}
+.gz-svg *{vector-effect:none}
+.gz-svg .gz-k line,.gz-svg .gz-k path,.gz-svg .gz-b path,.gz-svg .gz-m line{stroke-dasharray:1;stroke-linecap:butt}
+.gz-svg{--t:max(0,min(1,(var(--p) - .5) / .4))}
+.gz-svg .gz-k line,.gz-svg .gz-k path{stroke-dashoffset:calc(1 - max(0, min(1, (var(--p) - .02 - var(--i,0) * .3) / .2)))}
+.gz-svg .gz-m line{stroke-dashoffset:calc(1 - max(0, min(1, (var(--p) - .4 - var(--i,0) * .2) / .15)))}
+.gz-svg .gz-x{opacity:max(0, min(1, (var(--p) - .62) / .15))}
+.gz-svg .gz-wipe{transform-box:fill-box;transform-origin:0 0;transform:scaleX(var(--t))}
+.gz-svg .gz-scan{stroke:#80b31f;stroke-width:5;transform:translateX(calc(var(--t) * var(--w)));opacity:max(0,min(1,var(--t) * 40,(1 - var(--t)) * 40))}
+.gz-svg .gz-b{opacity:1;transform-box:fill-box;transform-origin:50% 100%;transform:scale(calc(.55 + .45 * max(0,min(1,(var(--p) - .78) / .2))),max(.02,min(1,(var(--p) - .76) / .22)))}
+.gz-svg .gz-b path{stroke-dashoffset:0;stroke-dasharray:none}
+.gz-svg .gz-tex{opacity:1}
+
+main:has(.cs-whole)>.cs-sec:has(+ .cs-nav):not(.cs-nav):not(.cs-whole){margin-top:clamp(24px,4vw,48px)}
+
+.cs-pat{--q:0;display:grid;gap:0;overflow:hidden;padding:0}
+.cs-pat .pt-b{display:block;width:100%;overflow:hidden}
+.cs-pat .pt-bg-blue{background:#1d4a9c}.cs-pat .pt-bg-yellow{background:#f6e56c}
+.cs-pat .pt-b{clip-path:inset(0 calc((1 - max(0, min(1, (var(--q) - .04 - var(--n,0) * .045) / .2))) * 100%) 0 0)}
+.cs-pat .pt-b:nth-child(even){clip-path:inset(0 0 0 calc((1 - max(0, min(1, (var(--q) - .04 - var(--n,0) * .045) / .2))) * 100%))}
+.cs-pat .pt-g{transform:translateX(calc(var(--d,1) * (var(--q) - .5) * 2 * var(--P,100) * 1px))}
+.cs-pat .pt-c{transform-box:fill-box;transform-origin:center;transform:scale(max(0, min(1, (var(--q) - .1 - var(--i,0) * .12) / .1)))}
+.cs-pat .pt-t{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(max(0, min(1, (var(--q) - .12 - var(--i,0) * .12) / .1)))}
+.cs-pat .pt-l{transform-box:fill-box;transform-origin:0 50%;transform:scaleX(max(0, min(1, (var(--q) - .04 - var(--i,0) * .03) / .18)))}
+.cs-pat.calm .pt-b{clip-path:none}.cs-pat.calm .pt-g,.cs-pat.calm .pt-c,.cs-pat.calm .pt-t,.cs-pat.calm .pt-l{transform:none}
+
+.cs-kf{--q:0}
+.kf{position:relative;container-type:inline-size;aspect-ratio:1172/612;width:100%}
+.kf-in{position:absolute;inset:.55cqw;overflow:hidden;clip-path:inset(calc((1 - max(0, min(1, (var(--q) - .34) / .24))) * 50%) calc((1 - max(0, min(1, (var(--q) - .34) / .24))) * 50%))}
+.kf-in .cs-a,.kf-in>*{width:100%;height:100%;margin:0}
+.kf-in img{width:100%;height:100%;object-fit:cover;display:block}
+.kf-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.kf-a{stroke-dasharray:1;stroke-dashoffset:calc(1 - max(0, min(1, (var(--q) - .02) / .34)))}
+.kf-m{stroke-dasharray:1;stroke-dashoffset:calc(1 - max(0, min(1, (var(--q) - .02) / .34)))}
+.kf-a{stroke-linecap:square}
+.cs-kf.calm .kf-in{clip-path:none}.cs-kf.calm .kf-a,.cs-kf.calm .kf-m{stroke-dashoffset:0}
+
+/* Link to the live website at the end of a case */
+.cs-live{padding:clamp(40px,8vw,120px) 0;text-align:center}
+.cs-live a{display:inline-block;color:#000;text-decoration:none;transform-origin:50% 100%;transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.cs-live-h{display:block;max-width:none;font-size:clamp(40px,8.5vw,140px);font-weight:700;letter-spacing:-.055em;line-height:.95}
+.cs-live-s{font-size:clamp(15px,1.4vw,20px);font-weight:400;letter-spacing:0;text-decoration:underline;text-underline-offset:.2em}
+.cs-live a:hover,.cs-live a:focus-visible{transform:rotate(-6deg);outline:0}
+@media (prefers-reduced-motion:reduce){.cs-live a{transition:none}}
+
+/* Stormvloed: all website screens share one size, all mobile screens another */
+.cs-detail.sv-d1 .cs-a{width:54%!important;margin-right:6%!important}
+.cs-detail.sv-d2 .cs-a,.cs-detail.sv-d3 .cs-a,.cs-detail.sv-d4 .cs-a,.cs-detail.sv-d5 .cs-a{width:48%!important}
+.cs-detail.sv-d5 .cs-a,.cs-detail.sv-d3 .cs-a{margin-left:8%!important;margin-right:0!important}
+.cs-detail.sv-d2 .cs-a,.cs-detail.sv-d4 .cs-a{margin-right:8%!important;margin-left:0!important}
+.cs-detail.sv-d6 .cs-a{width:26%!important;margin-right:22%!important}
+.cs-pair.sv-pp{grid-template-columns:26% 26%;justify-content:center;gap:10%}.cs-pair.sv-pp>:nth-child(2){margin-top:22%}
+@media (max-width:700px){.cs-detail.sv-d1 .cs-a{width:84%!important;margin-right:4%!important}.cs-detail.sv-d2 .cs-a,.cs-detail.sv-d3 .cs-a,.cs-detail.sv-d4 .cs-a,.cs-detail.sv-d5 .cs-a{width:80%!important}.cs-detail.sv-d3,.cs-detail.sv-d4{margin-top:24px}.cs-detail.sv-d5 .cs-a,.cs-detail.sv-d3 .cs-a{margin-left:4%!important}.cs-detail.sv-d2 .cs-a,.cs-detail.sv-d4 .cs-a{margin-right:4%!important}.cs-detail.sv-d6 .cs-a{width:40%!important;margin-right:12%!important}.cs-pair.sv-pp{grid-template-columns:40% 40%;gap:6%}}
+@media (max-width:700px){.cs-detail.sv-d6 .cs-a{width:42%!important;margin-right:12%!important}.cs-pair.sv-pp{grid-template-columns:40% 34%;gap:6%;padding:0 0 0 6%}}
+
+.cs-wm{padding:clamp(24px,5vw,72px) 0}.cs-wm svg{display:block;width:100%;height:auto;overflow:hidden}
+.cs-wm{--q:0}
+/* the letters rise one after the other, like water coming in */
+.cs-wm .wm-l{--t:max(0, min(1, calc(var(--q) * 1.6 - var(--i) * .07)));--u:calc(1 - var(--t));transform-box:fill-box;transform:translateY(calc(var(--u) * var(--u) * var(--u) * 112%))}
+@media (prefers-reduced-motion:reduce){.cs-wm .wm-l{transform:none}}
+.cs-live-h{text-decoration:none}
+
+/* Stormvloed: orange cursor dot (only on this case) */
+.sv-dotanchor{display:none}
+.sv-dot{position:fixed;left:0;top:0;z-index:9999;width:14px;height:14px;border-radius:50%;background:#ff5f13;pointer-events:none;opacity:0;transition:width .25s cubic-bezier(.3,1.6,.5,1),height .25s cubic-bezier(.3,1.6,.5,1),background .2s,border-color .2s,opacity .2s;border:2px solid transparent;box-sizing:border-box}
+.sv-dot.on{opacity:1}.sv-dot.big{width:46px;height:46px;background:transparent;border-color:#ff5f13}
+/* Stormvloed: the shapes rise one after another, like the loading screen on the website */
+.sv-art svg{display:block;width:100%;height:auto}
+.sv-art{--q:0;--b:0;height:320vh}
+.sv-art .sv-pin{position:sticky;top:0;height:100vh;display:flex;align-items:center}
+.sv-art .sv-ar{transform-box:fill-box}
+.sv-art .sv-a{--t:max(0, min(1, calc(var(--q) * 1.5 - var(--i) * .22)));--u:calc(1 - var(--t));--v:max(0, min(1, calc(var(--b) * 3.2 - var(--i) * .3)));transform:translateY(calc((var(--u) * var(--u) * var(--u) + var(--v) * var(--v) * var(--v)) * 105%))}
+.sv-art .sv-w{--t:max(0, min(1, calc((var(--b) - .52) * 2.1)));--u:calc(1 - var(--t));transform:translateY(calc(var(--u) * var(--u) * var(--u) * 105%))}
+@media (prefers-reduced-motion:reduce){.sv-art{height:auto}.sv-art .sv-pin{position:static;height:auto}.sv-art .sv-a{transform:translateY(105%)}.sv-art .sv-w{transform:none}}
+
+/* Stormvloed: logo with clear-space guides; clear space = height of the letters */
+.cs-wm{container-type:inline-size;--l:0}
+.cs-wm .wm-zone{position:relative;width:59.2cqw;margin:0 auto;padding:13.73cqw 13.73cqw 13.53cqw;box-sizing:content-box}
+.cs-wm .wm-g{position:absolute;background:#000;pointer-events:none;--a:max(0,min(1,calc(var(--l) * 2.2 - var(--k) * .3)))}
+.cs-wm .wm-gt,.cs-wm .wm-gb,.cs-wm .wm-ft,.cs-wm .wm-fb{left:0;right:0;height:1px;transform-origin:0 0;transform:scaleX(var(--a))}
+.cs-wm .wm-gl,.cs-wm .wm-gr,.cs-wm .wm-fl,.cs-wm .wm-fr{top:0;bottom:0;width:1px;transform-origin:0 0;transform:scaleY(var(--a))}
+.cs-wm .wm-gt{top:13.73cqw}.cs-wm .wm-gb{bottom:13.73cqw}.cs-wm .wm-ft{top:0}.cs-wm .wm-fb{bottom:0}
+.cs-wm .wm-gl{left:13.73cqw}.cs-wm .wm-gr{right:13.73cqw}.cs-wm .wm-fl{left:0}.cs-wm .wm-fr{right:0}
+@media (prefers-reduced-motion:reduce){.cs-wm .wm-g{transform:none}}
+
+/* Stormvloed: the logo stays pinned while it builds up */
+.cs-wm{padding:0;height:280vh}
+.cs-wm .wm-pin{position:sticky;top:0;height:100vh;display:flex;align-items:center;justify-content:center}
+@media (prefers-reduced-motion:reduce){.cs-wm{height:auto;padding:clamp(24px,5vw,72px) 0}.cs-wm .wm-pin{position:static;height:auto}}
+
+/* ==== Case rhythm: ONE spacing system for every case page ====
+   Two real gaps: close (s1) and standard (s2). s3 is kept as an alias of s2.
+   --s1 close   : text introducing its image, and small pieces that belong together (details, pairs, trios)
+   --s2 between : image after image
+   --s3 = s2    : a new text block gets the same gap as everything else
+   Spacing is only ever set as margin-top of the following block, never as padding or margin-bottom.
+   End of case (credits, navigation, footer) keeps its own 48 / 8 / 48. */
+main.cs-page{--s1:clamp(24px,3vw,40px);--s2:clamp(48px,6vw,88px);--s3:var(--s2)}
+main.cs-page>section:where(:not(.cs-whole,.cs-nav,.cs-end,.cs-cred,.ending)){--gap:var(--s2);margin-top:var(--gap);margin-bottom:0}
+main.cs-page>section.cs-text{--gap:var(--s3);padding-top:0;padding-bottom:0}
+main.cs-page>section.cs-text+section:not(.cs-text){--gap:var(--s1)}
+main.cs-page>:is(.cs-detail,.cs-pair,.cs-trio,.cs-asym,.cs-two3)+:is(.cs-detail,.cs-pair,.cs-trio,.cs-asym,.cs-two3){--gap:var(--s1)}
+main.cs-page>section:first-of-type{margin-top:0}
+
+/* Summer of Dreams: film, full width */
+.cs-film1 video{display:block;width:100%;height:auto;background:#000}
+
+/* Summer of Dreams: vector logo and the Vimeo film */
+.cs-sdlogo svg{display:block;width:min(100%,920px);height:auto;margin:0 auto}
+.cs-vimeo .cs-vbox{position:relative;width:min(100%,560px);aspect-ratio:4/5;margin:0 auto;background:#000}
+.cs-vimeo iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+.cs-vimeo2{display:flex;gap:var(--s1);justify-content:center;align-items:flex-start}
+.cs-vimeo2 .cs-vbox{width:auto;flex:1 1 0;max-width:560px}
+
+.cs-mpair{display:grid;grid-template-columns:1fr 1fr;gap:var(--s1);align-items:start}
+.cs-mpair>*{margin:0;width:100%}
+.cs-mpair .cs-mbox{aspect-ratio:1821/2576;overflow:hidden;background:#000}
+.cs-mpair .cs-mbox video{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:700px){.cs-mpair{grid-template-columns:1fr}}
+
+/* Summer of Dreams: Nothing to do. Nowhere to go. Zzz... */
+.cs-zzz{--z:0;text-align:center;font-weight:700;font-size:clamp(40px,8.6vw,124px);line-height:.98;letter-spacing:-.02em;overflow:visible;padding-bottom:calc(var(--s2) + 3.2em)}
+.cs-zzz .zz-l{margin:0;font:inherit}
+.cs-zzz .zz-1{transform:rotate(-.5deg)}
+.cs-zzz .zz-2{transform:rotate(3.5deg);transform-origin:50% 50%}
+.cs-zzz .zz-3{transform:rotate(11deg);display:inline-block;margin-top:.04em;transform-origin:50% 50%}
+.cs-zzz .zz-o{display:inline-block;transform:translateY(calc(var(--z) * (1 + var(--i)) * .62em)) rotate(calc(var(--z) * var(--i) * 3deg))}
+.cs-zzz .zz-i{display:inline-block;animation:zzsway 3.6s ease-in-out infinite;animation-delay:calc(var(--i) * -.55s)}
+@keyframes zzsway{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(.09em) rotate(4deg)}}
+@media(prefers-reduced-motion:reduce){.cs-zzz .zz-i{animation:none}.cs-zzz .zz-o{transform:none}}
+
+/* Summer of Dreams: small snoring toggle */
+.cs-snore{position:fixed;right:24px;bottom:18px;z-index:40;margin:0!important;padding:0;width:auto;height:auto;mix-blend-mode:difference;color:#fff}
+.cs-snore .sn-b{display:inline-flex;align-items:center;gap:8px;margin:0;padding:6px 0;border:0;background:none;color:inherit;font:inherit;font-size:13px;cursor:pointer;transform-origin:0 100%;transition:transform .35s cubic-bezier(.3,1.8,.5,1)}
+.cs-snore .sn-b:hover{transform:rotate(-6deg)}
+.cs-snore .sn-b:focus-visible{outline:1px solid currentColor;outline-offset:4px}
+.cs-snore .sn-w{opacity:0;transition:opacity .2s}
+.cs-snore .sn-b.is-on .sn-w{opacity:1;animation:snw 2.3s ease-in-out infinite}
+@keyframes snw{0%,100%{opacity:.35}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.cs-snore .sn-b{transition:none}.cs-snore .sn-b.is-on .sn-w{animation:none;opacity:1}}
+@media(max-width:700px){.cs-snore{right:16px;bottom:12px}}
+main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
+
+.cs-mpair.cs-vimeo .cs-vbox{width:100%;max-width:none;margin:0}
+/* Summer of Dreams: pairs start at slightly different heights */
+@media(min-width:701px){
+main.cs-page>section.cs-mpair>:nth-child(2),main.cs-page>section.cs-vimeo2>:nth-child(2){margin-top:clamp(40px,8vw,120px)}
+main.cs-page>section.cs-mpair:nth-of-type(even)>:nth-child(1){margin-top:clamp(40px,8vw,120px)}
+main.cs-page>section.cs-mpair:nth-of-type(even)>:nth-child(2){margin-top:0}
+.cs-mpair,.cs-vimeo2{align-items:flex-start}
+}
+/* snoring toggle: clearer, still plain */
+.cs-snore{mix-blend-mode:normal;color:#000;right:20px;bottom:20px}
+.cs-snore .sn-b{background:#fff;border:1px solid #000;padding:9px 14px;gap:10px;font-size:14px;font-weight:500;line-height:1}
+.cs-snore .sn-b svg{width:22px;height:18px}
+.cs-snore .sn-b.is-on{background:#000;color:#fff}
+.cs-snore .sn-b:not(.is-on){animation:snnudge 9s ease-in-out 3s infinite}
+@keyframes snnudge{0%,88%,100%{transform:none}91%{transform:rotate(-5deg)}94%{transform:rotate(2.5deg)}97%{transform:rotate(-1.5deg)}}
+.cs-snore .sn-b:hover{animation:none;transform:rotate(-6deg)}
+@media(prefers-reduced-motion:reduce){.cs-snore .sn-b:not(.is-on){animation:none}}
+@media(max-width:700px){.cs-snore{right:12px;bottom:12px}.cs-snore .sn-b{padding:8px 11px;font-size:13px}}
+
+/* 100 years of women's suffrage */
+.cs-cakes{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s1)}
+.cs-cakes video{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#fff}
+@media(max-width:700px){.cs-cakes{grid-template-columns:1fr 1fr}}
+.cs-vimeo.cs-vwide .cs-vbox{width:100%;max-width:none;aspect-ratio:16/9;margin:0}
+.cs-detail.sc-d1 .cs-a{width:38%!important;margin-left:6%!important;margin-right:0!important}
+@media(max-width:700px){.cs-detail.sc-d1 .cs-a{width:70%!important;margin-left:4%!important}}
+
+.cs-cakes{grid-template-columns:repeat(var(--n,4),1fr)}
+@media(max-width:700px){.cs-cakes{grid-template-columns:repeat(var(--n,4),1fr)}}
+
+.cs-pair.sc-hist{display:flex;gap:var(--s1);justify-content:flex-start;align-items:flex-start;padding:0 0 0 6%;grid-template-columns:none}
+.cs-pair.sc-hist>:nth-child(1){width:38%;margin:0}
+.cs-pair.sc-hist>:nth-child(2){width:min(20%,260px);margin:clamp(40px,8vw,120px) 0 0 0}
+@media(max-width:700px){.cs-pair.sc-hist{padding-left:4%}.cs-pair.sc-hist>:nth-child(1){width:56%}.cs-pair.sc-hist>:nth-child(2){width:32%;margin-top:48px}}
+.cs-vimeo.cs-vwide .cs-vbox{aspect-ratio:1/1;width:min(100%,820px);margin:0 auto;background:transparent}
+.cs-cakes{align-items:start}
+@media(min-width:701px){.cs-cakes>:nth-child(2){margin-top:clamp(48px,9vw,140px)}}
+
+main.cs-page>section.cs-crumbs{height:0!important;margin:0!important;padding:0!important;position:relative;overflow:visible;pointer-events:none;z-index:2}
+.cs-crumbs img{position:absolute;top:0;height:auto;opacity:0;will-change:transform,opacity}
+.cs-empty .ep-bg{aspect-ratio:16/9;display:grid;place-items:center;background:repeating-linear-gradient(-32deg,#f2a9bd 0 4.2%,#fff 4.2% 8.4%);overflow:hidden}
+.cs-empty svg{height:78%;width:auto;display:block}
+.cs-empty .ep-t{margin:var(--s1) 0 0;font-size:clamp(15px,1.4vw,18px);font-weight:500}
+@media(max-width:700px){.cs-empty .ep-bg{aspect-ratio:1/1}.cs-empty svg{height:70%}}
+@media(max-width:700px){.cs-crumbs img{width:34px!important;left:auto!important;right:3%}}
+/* End of case, exact: credits flush, then 48 / 8 / 48 to the foot line */
+main.cs-page>section.cs-whole{padding-bottom:0!important;margin-bottom:0!important}
+main.cs-page>section.cs-nav{margin-bottom:0!important;margin-top:0!important}
+.cs-whole.nosheet .cs-info{display:none}

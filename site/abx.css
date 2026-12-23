@@ -1,0 +1,15 @@
+/* Who's this: every text has its own motion. At rest everything is straight. */
+.ab2 .abx-w{display:inline-block;white-space:pre;transform-origin:0 100%;will-change:transform,opacity}
+.ab2 .abx-pre .abx-w,.ab2 .abx-pre.b{opacity:0}
+.ab2 .abx-l{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+.ab2 .abx-l>span{display:block;will-change:transform}
+/* no job title in the header */
+.head .head-role{display:none!important}
+.head .head-cities{display:none!important}
+.foot-line{display:flex;align-items:center;gap:16px}
+.foot-clock{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:var(--small,13px);margin-right:auto}
+.ender-line{display:flex;align-items:center;gap:16px;justify-content:space-between}
+/* contact links row removed from the footer */
+.ender .lines{display:none!important}
+.swap{display:none!important}
+.filters{box-shadow:0 2px 0 var(--paper)}

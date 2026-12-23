@@ -1,0 +1,39 @@
+/* generated from the design system tokens.json: do not edit by hand */
+:root{
+--ink:#000000;
+--paper:#ffffff;
+--muted:#6b6b6b;
+--inactive:#949494;
+--tint:#ededed;
+--space-1:4px;
+--space-2:8px;
+--gutter:12px;
+--page-margin:24px;
+--space-5:48px;
+--header-height:52px;
+--bar-height:44px;
+--dot-size:15px;
+--m:24px;--g:12px;--bar:44px;
+--radius-none:0;
+--radius-dot:50%;
+--line-hairline:1px;
+--line-rule:1px;
+--line-outline:1px;
+--font-sans:"Heros", "Helvetica Neue", Helvetica, Arial, sans-serif;
+--fs-footer-headline:clamp(68px,min(14vw,20vh),240px);--lh-footer-headline:0.95;--ls-footer-headline:-0.055em;--fw-footer-headline:700;
+--fs-next-prev:clamp(40px,9.4vw,170px);--lh-next-prev:0.95;--ls-next-prev:-0.055em;--fw-next-prev:700;
+--fs-credits-title:clamp(34px,5vw,72px);--lh-credits-title:0.92;--ls-credits-title:-0.05em;--fw-credits-title:700;
+--fs-order-link:clamp(40px,9.4vw,170px);--lh-order-link:0.9;--ls-order-link:-0.06em;--fw-order-link:700;
+--fs-display-filter:clamp(28px,3.3vw,58px);--lh-display-filter:1.1;--ls-display-filter:-0.04em;--fw-display-filter:700;
+--fs-credit-name:clamp(26px,3.4vw,52px);--lh-credit-name:1.02;--ls-credit-name:-0.045em;--fw-credit-name:700;
+--fs-text-block:clamp(20px,2.5vw,32px);--lh-text-block:1.08;--ls-text-block:-0.035em;--fw-text-block:700;
+--fs-footer-sub:clamp(18px,1.7vw,26px);--lh-footer-sub:1.2;--ls-footer-sub:-0.02em;--fw-footer-sub:700;
+--fs-header-name:clamp(16px,2.5vw,50px);--lh-header-name:1;--ls-header-name:-0.035em;--fw-header-name:700;
+--fs-nav:13px;--lh-nav:1.4;--ls-nav:-0.01em;--fw-nav:700;
+--fs-credit-role:clamp(13px,1.1vw,16px);--lh-credit-role:1.2;--ls-credit-role:0;--fw-credit-role:400;
+--fs-body:13px;--lh-body:1.4;--ls-body:0;--fw-body:400;
+--fs-label:13px;--lh-label:1.4;--ls-label:0;--fw-label:400;
+--fs-caption:11px;--lh-caption:1.4;--ls-caption:0;--fw-caption:400;
+--head:clamp(52px,2.5vw + 28px,78px);
+}
+@media (max-width:699px){:root{--m:12px;--g:8px;--head:76px}}
