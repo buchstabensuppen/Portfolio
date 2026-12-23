@@ -525,8 +525,7 @@ window.CASE_LAYOUTS = {
     "slogan1"
    ],
    [
-    "full",
-    "slogan2"
+    "jask"
    ],
    [
     "pair",
