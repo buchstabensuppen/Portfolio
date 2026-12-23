@@ -526,9 +526,6 @@ window.CASE_LAYOUTS = {
     "Start with logic. End with magic."
    ],
    [
-    "jfonts"
-   ],
-   [
     "text",
     2
    ],

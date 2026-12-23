@@ -1040,3 +1040,8 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 /* stickers on the laptop stay tilted (asked for); laptop sits lower */
 .cs-jstkp>.jlp-wrap{margin-top:clamp(120px,22vw,300px)!important}
 @media (max-width:700px){.cs-jstkp>.jlp-wrap{margin-top:48px!important}}
+
+/* all typefaces inside the film animation */
+.cs-jfilm .jf-stick .jf-ov{width:50%;opacity:0}
+.cs-jfilm .jf-stick .jf-ov .jf-s{position:absolute;inset:0;opacity:0;transition:none;display:block}
+.cs-jfilm .jf-stick .jf-ov .jf-s img{position:absolute;right:11%;bottom:7.6%;left:auto;top:auto;width:74%;height:auto;max-height:82%;max-width:none;object-fit:contain;object-position:right bottom;display:block}

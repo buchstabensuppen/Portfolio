@@ -141,16 +141,19 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); draw(); if (calm) s.classList.add("calm"); return s;
       },
       jfilm: (src, still, label) => {
+        const FT = [["parabola", 803, 586], ["offbit", 738, 575], ["ten-point", 799, 610], ["bubble-pixel", 768, 634], ["purple-haze", 827, 626], ["mona", 736, 591], ["mondwest", 700, 560]], N = FT.length;
         const v = el("video", { src: App.img(src), poster: App.img(still), playsinline: true, muted: true, preload: "auto", width: 1280, height: 720, "aria-label": label }); v.muted = true;
-        const pov = el("div", { class: "jf-ov", "aria-hidden": "true" }, el("img", { src: App.img("ft-parabola.svg"), alt: "", width: 803, height: 586 }));
+        const pov = el("div", { class: "jf-ov", "aria-hidden": "true" }), sl = FT.map(f => { const d = el("div", { class: "jf-s" }, el("img", { src: App.img("ft-" + f[0] + ".svg"), alt: "", width: f[1], height: f[2], decoding: "async" })); pov.append(d); return d; });
         const sec = el("section", { class: "cs-sec cs-jfilm" }, el("div", { class: "jf-stick" }, v, pov));
         if (calm) { v.controls = true; v.muted = false; sec.classList.add("calm"); return sec; }
-        const K = x => Math.max(0, Math.min(1, x)); let seen = false, q = 0, want = 0;
+        const K = x => Math.max(0, Math.min(1, x)), TF = .5; let seen = false, q = 0, cur = -2;
         const draw = () => {
           if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
           const r = sec.getBoundingClientRect(), span = r.height - sec.firstChild.offsetHeight, p = span > 0 ? K((-r.top + 56) / span) : 0;
-          if (v.duration) { const t = p * (v.duration - .05); if (Math.abs(v.currentTime - t) > .01) v.currentTime = t; }
-          pov.style.opacity = K((p - .8) / .12).toFixed(3);
+          /* the film plays first, then every typeface for "End with magic" comes in on its last frame */
+          if (v.duration) { const t = K(p / TF) * (v.duration - .05); if (Math.abs(v.currentTime - t) > .01) v.currentTime = t; }
+          const i = p < TF + .04 ? -1 : Math.min(N - 1, Math.floor(K((p - TF - .04) / (1 - TF - .04)) * N));
+          if (i !== cur) { cur = i; pov.style.opacity = i >= 0 ? 1 : 0; sl.forEach((d, j) => { d.style.opacity = j === i ? 1 : 0; }); }
         };
         const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
         addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); v.addEventListener("loadedmetadata", draw); requestAnimationFrame(draw); return sec;
