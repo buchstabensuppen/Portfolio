@@ -2,7 +2,7 @@
  "blocks": [
   [
    "open",
-   "re-cover"
+   "re-parent"
   ],
   [
    "text",
@@ -18,11 +18,39 @@
    1
   ],
   [
+   "pair",
+   "re-trolley",
+   "re-boxes",
+   "re-hs"
+  ],
+  [
    "text",
    2
+  ],
+  [
+   "vwide",
+   "209219703",
+   "",
+   "ARTE Re:, the film"
+  ],
+  [
+   "pair",
+   "re-worker",
+   "re-follow",
+   "re-hs"
+  ],
+  [
+   "two3",
+   "re-banner",
+   "l re-gif"
   ]
  ],
  "zoom": [
-  "re-poster"
+  "re-parent",
+  "re-poster",
+  "re-trolley",
+  "re-boxes",
+  "re-worker",
+  "re-follow"
  ]
 }

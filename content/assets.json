@@ -496,5 +496,41 @@
   563,
   563,
   null
+ ],
+ "re-parent": [
+  "re-parent.jpg",
+  2000,
+  1334,
+  null
+ ],
+ "re-worker": [
+  "re-worker.jpg",
+  1200,
+  1773,
+  null
+ ],
+ "re-follow": [
+  "re-follow.jpg",
+  1200,
+  1772,
+  null
+ ],
+ "re-trolley": [
+  "re-trolley.jpg",
+  1100,
+  1650,
+  null
+ ],
+ "re-boxes": [
+  "re-boxes.jpg",
+  1100,
+  1649,
+  null
+ ],
+ "re-banner": [
+  "re-banner.gif",
+  600,
+  400,
+  "re-banner-still.jpg"
  ]
 }
