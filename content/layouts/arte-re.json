@@ -46,6 +46,14 @@
    "re-pg"
   ],
   [
+   "full",
+   "re-night"
+  ],
+  [
+   "full",
+   "re-jungle"
+  ],
+  [
    "pair",
    "re-worker",
    "re-follow",
@@ -76,6 +84,8 @@
   "re-worker",
   "re-follow",
   "re-refresh",
-  "re-nature"
+  "re-nature",
+  "re-night",
+  "re-jungle"
  ]
 }

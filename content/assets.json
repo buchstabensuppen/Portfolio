@@ -580,5 +580,17 @@
   1200,
   1772,
   null
+ ],
+ "re-night": [
+  "re-night.jpg",
+  2000,
+  1333,
+  null
+ ],
+ "re-jungle": [
+  "re-jungle.jpg",
+  1024,
+  576,
+  null
  ]
 }
