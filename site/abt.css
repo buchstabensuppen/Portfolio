@@ -1279,3 +1279,6 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-url-g .s,.cs-url-g .b{flex:none;margin:0}
 .cs-url-g .b{margin-left:.04em}
 .cs-url-t{margin-left:auto}.cs-url-c{margin-right:auto}
+.cs-title .cm-logo{display:none}
+.cs-logohero{display:flex;justify-content:center;align-items:center;width:auto;margin:0;padding:clamp(48px,10vh,120px) 0 clamp(32px,6vh,80px)}
+.cs-logohero .cm-logo{height:clamp(200px,58vh,560px);width:auto;display:block}

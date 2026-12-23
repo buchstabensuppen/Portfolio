@@ -842,8 +842,7 @@ window.CASE_LAYOUTS = {
  "citizenm": {
   "blocks": [
    [
-    "open",
-    "cm-mock"
+    "logohero"
    ],
    [
     "text",
