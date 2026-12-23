@@ -1311,3 +1311,17 @@ main.cs-page>.cs-sec:first-child:not(.cs-blackhero) :is(.cs-a,.cs-open,.cs-full,
 .cs-room{margin-bottom:-14vh}
 main.cs-page>.cs-room+.cs-rec{--gap:var(--s1)}
 .cs-rec.pfull{width:100%;margin-left:0;margin-right:0}
+/* 23.12 desktop page scrolls inside its window, phones travel sideways */
+.cs-dsk{height:300vh;width:auto;margin:0;position:relative}
+.cs-dsk-st{position:sticky;top:0;height:100vh;display:flex;align-items:center;justify-content:center;padding-top:44px;box-sizing:border-box}
+.cs-dsk-w{width:min(100%,1100px,calc((100vh - 120px)*1.6));aspect-ratio:16/10;overflow:hidden;background:#000}
+.cs-dsk-w img{display:block;width:100%;height:auto;will-change:transform}
+.cs-phs{height:420vh;width:auto;margin-left:calc(var(--m,20px)*-1);margin-right:calc(var(--m,20px)*-1);position:relative}
+.cs-phs-st{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:center;padding-top:44px;box-sizing:border-box}
+.cs-phs-tr{display:flex;gap:3.5vw;padding:0 8vw;will-change:transform;align-items:center}
+.cs-ph{flex:none;height:min(72vh,740px);aspect-ratio:390/844;overflow:hidden;background:#000;position:relative}
+.cs-ph img{display:block;width:100%;height:auto;will-change:transform}
+.cs-dsk.calm,.cs-phs.calm{height:auto}
+.cs-dsk.calm .cs-dsk-st,.cs-phs.calm .cs-phs-st{position:static;height:auto;padding:0}
+.cs-phs.calm .cs-phs-st{overflow:auto}
+@media(prefers-reduced-motion:reduce){.cs-dsk,.cs-phs{height:auto}.cs-dsk-st,.cs-phs-st{position:static;height:auto}.cs-phs-st{overflow:auto}}

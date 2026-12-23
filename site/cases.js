@@ -940,12 +940,6 @@ window.CASE_LAYOUTS = {
     "pfull"
    ],
    [
-    "rec",
-    9,
-    "citizenM, screen recording, the design experience is built around you, the designer",
-    "p50r"
-   ],
-   [
     "recs",
     "sm r",
     [
@@ -973,6 +967,21 @@ window.CASE_LAYOUTS = {
     "rec",
     8,
     "citizenM, screen recording, full experience"
+   ],
+   [
+    "scrolldesk",
+    "citizenM design site, desktop"
+   ],
+   [
+    "phones",
+    "citizenM design site, mobile",
+    "p1",
+    "p2",
+    "p3",
+    "p4",
+    "p5",
+    "p6",
+    "p7"
    ],
    [
     "rec",
