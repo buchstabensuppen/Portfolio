@@ -362,8 +362,8 @@ window.PROJECTS = [
     ],
     "discipline": "Campaign",
     "cover": {
-      "src": "images/covers/summer-of-brothers-sisters.jpg",
-      "ratio": "835:540",
+      "src": "images/covers/summer-of-brothers-sisters.gif",
+      "ratio": "480:310",
       "alt": "Summer of Brothers & Sisters"
     },
     "collaborators": [
