@@ -788,15 +788,15 @@ window.CASE_LAYOUTS = {
     "re-hs"
    ],
    [
+    "two3",
+    "re-poster",
+    "re-ctr"
+   ],
+   [
     "pair",
     "re-trolley",
     "re-boxes",
     "re-hs"
-   ],
-   [
-    "two3",
-    "re-poster",
-    "r re-sm"
    ],
    [
     "pair",
