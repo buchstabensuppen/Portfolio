@@ -1244,3 +1244,9 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-room{width:100vw;margin-left:calc(50% - 50vw);margin-right:0}
 
 .cs-room{width:auto;margin-left:0;margin-right:0}
+
+.cs-room{background:transparent}
+.cs-room .cs-rm{mix-blend-mode:normal;width:calc(var(--w)*1vw);transform:translate3d(var(--dx,0),var(--dy,12vh),0) scale(.5)}
+.cs-room .cs-rm.on{transform:none}
+.cs-room .cs-rm img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;background:transparent}
+.cs-room .cs-rm.o-real,.cs-room .cs-rm{background:transparent}

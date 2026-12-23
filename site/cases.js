@@ -913,51 +913,67 @@ window.CASE_LAYOUTS = {
     "room",
     [
      "cm-banana",
-     -2,
-     34,
-     6
-    ],
-    [
-     "cm-briefs",
-     55,
-     40,
+     2,
+     29,
+     12,
+     -30,
      4
     ],
     [
      "cm-finger",
+     28,
+     14.7,
+     6,
+     0,
+     -20
+    ],
+    [
+     "cm-briefs",
+     38,
+     25,
+     10,
+     0,
+     -20
+    ],
+    [
+     "cm-paper",
+     66,
+     21,
+     4,
+     30,
+     -10
+    ],
+    [
+     "cm-thumb",
+     60,
+     24,
      34,
-     22,
-     2
+     30,
+     10
     ],
     [
      "cm-sign",
      8,
-     30,
-     46
-    ],
-    [
-     "cm-dog",
-     33,
-     28,
-     40
+     23,
+     40,
+     -30,
+     10
     ],
     [
      "cm-folder",
-     55,
+     38,
      26,
-     48
+     54,
+     0,
+     24
     ],
     [
-     "cm-thumb",
-     72,
-     20,
-     44
-    ],
-    [
-     "cm-paper",
-     82,
-     16,
-     16
+     "cm-dog",
+     30,
+     14,
+     42,
+     -20,
+     20
     ]
    ]
   ],
@@ -976,5 +992,5 @@ window.CASE_LAYOUTS = {
   ]
  }
 };
-window.CASE_ASSETS = {"ooo-group":["ooo-group.jpg",1920,1255,null],"ooo-polarbears":["ooo-polarbears.gif",490,692,"ooo-polarbears-once.gif"],"ooo-patience":["ooo-patience.gif",490,490,"ooo-patience-once.gif"],"ooo-time":["ooo-time.gif",490,490,"ooo-time-once.gif"],"ooo-air":["ooo-air.gif",490,692,"ooo-air-once.gif"],"ooo-signs":["ooo-signs.jpg",1920,1280,null],"ooo-story":["ooo-story.webp",900,1865,"ooo-story-once.jpg"],"ooo-mail":["ooo-mail.jpg",1168,286,null],"sv-concept":["sv-concept.jpg",1920,1080,null],"sv-social":["sv-social.jpg",1080,1080,null],"sv-slide":["sv-slide.jpg",1920,1080,null],"sv-kv":["sv-kv.jpg",1728,981,null],"sv-laptop":["sv-laptop.jpg",1000,667,null],"sv-bag":["sv-bag.jpg",2000,1334,null],"sv-contact":["sv-contact.png",1436,926,null],"sv-phone-1":["sv-phone-1.png",369,802,null],"sv-phone-2":["sv-phone-2.png",370,803,null],"sv-loading":["sv-loading.gif",1100,631,"sv-loading-still.jpg"],"sv-menu":["sv-menu.gif",1100,630,"sv-menu-still.jpg"],"sv-projects":["sv-projects.gif",1100,631,"sv-projects-still.jpg"],"sv-button":["sv-button.gif",956,1100,"sv-button-still.jpg"],"kbw-title2":["kbw-title2.gif",1483,840,"kbw-title2-still.jpg"],"kbw-logo":["kbw-logo.jpg",2000,1133,null],"kbw-poster19":["kbw-poster19.jpg",1400,1982,null],"kbw-fotokast":["kbw-fotokast.jpg",1400,1980,null],"kbw-nsfotokast":["kbw-nsfotokast.jpg",1400,1976,null],"kbw-title":["kbw-title.gif",1483,840,"kbw-title-still.jpg"],"kbw-header":["kbw-header.gif",1172,612,"kbw-header-still.jpg"],"kbw-brand":["kbw-brand.gif",1000,566,"kbw-brand-still.jpg"],"kbw-pos":["kbw-pos.jpg",2000,1133,null],"kbw-bookmarks":["kbw-bookmarks.jpg",1300,1839,null],"kbw-bookmark":["kbw-bookmark.jpg",1300,1839,null],"kbw-kleur":["kbw-kleur.jpg",2000,1133,null],"kbw-bands":["kbw-bands.gif",1500,850,"kbw-bands-still.jpg"],"kbw-flags":["kbw-flags.jpg",2000,1133,null],"kbw-bakfiets":["kbw-bakfiets.jpg",2000,1415,null],"kbw-ns":["kbw-ns.jpg",1400,1982,null],"gz-stand":["gz-stand.jpg",2000,1342,null],"gz-header":["gz-header.jpg",2000,1125,null],"gz-phone":["gz-phone-wide.jpg",2000,1333,null],"gz-r1":["gz-render-01.jpg",1800,1092,null],"gz-r2":["gz-render-02.jpg",1800,1001,null],"gz-r3":["gz-render-03.jpg",1800,1114,null],"gz-r4":["gz-render-04.jpg",1800,1021,null],"gz-cooling":["gz-cooling.jpg",2000,1333,null],"gz-panel":["gz-panel.jpg",1300,1958,null],"gz-leaf":["gz-leaf.jpg",1300,1950,null],"gz-type":["gz-type.gif",1400,720,"gz-type-still.jpg"],"gz-stand-detail":["gz-stand-detail.jpg",1600,1200,null],"gz-illu":["gz-illu.jpg",2400,1619,null],"gz-d1":["gz-detail-1.jpg",2000,1333,null],"gz-d2":["gz-detail-2.jpg",2000,1318,null],"gz-d3":["gz-detail-3.jpg",2000,1333,null],"sc-wide":["sc-wide.jpg",1920,1080,null],"sc-square":["sc-square.jpg",1600,1600,null],"sc-cake2":["sc-cake2.jpg",1920,1059,null],"sc-detail":["sc-detail.jpg",1460,416,null],"sc-1914":["sc-1914.jpg",500,360,null],"sc-kiesrecht":["sc-1919.jpg",225,225,null],"sd-ladder":["sd-ladder.jpg",1600,1131,null],"sd-super":["sd-super.jpg",1000,1415,null],"sd-bike":["sd-bike.jpg",1000,1414,null],"sd-kitchen":["sd-kitchen.jpg",1920,1357,null],"sd-bill":["sd-bill.jpg",1600,1068,null],"sd-table":["sd-table.jpg",1000,1415,null],"sd-laundry":["sd-laundry.jpg",1000,1414,null],"fp-office":["fp-office.jpg",2000,1000,null],"fp-coffee":["fp-coffee.jpg",1400,1978,null],"fp-lunch":["fp-lunch.jpg",1400,1978,null],"fp-coffee-anim":["fp-coffee-anim.gif",480,360,"fp-coffee-anim-still.jpg"],"fp-sheet1":["fp-sheet1.gif",380,380,"fp-sheet1-still.jpg"],"fp-sheet2":["fp-sheet2.gif",380,380,"fp-sheet2-still.jpg"],"fp-duo":["fp-duo.jpg",2000,1503,null],"sb-coat-l":["sb-coat-l.jpg",2000,1414,null],"sb-coat-p":["sb-coat-p.jpg",1400,1980,null],"sb-fridge":["sb-fridge.jpg",1400,1980,null],"sb-marker":["sb-marker.jpg",1400,1980,null],"sb-street":["sb-street.jpg",2000,1236,null],"sb-hero":["sb-hero.gif",600,388,"sb-hero-still.jpg"],"sb-coat-hang":["sb-coat-hang.jpg",1061,1600,null],"sb-street2":["sb-street2.jpg",2000,1336,null],"re-poster":["re-poster.jpg",1400,2100,null],"re-cover":["re-cover.jpg",563,563,null],"re-parent":["re-parent.jpg",2000,1334,null],"re-worker":["re-worker.jpg",1200,1773,null],"re-follow":["re-follow.jpg",1200,1772,null],"re-trolley":["re-trolley.jpg",1100,1650,null],"re-boxes":["re-boxes.jpg",1100,1649,null],"re-banner":["re-banner.gif",600,400,"re-banner-still.jpg"],"re-hunter":["re-hunter.jpg",1120,1479,null],"re-courier":["re-courier.jpg",1120,1479,null],"re-logo":["re-logo.jpg",2000,1126,null],"re-coffee":["re-coffee.gif",600,400,"re-coffee-still.jpg"],"re-jesus":["re-jesus.gif",480,480,"re-jesus-still.jpg"],"re-future":["re-future.gif",480,480,"re-future-still.jpg"],"re-refresh":["re-refresh.jpg",1200,1772,null],"re-nature":["re-nature.jpg",1200,1772,null],"re-night":["re-night.jpg",2000,1333,null],"re-jungle":["re-jungle.jpg",1024,576,null],"re-hero":["re-hero.jpg",2000,1333,null],"cm-sign":["cm-sign.gif",600,600,"cm-sign-still.jpg"],"cm-banana":["cm-banana.gif",600,600,"cm-banana-still.jpg"],"cm-finger":["cm-finger.gif",600,600,"cm-finger-still.jpg"],"cm-dog":["cm-dog.gif",600,600,"cm-dog-still.jpg"],"cm-briefs":["cm-briefs.gif",600,600,"cm-briefs-still.jpg"],"cm-thumb":["cm-thumb.gif",600,600,"cm-thumb-still.jpg"],"cm-folder":["cm-folder.gif",600,600,"cm-folder-still.jpg"],"cm-paper":["cm-paper.gif",600,600,"cm-paper-still.jpg"],"cm-mock":["cm-mock.gif",1000,687,"cm-mock-still.jpg"],"cm-lobby":["cm-lobby.jpg",1024,683],"cm-hair":["cm-hair.jpg",720,960],"cm-open":["cm-open.jpg",1600,946]};
+window.CASE_ASSETS = {"ooo-group":["ooo-group.jpg",1920,1255,null],"ooo-polarbears":["ooo-polarbears.gif",490,692,"ooo-polarbears-once.gif"],"ooo-patience":["ooo-patience.gif",490,490,"ooo-patience-once.gif"],"ooo-time":["ooo-time.gif",490,490,"ooo-time-once.gif"],"ooo-air":["ooo-air.gif",490,692,"ooo-air-once.gif"],"ooo-signs":["ooo-signs.jpg",1920,1280,null],"ooo-story":["ooo-story.webp",900,1865,"ooo-story-once.jpg"],"ooo-mail":["ooo-mail.jpg",1168,286,null],"sv-concept":["sv-concept.jpg",1920,1080,null],"sv-social":["sv-social.jpg",1080,1080,null],"sv-slide":["sv-slide.jpg",1920,1080,null],"sv-kv":["sv-kv.jpg",1728,981,null],"sv-laptop":["sv-laptop.jpg",1000,667,null],"sv-bag":["sv-bag.jpg",2000,1334,null],"sv-contact":["sv-contact.png",1436,926,null],"sv-phone-1":["sv-phone-1.png",369,802,null],"sv-phone-2":["sv-phone-2.png",370,803,null],"sv-loading":["sv-loading.gif",1100,631,"sv-loading-still.jpg"],"sv-menu":["sv-menu.gif",1100,630,"sv-menu-still.jpg"],"sv-projects":["sv-projects.gif",1100,631,"sv-projects-still.jpg"],"sv-button":["sv-button.gif",956,1100,"sv-button-still.jpg"],"kbw-title2":["kbw-title2.gif",1483,840,"kbw-title2-still.jpg"],"kbw-logo":["kbw-logo.jpg",2000,1133,null],"kbw-poster19":["kbw-poster19.jpg",1400,1982,null],"kbw-fotokast":["kbw-fotokast.jpg",1400,1980,null],"kbw-nsfotokast":["kbw-nsfotokast.jpg",1400,1976,null],"kbw-title":["kbw-title.gif",1483,840,"kbw-title-still.jpg"],"kbw-header":["kbw-header.gif",1172,612,"kbw-header-still.jpg"],"kbw-brand":["kbw-brand.gif",1000,566,"kbw-brand-still.jpg"],"kbw-pos":["kbw-pos.jpg",2000,1133,null],"kbw-bookmarks":["kbw-bookmarks.jpg",1300,1839,null],"kbw-bookmark":["kbw-bookmark.jpg",1300,1839,null],"kbw-kleur":["kbw-kleur.jpg",2000,1133,null],"kbw-bands":["kbw-bands.gif",1500,850,"kbw-bands-still.jpg"],"kbw-flags":["kbw-flags.jpg",2000,1133,null],"kbw-bakfiets":["kbw-bakfiets.jpg",2000,1415,null],"kbw-ns":["kbw-ns.jpg",1400,1982,null],"gz-stand":["gz-stand.jpg",2000,1342,null],"gz-header":["gz-header.jpg",2000,1125,null],"gz-phone":["gz-phone-wide.jpg",2000,1333,null],"gz-r1":["gz-render-01.jpg",1800,1092,null],"gz-r2":["gz-render-02.jpg",1800,1001,null],"gz-r3":["gz-render-03.jpg",1800,1114,null],"gz-r4":["gz-render-04.jpg",1800,1021,null],"gz-cooling":["gz-cooling.jpg",2000,1333,null],"gz-panel":["gz-panel.jpg",1300,1958,null],"gz-leaf":["gz-leaf.jpg",1300,1950,null],"gz-type":["gz-type.gif",1400,720,"gz-type-still.jpg"],"gz-stand-detail":["gz-stand-detail.jpg",1600,1200,null],"gz-illu":["gz-illu.jpg",2400,1619,null],"gz-d1":["gz-detail-1.jpg",2000,1333,null],"gz-d2":["gz-detail-2.jpg",2000,1318,null],"gz-d3":["gz-detail-3.jpg",2000,1333,null],"sc-wide":["sc-wide.jpg",1920,1080,null],"sc-square":["sc-square.jpg",1600,1600,null],"sc-cake2":["sc-cake2.jpg",1920,1059,null],"sc-detail":["sc-detail.jpg",1460,416,null],"sc-1914":["sc-1914.jpg",500,360,null],"sc-kiesrecht":["sc-1919.jpg",225,225,null],"sd-ladder":["sd-ladder.jpg",1600,1131,null],"sd-super":["sd-super.jpg",1000,1415,null],"sd-bike":["sd-bike.jpg",1000,1414,null],"sd-kitchen":["sd-kitchen.jpg",1920,1357,null],"sd-bill":["sd-bill.jpg",1600,1068,null],"sd-table":["sd-table.jpg",1000,1415,null],"sd-laundry":["sd-laundry.jpg",1000,1414,null],"fp-office":["fp-office.jpg",2000,1000,null],"fp-coffee":["fp-coffee.jpg",1400,1978,null],"fp-lunch":["fp-lunch.jpg",1400,1978,null],"fp-coffee-anim":["fp-coffee-anim.gif",480,360,"fp-coffee-anim-still.jpg"],"fp-sheet1":["fp-sheet1.gif",380,380,"fp-sheet1-still.jpg"],"fp-sheet2":["fp-sheet2.gif",380,380,"fp-sheet2-still.jpg"],"fp-duo":["fp-duo.jpg",2000,1503,null],"sb-coat-l":["sb-coat-l.jpg",2000,1414,null],"sb-coat-p":["sb-coat-p.jpg",1400,1980,null],"sb-fridge":["sb-fridge.jpg",1400,1980,null],"sb-marker":["sb-marker.jpg",1400,1980,null],"sb-street":["sb-street.jpg",2000,1236,null],"sb-hero":["sb-hero.gif",600,388,"sb-hero-still.jpg"],"sb-coat-hang":["sb-coat-hang.jpg",1061,1600,null],"sb-street2":["sb-street2.jpg",2000,1336,null],"re-poster":["re-poster.jpg",1400,2100,null],"re-cover":["re-cover.jpg",563,563,null],"re-parent":["re-parent.jpg",2000,1334,null],"re-worker":["re-worker.jpg",1200,1773,null],"re-follow":["re-follow.jpg",1200,1772,null],"re-trolley":["re-trolley.jpg",1100,1650,null],"re-boxes":["re-boxes.jpg",1100,1649,null],"re-banner":["re-banner.gif",600,400,"re-banner-still.jpg"],"re-hunter":["re-hunter.jpg",1120,1479,null],"re-courier":["re-courier.jpg",1120,1479,null],"re-logo":["re-logo.jpg",2000,1126,null],"re-coffee":["re-coffee.gif",600,400,"re-coffee-still.jpg"],"re-jesus":["re-jesus.gif",480,480,"re-jesus-still.jpg"],"re-future":["re-future.gif",480,480,"re-future-still.jpg"],"re-refresh":["re-refresh.jpg",1200,1772,null],"re-nature":["re-nature.jpg",1200,1772,null],"re-night":["re-night.jpg",2000,1333,null],"re-jungle":["re-jungle.jpg",1024,576,null],"re-hero":["re-hero.jpg",2000,1333,null],"cm-sign":["cm-sign-t.webp",422,408,"cm-sign-t-still.webp"],"cm-banana":["cm-banana-t.webp",526,395,"cm-banana-t-still.webp"],"cm-finger":["cm-finger-t.webp",268,487,"cm-finger-t-still.webp"],"cm-dog":["cm-dog-t.webp",228,208,"cm-dog-t-still.webp"],"cm-briefs":["cm-briefs-t.webp",458,359,"cm-briefs-t-still.webp"],"cm-thumb":["cm-thumb-t.webp",435,483,"cm-thumb-t-still.webp"],"cm-folder":["cm-folder-t.webp",484,255,"cm-folder-t-still.webp"],"cm-paper":["cm-paper-t.webp",380,397,"cm-paper-t-still.webp"],"cm-mock":["cm-mock.gif",1000,687,"cm-mock-still.jpg"],"cm-lobby":["cm-lobby.jpg",1024,683],"cm-hair":["cm-hair.jpg",720,960],"cm-open":["cm-open.jpg",1600,946]};
 window.CASE_NAMES = {"ooo-group":"Out of Office, the team on strike","ooo-polarbears":"Out of polar bears","ooo-patience":"Out of patience","ooo-time":"Out of time","ooo-air":"Out of air","ooo-signs":"Out of Office, the signs","ooo-story":"Out of time, as an Instagram story","ooo-mail":"Out of Office, the automatic reply","fc-wide":"Edamberg, 25.9 cm","fc-cheese":"Edamberg","fc-stamppot":"Stamppot","fc-stroop":"Stroopwafels","fc-bitter":"Bitterballen","fc-hagel":"Hagelslag","fc-herring":"Herring","fc-edamberg-card":"Postcard, Edamberg (25.9 cm)","fc-visgrat-card":"Postcard, Visgrat (24.3 cm)","fc-hagel-card":"Postcard, Hagelhubbel (20.2 cm)","fc-bitter-card":"Postcard, Bitterhügel (5.1 cm)","fc-visgrat-front":"Visgrat, 24.3 cm","fc-hagel-front":"Hagelhubbel, 20.2 cm","fc-bitter-front":"Bitterhügel, 5.1 cm","sv-concept":"Stormvloed, the rising waves","sv-social":"Stormvloed, social post","sv-slide":"Stormvloed, slide","sv-kv":"Stormvloed, key visual","sv-laptop":"Stormvloed, website on a laptop","sv-bag":"Stormvloed, tote bag","sv-contact":"Stormvloed, contact","sv-phone-1":"Stormvloed, mobile project page","sv-phone-2":"Stormvloed, mobile vacancy","sv-loading":"Stormvloed, the rising line as the page loads","sv-menu":"Stormvloed, menu","sv-projects":"Stormvloed, projects","sv-button":"Stormvloed, contact button","kbw-title2":"Kinderboekenweek 2018, key visual","kbw-logo":"Kinderboekenweek, logo","kbw-poster19":"Kinderboekenweek 2019, poster","kbw-fotokast":"Kinderboekenweek 2018, poster","kbw-nsfotokast":"Kinderboekenweek 2018, NS poster","kbw-title":"Kinderboekenweek 2018","kbw-header":"Kinderboekenweek 2018, header","kbw-brand":"Kinderboekenweek, style guide","kbw-pos":"Kinderboekenweek, book display","kbw-bookmarks":"Bookmarks, the whole family","kbw-bookmark":"Bookmark","kbw-kleur":"Colouring sheet","kbw-bands":"Wristbands","kbw-flags":"Bunting","kbw-bakfiets":"Poster 2019, cargo bike","kbw-ns":"Poster 2019, at the station","gz-stand":"The exhibition stand","gz-header":"Wir bringen Artenvielfalt in die Stadt","gz-phone":"The campaign on a phone","gz-r1":"The stand, drawing 1","gz-r2":"The stand, drawing 2","gz-r3":"The stand, drawing 3","gz-r4":"The stand, drawing 4","gz-cooling":"The stand, cooling","gz-panel":"The stand, biodiversity","gz-leaf":"The leaf on the stand","gz-type":"Wir bringen Artenvielfalt, mehr Grün, Abkühlung in die Stadt, type animation","gz-stand-detail":"The stand, close up","gz-illu":"The illustration","gz-d1":"The stand, Programm Stadtgrün","gz-d2":"The stand, open","gz-d3":"The stand, panels close up","sc-wide":"100 years of women’s suffrage, the cake","sc-cake2":"100 years of women’s suffrage, the cake","sc-detail":"A princess-white cake with cherries and cream, detail","sc-1914":"Vereeniging voor Vrouwenkiesrecht, 1914","sc-kiesrecht":"Vrouwenkiesrecht, archive photo","sc-square":"100 years of women’s suffrage, Lang leve 100 jaar vrouwenkiesrecht","sd-ladder":"Summer of Dreams, the painter’s ladder","sd-super":"Summer of Dreams, the supermarket checkout","sd-bike":"Summer of Dreams, the bicycle","sd-kitchen":"Summer of Dreams, asleep on the toaster","sd-bill":"Summer of Dreams, the billboard","sd-laundry":"Summer of Dreams, the washing line","sd-table":"Summer of Dreams, the breakfast table","fp-office":"15% less, the office","fp-coffee":"You wouldn’t give women 15% less coffee","fp-lunch":"You wouldn’t give women 15% less lunch","fp-coffee-anim":"15% less coffee","fp-sheet1":"15% less working material, 1","fp-sheet2":"15% less working material, 2","fp-duo":"15% less, the office, still from the film","sb-coat-l":"Summer of Brothers & Sisters, landscape poster","sb-coat-p":"Summer of Brothers & Sisters, the coat rack","sb-fridge":"Summer of Brothers & Sisters, the fridge","sb-marker":"Summer of Brothers & Sisters, the marker","sb-street":"Summer of Brothers & Sisters, on the street","sb-hero":"Summer of Brothers & Sisters","sb-coat-hang":"Summer of Brothers & Sisters, hanging out","sb-street2":"Summer of Brothers & Sisters, on the street","re-poster":"ARTE Re:, on the platform","re-cover":"ARTE Re:, follow or unfollow","re-parent":"ARTE Re:, parent or polluter","re-worker":"ARTE Re:, worker or hero","re-follow":"ARTE Re:, follow or unfollow","re-trolley":"ARTE Re:, in the station","re-boxes":"ARTE Re:, on the platform","re-banner":"ARTE Re:, banner","re-hunter":"ARTE Re:, the hunter","re-courier":"ARTE Re:, the courier","re-logo":"ARTE Re:","re-coffee":"ARTE Re:, banner","re-jesus":"ARTE Re:, social post, follow or unfollow","re-future":"ARTE Re:, social post, parent or polluter","re-refresh":"ARTE Re:, refreshing or alarming","re-nature":"ARTE Re:, nature or nurture","re-night":"ARTE Re:, at the station at night","re-jungle":"ARTE Re:, the jungle","re-hero":"ARTE Re:, Breslauer Platz","cm-sign":"citizenM, Welcome to Rectum","cm-banana":"citizenM, Banana peel","cm-finger":"citizenM, Foam finger","cm-dog":"citizenM, Dog","cm-briefs":"citizenM, Briefs","cm-thumb":"citizenM, Thumbs up","cm-folder":"citizenM, finalfinalFINAL.png","cm-paper":"citizenM, Crumpled paper","cm-mock":"citizenM, digital brand experience","cm-lobby":"citizenM, lobby","cm-hair":"citizenM, shhh... the hairdryer is hiding","cm-open":"citizenM, design philosophy, brand guidelines"};
