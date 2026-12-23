@@ -1055,3 +1055,5 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-jdeck .jk-rail{overflow:hidden;justify-content:flex-start;gap:8px}
 .cs-jdeck .jk-th{flex:none;min-height:0;align-items:center}
 .cs-jdeck .jk-th img{height:auto;width:100%;aspect-ratio:16/9;object-fit:cover}
+.cs-jdeck .jk-body{align-items:start}
+.cs-jdeck .jk-rail{height:0;min-height:100%;align-self:stretch;overflow:hidden}
