@@ -844,3 +844,25 @@ main.cs-page>section.cs-nav{margin-bottom:0!important;margin-top:0!important}
 .cs-jbook .jg-ft{display:flex;gap:16px;padding:10px 12px}
 .cs-jbook .jg-ft .jg-bm{margin-left:auto}
 @media (max-width:700px){.cs-jbook{grid-template-columns:1fr}.cs-jbook .jg-post{margin-top:0}}
+.cs-jclip .jc-btn{display:none}
+.cs-jclip video{cursor:pointer}
+.cs-jlent .jx-box{background:#fff}
+.cs-jrow{display:flex;gap:var(--s1);align-items:flex-start}
+.cs-jrow>*{min-width:0;margin:0}
+@media (max-width:700px){.cs-jrow.jr-st{flex-wrap:wrap}.cs-jrow.jr-st>*{flex:1 1 40%!important}}
+
+.cs-jstkp{display:grid;grid-template-columns:.8fr 1.2fr;gap:var(--s1);align-items:center}
+.cs-jstkp>.cs-a{margin:0!important;width:100%!important}
+.cs-jstkp .jlp-wrap{perspective:1600px}
+.cs-jstkp .jlp-body{position:relative;aspect-ratio:1.42;background:#c9cacd;border-radius:1.6%;transform:rotateX(14deg) rotateZ(-3deg);transform-origin:50% 100%}
+.cs-jstkp .jlp-body::after{content:"";position:absolute;left:0;right:0;bottom:-2.2%;height:2.2%;background:#a9aaae;border-radius:0 0 3% 3%}
+.cs-jstkp .jlp-lid{position:absolute;inset:0;overflow:hidden;border-radius:1.6%;background:#d3d4d7}
+.cs-jstkp .jlp-lid img{position:absolute;display:block;height:auto}
+@media (max-width:700px){.cs-jstkp{grid-template-columns:1fr}}
+
+/* minimal slides frame: only the filmstrip and the slide */
+.cs-jdeck .jk-bar,.cs-jdeck .jk-tabs,.cs-jdeck .jk-cnt{display:none!important}
+.cs-jdeck .jk-body{padding:12px!important}
+
+.cs-jstkp .jlp-body{transform:none}
+.cs-jstkp .jlp-body::after{bottom:-3%;height:3%}

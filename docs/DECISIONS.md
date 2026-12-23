@@ -31,3 +31,6 @@
 
 ## Credits
 - The same title is always one line. Several names under one title are joined with " + " (no commas, no "&"). Applies to every case.
+
+## No helper texts
+- No hint, caption or label texts on animations or interactive blocks ("Scroll, click", "All seven", font names, "Tap" etc.). The animation speaks for itself. Never add them to any case.

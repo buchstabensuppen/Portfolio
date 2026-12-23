@@ -521,6 +521,21 @@ window.CASE_LAYOUTS = {
     2
    ],
    [
+    "jrow",
+    "jr-st",
+    "values1",
+    "values2",
+    "values3",
+    "values4"
+   ],
+   [
+    "jrow",
+    "jr-tip",
+    "tip1",
+    "tip2",
+    "tip3"
+   ],
+   [
     "jask"
    ],
    [
@@ -560,23 +575,14 @@ window.CASE_LAYOUTS = {
     "stickerpile"
    ],
    [
-    "detail",
-    "stickers",
-    "jd-stk"
+    "jstkpair",
+    "stickers"
    ],
    [
     "jstamps"
    ],
    [
     "jdeck"
-   ],
-   [
-    "full",
-    "social1"
-   ],
-   [
-    "full",
-    "social2"
    ],
    [
     "full",
