@@ -1057,3 +1057,7 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-jdeck .jk-th img{height:auto;width:100%;aspect-ratio:16/9;object-fit:cover}
 .cs-jdeck .jk-body{align-items:start}
 .cs-jdeck .jk-rail{height:0;min-height:100%;align-self:stretch;overflow:hidden}
+
+/* 15% less: second poster sits lower */
+.cs-pair.fp-pl>:nth-child(2){margin-top:clamp(56px,12%,200px)}
+@media (max-width:700px){.cs-pair.fp-pl>:nth-child(2){margin-top:32px}}

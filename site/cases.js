@@ -661,7 +661,8 @@ window.CASE_LAYOUTS = {
    [
     "pair",
     "fp-coffee",
-    "fp-lunch"
+    "fp-lunch",
+    "fp-pl"
    ],
    [
     "pair",
