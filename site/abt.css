@@ -1250,3 +1250,22 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-room .cs-rm.on{transform:none}
 .cs-room .cs-rm img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;background:transparent}
 .cs-room .cs-rm.o-real,.cs-room .cs-rm{background:transparent}
+
+.cs-url{width:min(100%,430px);margin-left:0;margin-right:auto}
+.cs-url-bar{height:56px;padding:0 18px;border:0;border-radius:16px;background:#e9e9eb;font-size:20px;color:#000;gap:0;justify-content:space-between}
+.cs-url-g{align-items:baseline;gap:1px;color:#000;font-weight:500;line-height:1}
+.cs-url-g .s{font-size:.75em}.cs-url-g .b{font-size:1.1em}
+.cs-url-a{color:#000;margin-left:0;font-size:1.05em}
+.cs-url-t{margin-left:auto}
+.cs-url-c{margin-left:1px;margin-right:auto;background:#007aff;height:1.15em}
+.cs-url-a{order:5}.cs-url-g{order:0}
+
+.cs-lap{height:420vh;position:relative}
+.cs-lap-st{position:sticky;top:0;height:100vh;display:flex;align-items:center;justify-content:center}
+.cs-lap-c{width:100%;height:100vh;max-width:1232px}
+.cs-two3.cm-md .cs-a{width:clamp(300px,52vw,760px)}
+@media(max-width:760px){.cs-two3.cm-md .cs-a{width:100%}.cs-lap{height:320vh}}
+@media(prefers-reduced-motion:reduce){.cs-lap{height:100vh}}
+
+.cs-recs.sm{width:min(100%,760px);margin-left:0;margin-right:auto}
+.cs-url-g{gap:0}
