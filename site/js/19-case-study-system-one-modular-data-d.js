@@ -217,9 +217,9 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
       },
       jrow: (cls, ...ks) => { const sec = el("section", { class: "cs-sec cs-jrow " + cls }); ks.forEach(k => { const a = asset(k); a.style.flex = (F[k][1] / F[k][2]).toFixed(3) + " 1 0"; sec.append(a); }); return sec; },
       jstkpair: (k) => {
-        const sec = el("section", { class: "cs-sec cs-jstkp" }), wrap = el("div", { class: "jlp-wrap", role: "img", "aria-label": "A closed laptop with three JUST stickers" }, el("img", { class: "jlp-img", src: App.img("laptop.jpg"), alt: "", width: 2000, height: 1290, loading: "lazy", decoding: "async" }));
+        const sec = el("section", { class: "cs-sec cs-jstkp" }), wrap = el("div", { class: "jlp-wrap", role: "img", "aria-label": "A closed laptop with three JUST stickers" }, el("img", { class: "jlp-img", src: App.img("laptop.jpg"), alt: "", width: 1600, height: 1154, loading: "lazy", decoding: "async" }));
         /* a closed laptop with only three stickers on the lid; they slap on when it scrolls into view */
-        [["end-with-magic", 40, 19, 29, -9, 0], ["arrows", 15, 56, 15, 8, 160], ["lets-talk", 58, 54, 22, -4, 320]].forEach(([n, x, y, w, r, d]) => { const im = el("img", { class: "jlp-st", src: (n => App.img("sk-" + n + ".svg"))(n), alt: "", draggable: "false" }); im.style.cssText = "left:" + x + "%;top:" + y + "%;width:" + w + "%;--r:" + r + "deg;--d:" + d + "ms"; wrap.append(im); });
+        [["end-with-magic", 34, 26, 32, -9, 0], ["arrows", 15, 56, 16, 8, 160], ["lets-talk", 57, 55, 24, -4, 320]].forEach(([n, x, y, w, r, d]) => { const im = el("img", { class: "jlp-st", src: (n => App.img("sk-" + n + ".svg"))(n), alt: "", draggable: "false" }); im.style.cssText = "left:" + x + "%;top:" + y + "%;width:" + w + "%;--r:" + r + "deg;--d:" + d + "ms"; wrap.append(im); });
         const a = asset(k); a.classList.add("jlp-panel"); sec.append(a, wrap);
         if (calm) { sec.classList.add("in"); return sec; }
         const K = x => Math.max(0, Math.min(1, x)); let seen = false, q = 0;
