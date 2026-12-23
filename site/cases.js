@@ -854,26 +854,8 @@ window.CASE_LAYOUTS = {
     1
    ],
    [
-    "rec",
-    1,
-    "citizenM, screen recording, login"
-   ],
-   [
-    "recs",
-    "",
-    [
-     2,
-     "citizenM, screen recording, design for the people"
-    ],
-    [
-     4,
-     "citizenM, screen recording, in real life on buildings"
-    ]
-   ],
-   [
-    "rec",
-    3,
-    "citizenM, screen recording, reading"
+    "scrub",
+    "citizenM, scrolling through the site"
    ],
    [
     "trio",
@@ -886,27 +868,10 @@ window.CASE_LAYOUTS = {
     2
    ],
    [
-    "rec",
-    5,
-    "citizenM, screen recording, objects",
-    "rs"
-   ],
-   [
-    "rec",
-    6,
-    "citizenM, screen recording, accommodating but unapologetic",
-    "rl"
-   ],
-   [
     "trio",
     "cm-dog",
     "cm-briefs",
     "cm-thumb"
-   ],
-   [
-    "rec",
-    7,
-    "citizenM, screen recording, error 404"
    ],
    [
     "rec",
