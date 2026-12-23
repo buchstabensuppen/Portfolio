@@ -480,6 +480,11 @@ window.CASE_LAYOUTS = {
     0
    ],
    [
+    "detail",
+    "hoodie",
+    "jd-hood"
+   ],
+   [
     "jword"
    ],
    [

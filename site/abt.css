@@ -698,3 +698,7 @@ main.cs-page>section.cs-nav{margin-bottom:0!important;margin-top:0!important}
 .cs-jtype .jt-lab{position:absolute;left:16px;bottom:12px;font-size:12px;color:#000;opacity:.7}
 @media (max-width:700px){.cs-jtype .jt-tx{font-size:15vw}}
 .cs-jtype .jt-tx{line-height:1.12}
+
+/* JUST hoodie: small, beside the challenge */
+.cs-detail.jd-hood .cs-a{width:40%!important;margin-left:auto!important;margin-right:8%!important}
+@media (max-width:700px){.cs-detail.jd-hood .cs-a{width:70%!important;margin-right:4%!important}}
