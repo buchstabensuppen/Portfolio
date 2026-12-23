@@ -702,3 +702,7 @@ main.cs-page>section.cs-nav{margin-bottom:0!important;margin-top:0!important}
 /* JUST hoodie: small, beside the challenge */
 .cs-detail.jd-hood .cs-a{width:40%!important;margin-left:auto!important;margin-right:8%!important}
 @media (max-width:700px){.cs-detail.jd-hood .cs-a{width:70%!important;margin-right:4%!important}}
+
+/* JUST flag + hoodie side by side */
+.cs-pair.jfh{grid-template-columns:54% 34%;justify-content:space-between;align-items:start;padding:0 6% 0 0}.cs-pair.jfh>:nth-child(2){margin-top:14%}
+@media (max-width:700px){.cs-pair.jfh{grid-template-columns:56% 38%;padding:0}}

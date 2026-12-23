@@ -480,11 +480,6 @@ window.CASE_LAYOUTS = {
     0
    ],
    [
-    "detail",
-    "hoodie",
-    "jd-hood"
-   ],
-   [
     "jword"
    ],
    [
@@ -499,9 +494,10 @@ window.CASE_LAYOUTS = {
     "jpal"
    ],
    [
-    "detail",
+    "pair",
     "flag",
-    "jd-flag"
+    "hoodie",
+    "jfh"
    ],
    [
     "text",
