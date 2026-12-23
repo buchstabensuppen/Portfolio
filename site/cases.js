@@ -486,8 +486,9 @@ window.CASE_LAYOUTS = {
     "jpal"
    ],
    [
-    "full",
-    "door"
+    "detail",
+    "door",
+    "jd-door"
    ],
    [
     "jmark"
@@ -513,6 +514,18 @@ window.CASE_LAYOUTS = {
    [
     "full",
     "scarf"
+   ],
+   [
+    "pair",
+    "studio1",
+    "studio2",
+    "jst-a"
+   ],
+   [
+    "pair",
+    "studio3",
+    "studio4",
+    "jst-b"
    ]
   ],
   "intro": {
