@@ -659,8 +659,7 @@ window.CASE_LAYOUTS = {
     2
    ],
    [
-    "trio",
-    "fp-coffee-anim",
+    "pair",
     "fp-coffee",
     "fp-lunch"
    ],
@@ -673,7 +672,6 @@ window.CASE_LAYOUTS = {
   "zoom": [
    "fp-office",
    "fp-duo",
-   "fp-coffee-anim",
    "fp-sheet1",
    "fp-sheet2",
    "fp-coffee",
