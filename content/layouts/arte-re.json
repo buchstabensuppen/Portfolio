@@ -2,7 +2,7 @@
  "blocks": [
   [
    "open",
-   "re-parent"
+   "re-hero"
   ],
   [
    "text",
@@ -78,6 +78,7 @@
   ]
  ],
  "zoom": [
+  "re-hero",
   "re-parent",
   "re-hunter",
   "re-courier",
