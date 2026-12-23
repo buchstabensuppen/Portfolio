@@ -657,5 +657,10 @@
   "cm-lobby.jpg",
   1024,
   683
+ ],
+ "cm-hair": [
+  "cm-hair.jpg",
+  720,
+  960
  ]
 }

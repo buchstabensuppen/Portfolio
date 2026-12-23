@@ -1193,3 +1193,6 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-two3.cm-sm .cs-a{width:clamp(260px,32vw,480px)}
 .cs-two3.cm-sm.r{padding-right:clamp(0px,10vw,160px)}
 @media(max-width:760px){.cs-two3.cm-sm .cs-a{width:72%}.cs-two3.cm-sm.r{padding-right:4%}}
+
+.cs-pair.cm-lh{grid-template-columns:30% 16%;justify-content:end;column-gap:4%;align-items:end;padding-right:clamp(0px,10vw,160px)}
+@media(max-width:760px){.cs-pair.cm-lh{grid-template-columns:56% 34%;padding-right:4%;justify-content:center}}
