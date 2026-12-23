@@ -670,6 +670,9 @@ window.CASE_LAYOUTS = {
     "x",
     "fp-sheet1",
     "fp-sheet2"
+   ],
+   [
+    "fpend"
    ]
   ],
   "zoom": [

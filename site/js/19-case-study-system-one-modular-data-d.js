@@ -249,6 +249,16 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         });
         return sec;
       },
+      fpend: () => {
+        const sec = el("section", { class: "cs-sec cs-fpend" }), num = el("span", { class: "fe-n" }, "9.8%");
+        sec.append(el("p", { class: "fe-l" }, "Six years later."), el("p", { class: "fe-l" }, num, " less."), el("p", { class: "fe-s" }, "We\u2019d rather this campaign became irrelevant."), el("p", { class: "fe-f" }, "* Still 9.8% too much."));
+        if (!calm && "IntersectionObserver" in window) {
+          num.textContent = "15%"; let done = false;
+          const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting || done) return; done = true; io.disconnect(); const t0 = performance.now(), D = 1600; const tick = t => { const k = Math.min(1, (t - t0) / D), v = 15 - (15 - 9.8) * (1 - Math.pow(1 - k, 3)); num.textContent = (k >= 1 ? "9.8" : v.toFixed(1).replace(/\.0$/, "")) + "%"; if (k < 1) requestAnimationFrame(tick); }; setTimeout(() => requestAnimationFrame(tick), 500); }), { threshold: .6 });
+          io.observe(sec);
+        }
+        return sec;
+      },
       fpposts: (cls, ...ks) => {
         const sec = B.jposts("fp-po " + cls, ...ks);
         sec.querySelectorAll(".jg-av").forEach(av => { av.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#000"/><circle cx="16" cy="16" r="4.2" fill="#fff"/></svg>'; });
