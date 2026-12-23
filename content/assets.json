@@ -472,5 +472,17 @@
   600,
   388,
   "sb-hero-still.jpg"
+ ],
+ "sb-coat-hang": [
+  "sb-coat-hang.jpg",
+  1061,
+  1600,
+  null
+ ],
+ "sb-street2": [
+  "sb-street2.jpg",
+  2000,
+  1336,
+  null
  ]
 }

@@ -9,12 +9,31 @@
    0
   ],
   [
-   "full",
-   "sb-street"
+   "two3",
+   "sb-coat-hang",
+   "l"
   ],
   [
    "text",
    1
+  ],
+  [
+   "text",
+   2
+  ],
+  [
+   "vwide",
+   "1257653966",
+   "",
+   "Summer of Brothers & Sisters, the film"
+  ],
+  [
+   "full",
+   "sb-street2"
+  ],
+  [
+   "full",
+   "sb-street"
   ],
   [
    "full",
@@ -25,13 +44,11 @@
    "sb-coat-p",
    "sb-fridge",
    "sb-marker"
-  ],
-  [
-   "text",
-   2
   ]
  ],
  "zoom": [
+  "sb-coat-hang",
+  "sb-street2",
   "sb-street",
   "sb-coat-l",
   "sb-coat-p",
