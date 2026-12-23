@@ -248,8 +248,22 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         });
         return sec;
       },
-      jscarf: (k) => asset(k),
-      jrow: (cls, ...ks) => { const sec = el("section", { class: "cs-sec cs-jrow " + cls }); ks.forEach(k => { const a = asset(k); a.style.flex = (F[k][1] / F[k][2]).toFixed(3) + " 1 0"; sec.append(a); }); return sec; },
+      jscarf: (k) => el("section", { class: "cs-sec cs-jscarf" }, asset(k)),
+      jrow: (cls, ...ks) => {
+        const sec = el("section", { class: "cs-sec cs-jrow " + cls }); ks.forEach(k => { const a = asset(k); a.style.flex = (F[k][1] / F[k][2]).toFixed(3) + " 1 0"; sec.append(a); });
+        if (cls.indexOf("jr-st") >= 0 && !calm) {
+          /* the stories drift at different speeds as you scroll, like a feed moving past */
+          const SP = [-90, 60, -40, 110]; let seen = false, q = 0;
+          const draw = () => {
+            if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
+            const r = sec.getBoundingClientRect(), p = Math.max(0, Math.min(1, 1 - (r.top + r.height / 2 - 56) / (innerHeight - 56 + r.height / 2) * 1)) - .5;
+            [...sec.children].forEach((c, i) => { c.style.transform = "translateY(" + (p * SP[i % 4]).toFixed(1) + "px)"; });
+          };
+          const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
+          addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); requestAnimationFrame(draw);
+        }
+        return sec;
+      },
       jstkpair: (k) => {
         const sec = el("section", { class: "cs-sec cs-jstkp" }), wrap = el("div", { class: "jlp-wrap", role: "img", "aria-label": "A closed laptop with three JUST stickers" }, el("img", { class: "jlp-img", src: App.img("laptop.jpg"), alt: "", width: 1600, height: 1154, loading: "lazy", decoding: "async" }));
         /* a closed laptop with only three stickers on the lid; they slap on when it scrolls into view */
