@@ -1107,3 +1107,11 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-fpend .fe-s{margin-top:clamp(28px,4vw,56px);font-size:clamp(22px,3.4vw,48px)}
 .cs-fpend .fe-f{margin-top:clamp(14px,2vw,24px);font-size:14px}
 .cs-fpend .fe-l{text-align:left}
+
+/* 15% less: ending as big copy in the site style (supersedes box + cups) */
+.cs-fpend{background:none;color:#000;padding:0;max-width:none;text-align:left}
+.cs-fpend p{margin:0}
+.cs-fpend .fe-l{font-weight:700;font-size:clamp(44px,9.2vw,140px);line-height:.98;letter-spacing:-.045em;text-align:left;text-transform:none;font-family:inherit}
+.cs-fpend .fe-n{font-variant-numeric:tabular-nums}
+.cs-fpend .fe-s{font-weight:700;font-size:clamp(22px,3.4vw,48px);line-height:1.12;letter-spacing:-.03em;margin-top:clamp(36px,5vw,72px);max-width:20em;font-family:inherit}
+.cs-fpend .fe-f{font-size:14px;line-height:1.4;margin-top:clamp(18px,2.4vw,32px);font-family:inherit}
