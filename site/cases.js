@@ -936,16 +936,18 @@ window.CASE_LAYOUTS = {
    [
     "rec",
     1,
-    "citizenM, screen recording, login"
+    "citizenM, screen recording, login",
+    "p58l"
    ],
    [
-    "two3",
-    "cm-shot",
-    "l cm-md"
+    "rec",
+    9,
+    "citizenM, screen recording, the design experience is built around you, the designer",
+    "p50r"
    ],
    [
     "recs",
-    "sm",
+    "sm r",
     [
      3,
      "citizenM, screen recording, reading"
@@ -959,13 +961,13 @@ window.CASE_LAYOUTS = {
     "rec",
     5,
     "citizenM, screen recording, objects",
-    "rs"
+    "p64r"
    ],
    [
     "rec",
     6,
     "citizenM, screen recording, accommodating but unapologetic",
-    "rl"
+    "p50l"
    ],
    [
     "rec",

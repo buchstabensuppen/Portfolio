@@ -48,3 +48,6 @@
 
 ## Screen recordings as own videos (23.12.2026)
 citizenM: screen recordings are self-hosted muted mp4 (1600 px wide, crf 23, no audio, poster still), builders `rec` / `recs`. Plays once >=45% in view, pauses when scrolled away, click toggles, loops. Not Vimeo (the Vimeo rule is for films with sound).
+
+## Header height (23.12.2026)
+All case pages share one header image height: `--hh` on `main.cs-page` = `min(58vh, 520px)` on desktop, `70vw` on mobile (<= 760px). The first block of every case is cut to this height (object-fit: cover, centered). The citizenM header (lips on black) uses the same height. No case may set its own header height.
