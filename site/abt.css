@@ -1200,3 +1200,7 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-objs{position:relative;overflow:visible}
 .cs-objs .cs-ob{position:absolute;margin:0;will-change:transform}
 @media(max-width:700px){.cs-objs .cs-ob{width:44vw!important}}
+
+.cs-pair.cm-lh{grid-template-columns:30% 11%;align-items:start}
+.cs-pair.cm-lh>*:nth-child(2){margin-top:clamp(40px,8vw,130px)}
+@media(max-width:760px){.cs-pair.cm-lh{grid-template-columns:56% 24%;align-items:start}}
