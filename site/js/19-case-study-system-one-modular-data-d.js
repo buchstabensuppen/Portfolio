@@ -178,7 +178,9 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
           /* phase 2: the postcard turns to close the block */
           const pc = K((p - TC) / (1 - TC)), f = IO(K((pc - .12) / .76)), wB = W * f;
           lay.style.opacity = K((p - TF) / (TC - TF)).toFixed(3); lay.style.visibility = p < TF * .98 ? "hidden" : "visible";
-          card.style.transform = "rotateX(" + (5 * Math.sin(Math.PI * pc)).toFixed(2) + "deg) rotateY(" + (-12 + 192 * IO(K(pc / .92))).toFixed(2) + "deg)";
+          B.style.webkitMaskImage = B.style.maskImage = f <= 0 ? "linear-gradient(#0000,#0000)" : f >= 1 ? "linear-gradient(#000,#000)" : mk(wB);
+          A.style.webkitMaskImage = A.style.maskImage = f >= 1 ? "linear-gradient(#0000,#0000)" : f <= 0 ? "linear-gradient(#000,#000)" : "repeating-linear-gradient(90deg,transparent 0px " + wB.toFixed(2) + "px,#000 " + wB.toFixed(2) + "px " + W + "px)";
+          card.style.transform = "rotateX(" + (6 * Math.sin(Math.PI * pc)).toFixed(2) + "deg) rotateY(" + (-62 + 124 * pc).toFixed(2) + "deg)";
           sh.style.backgroundPosition = (100 - pc * 100).toFixed(1) + "% 0"; sh.style.opacity = (.5 * Math.sin(Math.PI * pc)).toFixed(3);
         };
         const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };

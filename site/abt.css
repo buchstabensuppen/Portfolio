@@ -1032,3 +1032,8 @@ main.cs-page>section.cs-jfilm+section.cs-jfonts{--gap:0px}
 main.cs-page>section.cs-text+section:not(.cs-text){--gap:clamp(64px,8vw,128px)}
 main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 @media (max-width:700px){main.cs-page>section.cs-text+section:not(.cs-text){--gap:48px}}
+
+/* postcard back to the lenticular version */
+.cs-jfonts .jf-lent .jx-card img{backface-visibility:visible;-webkit-backface-visibility:visible}
+.cs-jfonts .jf-lent .jx-card .jx-b{transform:none}
+.cs-jfonts .jf-lent .jx-card .jx-sheen{display:block}
