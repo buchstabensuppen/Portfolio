@@ -850,6 +850,32 @@ window.CASE_LAYOUTS = {
     0
    ],
    [
+    "rec",
+    1,
+    "citizenM, screen recording, login"
+   ],
+   [
+    "text",
+    1
+   ],
+   [
+    "recs",
+    "",
+    [
+     2,
+     "citizenM, screen recording, design for the people"
+    ],
+    [
+     4,
+     "citizenM, screen recording, in real life on buildings"
+    ]
+   ],
+   [
+    "rec",
+    3,
+    "citizenM, screen recording, reading"
+   ],
+   [
     "trio",
     "cm-sign",
     "cm-banana",
@@ -857,7 +883,19 @@ window.CASE_LAYOUTS = {
    ],
    [
     "text",
-    1
+    2
+   ],
+   [
+    "rec",
+    5,
+    "citizenM, screen recording, objects",
+    "rs"
+   ],
+   [
+    "rec",
+    6,
+    "citizenM, screen recording, accommodating but unapologetic",
+    "rl"
    ],
    [
     "trio",
@@ -866,8 +904,14 @@ window.CASE_LAYOUTS = {
     "cm-thumb"
    ],
    [
-    "text",
-    2
+    "rec",
+    7,
+    "citizenM, screen recording, error 404"
+   ],
+   [
+    "rec",
+    8,
+    "citizenM, screen recording, full experience"
    ],
    [
     "pair",

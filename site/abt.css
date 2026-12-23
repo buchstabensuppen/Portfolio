@@ -1175,3 +1175,11 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-rew.rw-still .rw-w{display:block;opacity:1!important}
 .cs-rew.rw-still .rw-l{align-items:flex-start}
 @media (prefers-reduced-motion:reduce){.cs-rew .rw-w{transition:none}}
+
+.cs-rec{display:block}
+.cs-rec video,.cs-recs video{display:block;width:100%;height:auto;background:#000}
+.cs-rec{width:min(100%,1100px);margin-left:auto;margin-right:auto}
+.cs-rec.rs{width:min(62%,680px);margin-left:auto;margin-right:0}
+.cs-rec.rl{width:min(62%,680px);margin-left:0;margin-right:auto}
+.cs-recs{display:grid;grid-template-columns:1fr 1fr;gap:var(--s1);width:min(100%,1100px);margin-left:auto;margin-right:auto}
+@media(max-width:700px){.cs-rec.rs,.cs-rec.rl{width:100%}.cs-recs{grid-template-columns:1fr}}
