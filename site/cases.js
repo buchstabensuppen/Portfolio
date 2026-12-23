@@ -860,6 +860,10 @@ window.CASE_LAYOUTS = {
     1
    ],
    [
+    "urltype",
+    "citizenm.design"
+   ],
+   [
     "rec",
     1,
     "citizenM, screen recording, login"

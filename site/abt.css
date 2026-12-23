@@ -1204,3 +1204,12 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-pair.cm-lh{grid-template-columns:30% 11%;align-items:start}
 .cs-pair.cm-lh>*:nth-child(2){margin-top:clamp(40px,8vw,130px)}
 @media(max-width:760px){.cs-pair.cm-lh{grid-template-columns:56% 24%;align-items:start}}
+
+.cs-url{width:min(100%,1100px);margin-left:auto;margin-right:auto}
+.cs-url-bar{display:flex;align-items:center;justify-content:center;height:clamp(44px,6vw,64px);background:#faf3ee;font-size:clamp(16px,2.2vw,26px);color:#000}
+.cs-url-c{width:2px;height:1.1em;margin-left:2px;background:#000;animation:csurlc 1s steps(1) infinite}
+@keyframes csurlc{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.cs-url-c{animation:none}}
+
+.cs-pair.cm-lh{grid-template-columns:36% 13.2%}
+@media(max-width:760px){.cs-pair.cm-lh{grid-template-columns:67% 29%}}
