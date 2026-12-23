@@ -2,7 +2,7 @@
  "blocks": [
   [
    "open",
-   "sb-hero"
+   "sb-street2"
   ],
   [
    "text",
@@ -11,7 +11,7 @@
   [
    "two3",
    "sb-coat-hang",
-   "l sb-sm"
+   "r sb-sm"
   ],
   [
    "text",
@@ -26,10 +26,6 @@
    "1257653966",
    "",
    "Summer of Brothers & Sisters, the film"
-  ],
-  [
-   "full",
-   "sb-street2"
   ],
   [
    "full",

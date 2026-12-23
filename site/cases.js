@@ -688,7 +688,7 @@ window.CASE_LAYOUTS = {
   "blocks": [
    [
     "open",
-    "sb-hero"
+    "sb-street2"
    ],
    [
     "text",
@@ -697,7 +697,7 @@ window.CASE_LAYOUTS = {
    [
     "two3",
     "sb-coat-hang",
-    "l sb-sm"
+    "r sb-sm"
    ],
    [
     "text",
@@ -712,10 +712,6 @@ window.CASE_LAYOUTS = {
     "1257653966",
     "",
     "Summer of Brothers & Sisters, the film"
-   ],
-   [
-    "full",
-    "sb-street2"
    ],
    [
     "full",

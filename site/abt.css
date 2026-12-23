@@ -1122,3 +1122,6 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 
 .cs-two3.sb-sm .cs-a{width:clamp(220px,26vw,380px)}
 @media(max-width:760px){.cs-two3.sb-sm .cs-a{width:62%}}
+
+.cs-two3.sb-sm.r{padding-right:clamp(0px,16vw,260px)}
+@media(max-width:760px){.cs-two3.sb-sm.r{padding-right:6%}}
