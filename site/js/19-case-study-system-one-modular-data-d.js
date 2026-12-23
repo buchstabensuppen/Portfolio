@@ -129,6 +129,22 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
         addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); v.addEventListener("loadedmetadata", draw); requestAnimationFrame(draw); return sec;
       },
+      jtype: () => {
+        const FS = [["Helvetica Neue", "inherit"], ["PP Mondwest", "JT Mondwest"], ["Parabole", "JT Parabole"], ["Offbit", "JT Offbit"], ["Ten Point", "JT Ten Point"], ["Bubble Pixel", "JT Bubble Pixel"], ["Purple Haze", "JT Purple Haze"]];
+        const s = el("section", { class: "cs-sec cs-jtype" }), st = el("div", { class: "jt-stick", role: "img", "aria-label": "End with magic, set in six different typefaces" });
+        const tx = el("p", { class: "jt-tx", "aria-hidden": "true" }, "End", el("br"), "with", el("br"), "magic."), lab = el("span", { class: "jt-lab", "aria-hidden": "true" }, FS[0][0]);
+        st.append(tx, lab); s.append(st);
+        const K = x => Math.max(0, Math.min(1, x)); let seen = false, q = 0, cur = -1;
+        const set = i => { if (i === cur) return; cur = i; tx.style.fontFamily = FS[i][1] === "inherit" ? "" : '"' + FS[i][1] + '", sans-serif'; tx.classList.toggle("jt-up", i > 0); lab.textContent = FS[i][0]; if (!calm) tx.animate([{ transform: "scale(1.04)", filter: "blur(3px)" }, { transform: "none", filter: "none" }], { duration: 260, easing: "ease-out" }); };
+        const draw = () => {
+          if (!s.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
+          const r = s.getBoundingClientRect(), span = r.height - st.offsetHeight, p = calm || span <= 0 ? 1 : K((-r.top + 56) / span);
+          const i = calm ? 1 : Math.min(FS.length - 1, Math.floor(p * (FS.length + .6)));
+          set(i); if (i === FS.length - 1) { const w = Math.round(100 + 260 * K((p * (FS.length + .6) - (FS.length - 1)) / 1.6)); tx.style.fontVariationSettings = '"wtun" ' + w + ', "wtsp" ' + w; }
+        };
+        const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
+        addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); requestAnimationFrame(draw); if (calm) s.classList.add("calm"); return s;
+      },
       emptyplate: (label) => { const s = el("section", { class: "cs-sec cs-empty" }); s.innerHTML = '<div class="ep-bg" role="img" aria-label="' + label + '"><svg viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="270" fill="#f6f2ea"/><circle cx="300" cy="300" r="270" fill="none" stroke="#7a1f2b" stroke-width="6"/><circle cx="300" cy="300" r="176" fill="#fbf8f2" stroke="#d9d2c4" stroke-width="3"/></svg></div><p class="ep-t">That’s all, folks.</p>'; return s; },
       cakes: (...ks) => { const sec = el("section", { class: "cs-sec cs-cakes" }); sec.style.setProperty("--n", ks.length); const io = !calm && "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.play().catch(() => {}); else e.target.pause(); }), { threshold: .3 }) : null; ks.forEach(([src, still, label]) => { const v = el("video", { src: App.img(src), poster: App.img(still), playsinline: true, loop: true, muted: true, preload: "metadata", width: 540, height: 540, "aria-label": label }); v.muted = true; if (calm) v.controls = true; else if (io) io.observe(v); sec.append(v); }); return sec; },
       vwide: (id, hash, label) => { const s = el("section", { class: "cs-sec cs-vimeo cs-vwide" }); const box = el("div", { class: "cs-vbox" }); const f = el("iframe", { src: "https://player.vimeo.com/video/" + id + (hash ? "?h=" + hash + "&" : "?") + "title=0&byline=0&portrait=0&badge=0&loop=1&playsinline=1&api=1&dnt=1", title: label, loading: "lazy", allow: "autoplay; fullscreen; picture-in-picture", allowfullscreen: "" }); box.append(f); if ("IntersectionObserver" in window) new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) { try { f.contentWindow.postMessage(JSON.stringify({ method: "pause" }), "https://player.vimeo.com"); } catch (_) {} } }), { threshold: .1 }).observe(f); s.append(box); return s; },

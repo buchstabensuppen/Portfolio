@@ -513,6 +513,9 @@ window.CASE_LAYOUTS = {
     2
    ],
    [
+    "jtype"
+   ],
+   [
     "full",
     "scarf"
    ],

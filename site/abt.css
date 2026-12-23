@@ -680,3 +680,21 @@ main.cs-page>section.cs-nav{margin-bottom:0!important;margin-top:0!important}
 .cs-jpal .jp-i{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;z-index:3;pointer-events:none}
 .cs-jpal .jp-t{z-index:1}
 @media (max-width:700px){.cs-jpal .jp-stick{width:100%}}
+
+/* JUST "End with magic": the words change typeface as you scroll */
+@font-face{font-family:"JT Mondwest";src:url(fonts/jt-mondwest.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"JT Parabole";src:url(fonts/jt-parabole.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"JT Offbit";src:url(fonts/jt-offbit.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"JT Ten Point";src:url(fonts/jt-tenpoint.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"JT Bubble Pixel";src:url(fonts/jt-bubble.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"JT Purple Haze";src:url(fonts/jt-purplehaze.woff2) format("woff2");font-display:swap;font-weight:100 900}
+.cs-jtype{height:560vh;position:relative}
+.cs-jtype.calm{height:auto}
+.cs-jtype .jt-stick{position:sticky;top:56px;width:min(100%,calc((100vh - 90px) * 16 / 9));aspect-ratio:16/9;margin:0 auto;background:#0064FF;color:#000;overflow:hidden;display:flex;align-items:center;justify-content:flex-start}
+.cs-jtype.calm .jt-stick{position:relative;top:0}
+.cs-jtype .jt-tx{margin:0 0 0 7%;font-size:clamp(44px,10.5vw,150px);line-height:1;font-weight:400;text-transform:none}
+.cs-jtype .jt-tx.jt-up{text-transform:uppercase}
+.cs-jtype .jt-tx{letter-spacing:-.02em}
+.cs-jtype .jt-lab{position:absolute;left:16px;bottom:12px;font-size:12px;color:#000;opacity:.7}
+@media (max-width:700px){.cs-jtype .jt-tx{font-size:15vw}}
+.cs-jtype .jt-tx{line-height:1.12}
