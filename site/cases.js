@@ -766,9 +766,6 @@ window.CASE_LAYOUTS = {
     1
    ],
    [
-    "rewords"
-   ],
-   [
     "vwide",
     "209219703",
     "",
