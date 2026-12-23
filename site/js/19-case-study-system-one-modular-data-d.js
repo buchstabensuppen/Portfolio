@@ -138,34 +138,31 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); draw(); if (calm) s.classList.add("calm"); return s;
       },
       jfilm: (src, still, label) => {
-        const FT = [["parabola", "Parabole", 803, 586], ["offbit", "Offbit", 738, 575], ["ten-point", "Ten Point", 799, 610], ["bubble-pixel", "Bubble Pixel", 768, 634], ["purple-haze", "Purple Haze", 827, 626], ["mona", "Mona", 736, 591], ["mondwest", "PP Mondwest", 700, 560], ["sheet", "All seven", 1276, 750]], N = FT.length;
         const v = el("video", { src: App.img(src), poster: App.img(still), playsinline: true, muted: true, preload: "auto", width: 1280, height: 720, "aria-label": label }); v.muted = true;
-        /* after the film ends, the blue half cycles through the typefaces (black on blue, like the film itself) */
-        const ov = el("div", { class: "jf-ov", "aria-hidden": "true" }), sl = FT.map((f, i) => { const d = el("div", { class: "jf-s" }, el("img", { src: App.img("ft-" + f[0] + ".svg"), alt: "", width: f[2], height: f[3], loading: "lazy", decoding: "async" })); ov.append(d); return d; });
-        const sec = el("section", { class: "cs-sec cs-jfilm" }, el("div", { class: "jf-stick" }, v, ov));
-        if (calm) { v.controls = true; v.muted = false; sec.classList.add("calm"); ov.remove(); return sec; }
-        const K = x => Math.max(0, Math.min(1, x)); let seen = false, q = 0, cur = -2;
+        const sec = el("section", { class: "cs-sec cs-jfilm" }, el("div", { class: "jf-stick" }, v));
+        if (calm) { v.controls = true; v.muted = false; sec.classList.add("calm"); return sec; }
+        const K = x => Math.max(0, Math.min(1, x)); let seen = false, q = 0, want = 0;
         const draw = () => {
           if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
-          const r = sec.getBoundingClientRect(), span = r.height - sec.firstChild.offsetHeight, p = span > 0 ? K((-r.top + 56) / span) : 0, pv = K(p / .5);
-          if (v.duration) { const t = pv * (v.duration - .05); if (Math.abs(v.currentTime - t) > .01) v.currentTime = t; }
-          const i = p < .52 ? -1 : Math.min(N - 1, Math.floor(K((p - .52) / .48) * N));
-          if (i !== cur) { cur = i; ov.classList.toggle("on", i >= 0); ov.classList.toggle("all", i === N - 1); sl.forEach((d, j) => { d.style.opacity = j === i ? 1 : 0; }); }
+          const r = sec.getBoundingClientRect(), span = r.height - sec.firstChild.offsetHeight, p = span > 0 ? K((-r.top + 56) / span) : 0;
+          if (v.duration) { const t = p * (v.duration - .05); if (Math.abs(v.currentTime - t) > .01) v.currentTime = t; }
         };
         const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
         addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); v.addEventListener("loadedmetadata", draw); requestAnimationFrame(draw); return sec;
       },
       jfonts: () => {
         const FT = [["parabola", "Parabole", 803, 586], ["offbit", "Offbit", 738, 575], ["ten-point", "Ten Point", 799, 610], ["bubble-pixel", "Bubble Pixel", 768, 634], ["purple-haze", "Purple Haze", 827, 626], ["mona", "Mona", 736, 591], ["mondwest", "PP Mondwest", 700, 560], ["sheet", "All seven", 1276, 750]], N = FT.length;
-        const sec = el("section", { class: "cs-sec cs-jfonts" }), st = el("div", { class: "jf-stick" }), box = el("div", { class: "jf-box" }), cap = el("span", { class: "jf-cap" }, FT[0][1]);
-        const sl = FT.map((f, i) => { const im = el("img", { src: App.img("ft-" + f[0] + ".svg"), alt: "End with magic, set in " + f[1], width: f[2], height: f[3], loading: i < 2 ? "eager" : "lazy", decoding: "async" }); const d = el("div", { class: "jf-s" }, im); box.append(d); return d; });
-        if (calm) { sec.classList.add("calm"); st.append(box); sec.append(st); return sec; }
-        st.append(box); sec.append(st);
-        const K = x => Math.max(0, Math.min(1, x)); let seen = false, q = 0, cur = -1;
+        /* the film's last frame; the blue half then cycles through the typefaces, black on blue */
+        const base = el("img", { class: "jf-base", src: App.img("idea-end.jpg"), alt: "Start with logic. End with magic.", width: 1280, height: 720 });
+        const ov = el("div", { class: "jf-ov", "aria-hidden": "true" }), sl = FT.map((f, i) => { const d = el("div", { class: "jf-s" }, el("img", { src: App.img("ft-" + f[0] + ".svg"), alt: "", width: f[2], height: f[3], loading: "lazy", decoding: "async" })); ov.append(d); return d; });
+        const sec = el("section", { class: "cs-sec cs-jfonts" }, el("div", { class: "jf-stick" }, base, ov));
+        if (calm) { sec.classList.add("calm"); ov.remove(); return sec; }
+        const K = x => Math.max(0, Math.min(1, x)); let seen = false, q = 0, cur = -2;
         const draw = () => {
           if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
-          const r = sec.getBoundingClientRect(), span = r.height - st.offsetHeight, p = span > 0 ? K((-r.top + 56) / span) : 0, i = Math.min(N - 1, Math.floor(p * N));
-          if (i !== cur) { cur = i; sl.forEach((d, j) => { d.style.opacity = j === i ? 1 : 0; }); cap.textContent = FT[i][1]; }
+          const r = sec.getBoundingClientRect(), span = r.height - sec.firstChild.offsetHeight, p = span > 0 ? K((-r.top + 56) / span) : 0;
+          const i = p < .06 ? -1 : Math.min(N - 1, Math.floor(K((p - .06) / .94) * N));
+          if (i !== cur) { cur = i; ov.classList.toggle("on", i >= 0); ov.classList.toggle("all", i === N - 1); sl.forEach((d, j) => { d.style.opacity = j === i ? 1 : 0; }); }
         };
         const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
         addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); requestAnimationFrame(draw); return sec;
@@ -218,10 +215,19 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
       },
       jrow: (cls, ...ks) => { const sec = el("section", { class: "cs-sec cs-jrow " + cls }); ks.forEach(k => { const a = asset(k); a.style.flex = (F[k][1] / F[k][2]).toFixed(3) + " 1 0"; sec.append(a); }); return sec; },
       jstkpair: (k) => {
-        const sec = el("section", { class: "cs-sec cs-jstkp" }), lid = el("div", { class: "jlp-lid", "aria-hidden": "true" }), body = el("div", { class: "jlp-body" }, lid, el("span", { class: "jlp-hinge", "aria-hidden": "true" }));
-        /* a closed laptop with only three stickers on the lid */
-        [["end-with-magic", 38, 17, 33, -9], ["arrows", 16, 62, 17, 8], ["lets-talk", 60, 60, 26, -4]].forEach(([n, x, y, w, r]) => { const im = el("img", { src: (n => App.img("sk-" + n + ".svg"))(n), alt: "", draggable: "false" }); im.style.cssText = "left:" + x + "%;top:" + y + "%;width:" + w + "%;transform:rotate(" + r + "deg)"; lid.append(im); });
-        sec.append(asset(k), el("div", { class: "jlp-wrap", role: "img", "aria-label": "A closed laptop with three JUST stickers" }, body)); return sec;
+        const sec = el("section", { class: "cs-sec cs-jstkp" }), wrap = el("div", { class: "jlp-wrap", role: "img", "aria-label": "A closed laptop with three JUST stickers" }, el("img", { class: "jlp-img", src: App.img("laptop.jpg"), alt: "", width: 2000, height: 1290, loading: "lazy", decoding: "async" }));
+        /* a closed laptop with only three stickers on the lid; they slap on when it scrolls into view */
+        [["end-with-magic", 40, 19, 29, -9, 0], ["arrows", 15, 56, 15, 8, 160], ["lets-talk", 58, 54, 22, -4, 320]].forEach(([n, x, y, w, r, d]) => { const im = el("img", { class: "jlp-st", src: (n => App.img("sk-" + n + ".svg"))(n), alt: "", draggable: "false" }); im.style.cssText = "left:" + x + "%;top:" + y + "%;width:" + w + "%;--r:" + r + "deg;--d:" + d + "ms"; wrap.append(im); });
+        const a = asset(k); a.classList.add("jlp-panel"); sec.append(a, wrap);
+        if (calm) { sec.classList.add("in"); return sec; }
+        const K = x => Math.max(0, Math.min(1, x)); let seen = false, q = 0;
+        const draw = () => {
+          if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
+          const r = sec.getBoundingClientRect(), p = K((innerHeight - r.top) / (innerHeight + r.height));
+          sec.style.setProperty("--p", (p - .5).toFixed(3)); if (p > .3) sec.classList.add("in");
+        };
+        const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
+        addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); requestAnimationFrame(draw); return sec;
       },
       jdeck: () => {
         const AL = ["Our process, or how we make things work", "Today: who we are, design vision, work examples, creative process, next steps", "It all starts with understanding", "Defining the process", "Discover, define, design, develop, deliver", "Keeping design and development in sync", "Full circle projects", "Making things that last", "You won’t find big egos here"], N = AL.length;

@@ -519,23 +519,11 @@ window.CASE_LAYOUTS = {
     "jd-card"
    ],
    [
+    "jfonts"
+   ],
+   [
     "text",
     2
-   ],
-   [
-    "jrow",
-    "jr-st",
-    "values1",
-    "values2",
-    "values3",
-    "values4"
-   ],
-   [
-    "jrow",
-    "jr-tip",
-    "tip1",
-    "tip2",
-    "tip3"
    ],
    [
     "jask"
@@ -552,9 +540,6 @@ window.CASE_LAYOUTS = {
     "Hiring film for JUST"
    ],
    [
-    "jlent"
-   ],
-   [
     "full",
     "stickerpile"
    ],
@@ -564,6 +549,21 @@ window.CASE_LAYOUTS = {
    ],
    [
     "jstamps"
+   ],
+   [
+    "jrow",
+    "jr-st",
+    "values1",
+    "values2",
+    "values3",
+    "values4"
+   ],
+   [
+    "jrow",
+    "jr-tip",
+    "tip1",
+    "tip2",
+    "tip3"
    ],
    [
     "cakes",
