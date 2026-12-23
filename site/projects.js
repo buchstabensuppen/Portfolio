@@ -145,9 +145,9 @@ window.PROJECTS = [
     ],
     "discipline": "Naming & Campaign",
     "cover": {
-      "src": "images/covers/arte-re.jpg",
-      "ratio": "563:563",
-      "alt": "Arte RE:"
+      "src": "images/covers/arte-re.gif",
+      "ratio": "480:480",
+      "alt": "ARTE Re:, follow or unfollow?"
     },
     "collaborators": [
       "Creative direction",
@@ -198,7 +198,7 @@ window.PROJECTS = [
       }
     ],
     "more": [
-      "media/placeholders/arte-re-2.svg"
+      "images/covers/arte-re-cursor.jpg"
     ],
     "challenge": "How do you make people look twice?"
   },
