@@ -498,8 +498,18 @@ window.CASE_LAYOUTS = {
     1
    ],
    [
+    "jfilm",
+    "idea-film.mp4",
+    "idea-film-poster.jpg",
+    "Start with logic. End with magic."
+   ],
+   [
     "text",
     2
+   ],
+   [
+    "full",
+    "scarf"
    ],
    [
     "jpal"
