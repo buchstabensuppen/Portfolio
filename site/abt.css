@@ -1003,3 +1003,15 @@ main.cs-page>section.cs-text+section:not(.cs-text){--gap:clamp(32px,4vw,56px)}
 main.cs-page>:is(.cs-detail,.cs-pair,.cs-trio,.cs-asym,.cs-two3)+:is(.cs-detail,.cs-pair,.cs-trio,.cs-asym,.cs-two3){--gap:var(--s1)}
 .cs-jposts{gap:clamp(36px,6vw,96px)}
 @media (max-width:700px){main.cs-page{--s1:28px;--s2:64px}}
+
+/* never place elements slanted; no hover on the tips */
+.cs-jposts>.jg-post:nth-child(n){transform:none!important}
+.cs-jposts>.jg-post:hover{transform:none!important}
+.cs-jposts>.jg-post{transition:none}
+.cs-jposts>.jg-post:nth-child(2){margin-top:clamp(24px,6vw,110px)!important}
+.cs-jposts>.jg-post:nth-child(3){margin-top:clamp(6px,2vw,34px)!important}
+.cs-jstkp>.jlp-wrap{transform:translateY(calc(var(--p) * 40px))!important}
+
+.cs-jstkp .jlp-st{--r:0deg!important}
+.cs-jstkp .jlp-body{transform:none!important}
+@media (max-width:700px){.cs-jstkp>.jlp-wrap{transform:none!important}}

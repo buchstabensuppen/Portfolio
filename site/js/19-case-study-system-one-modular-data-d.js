@@ -257,7 +257,7 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         const draw = () => {
           if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
           const r = sec.getBoundingClientRect(), span = r.height - st.offsetHeight, p = span > 0 ? K((-r.top + 56) / span) : 0, f = IO(K((p - .12) / .76));
-          tw.style.transform = "rotateY(" + (f * 180).toFixed(2) + "deg) rotateZ(" + (Math.sin(Math.PI * f) * -3).toFixed(2) + "deg)";
+          tw.style.transform = "rotateY(" + (f * 180).toFixed(2) + "deg)";
         };
         const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
         addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); requestAnimationFrame(draw); return sec;

@@ -34,3 +34,5 @@
 
 ## No helper texts
 - No hint, caption or label texts on animations or interactive blocks ("Scroll, click", "All seven", font names, "Tap" etc.). The animation speaks for itself. Never add them to any case.
+
+- Elements are never placed slanted/rotated (always straight); no hover effects on case images/mockups unless explicitly asked (23.12.2026).
