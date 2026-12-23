@@ -1147,3 +1147,6 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-two3.re-ctr{justify-content:center}
 .cs-two3.re-ctr .cs-a{width:clamp(320px,50vw,720px);margin-left:auto;margin-right:auto}
 @media(max-width:760px){.cs-two3.re-ctr .cs-a{width:100%}}
+
+.cs-pair.re-pg{grid-template-columns:46% 24%;justify-content:center;column-gap:5%;align-items:start}
+@media(max-width:760px){.cs-pair.re-pg{grid-template-columns:58% 34%;column-gap:4%}}

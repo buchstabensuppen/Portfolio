@@ -550,5 +550,11 @@
   2000,
   1126,
   null
+ ],
+ "re-coffee": [
+  "re-coffee.gif",
+  600,
+  400,
+  "re-coffee-still.jpg"
  ]
 }
