@@ -129,6 +129,21 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
         addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); v.addEventListener("loadedmetadata", draw); requestAnimationFrame(draw); return sec;
       },
+      jfonts: () => {
+        const FT = [["parabola", "Parabole", 803, 586], ["offbit", "Offbit", 738, 575], ["ten-point", "Ten Point", 799, 610], ["bubble-pixel", "Bubble Pixel", 768, 634], ["purple-haze", "Purple Haze", 827, 626], ["mona", "Mona", 736, 591], ["mondwest", "PP Mondwest", 700, 560], ["sheet", "All seven", 1276, 750]], N = FT.length;
+        const sec = el("section", { class: "cs-sec cs-jfonts" }), st = el("div", { class: "jf-stick" }), box = el("div", { class: "jf-box" }), cap = el("span", { class: "jf-cap" }, FT[0][1]);
+        const sl = FT.map((f, i) => { const im = el("img", { src: App.img("ft-" + f[0] + ".svg"), alt: "End with magic, set in " + f[1], width: f[2], height: f[3], loading: i < 2 ? "eager" : "lazy", decoding: "async" }); const d = el("div", { class: "jf-s" }, im); box.append(d); return d; });
+        if (calm) { sec.classList.add("calm"); st.append(box); sec.append(st); return sec; }
+        st.append(box, cap); sec.append(st);
+        const K = x => Math.max(0, Math.min(1, x)); let seen = false, q = 0, cur = -1;
+        const draw = () => {
+          if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
+          const r = sec.getBoundingClientRect(), span = r.height - st.offsetHeight, p = span > 0 ? K((-r.top + 56) / span) : 0, i = Math.min(N - 1, Math.floor(p * N));
+          if (i !== cur) { cur = i; sl.forEach((d, j) => { d.style.opacity = j === i ? 1 : 0; }); cap.textContent = FT[i][1]; }
+        };
+        const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
+        addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); requestAnimationFrame(draw); return sec;
+      },
       jdeck: () => {
         const AL = ["Our process, or how we make things work", "Today: who we are, design vision, work examples, creative process, next steps", "It all starts with understanding", "Defining the process", "Discover, define, design, develop, deliver", "Keeping design and development in sync", "Full circle projects", "Making things that last", "You won’t find big egos here"], N = AL.length;
         const sec = el("section", { class: "cs-sec cs-jdeck" }), st = el("div", { class: "jk-stick" }), box = el("div", { class: "jk-box" }), cnt = el("span", { class: "jk-cnt", "aria-hidden": "true" }, "1 / " + N);

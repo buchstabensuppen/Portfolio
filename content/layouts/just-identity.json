@@ -1,156 +1,159 @@
 {
- "blocks": [
-  [
-   "text",
-   0
+  "blocks": [
+    [
+      "text",
+      0
+    ],
+    [
+      "jword"
+    ],
+    [
+      "detail",
+      "door",
+      "jd-door"
+    ],
+    [
+      "jmark"
+    ],
+    [
+      "jpal"
+    ],
+    [
+      "pair",
+      "flag",
+      "hoodie",
+      "jfh"
+    ],
+    [
+      "text",
+      1
+    ],
+    [
+      "jfonts"
+    ],
+    [
+      "jfilm",
+      "idea-film.mp4",
+      "idea-film-poster.jpg",
+      "Start with logic. End with magic."
+    ],
+    [
+      "full",
+      "typebook"
+    ],
+    [
+      "text",
+      2
+    ],
+    [
+      "full",
+      "slogan1"
+    ],
+    [
+      "full",
+      "slogan2"
+    ],
+    [
+      "pair",
+      "book",
+      "poster",
+      "jbp"
+    ],
+    [
+      "cakes",
+      [
+        "ic-infinity.mp4",
+        "ic-infinity.jpg",
+        "Infinity, animation"
+      ],
+      [
+        "ic-question.mp4",
+        "ic-question.jpg",
+        "Question mark, animation"
+      ],
+      [
+        "ic-arrow.mp4",
+        "ic-arrow.jpg",
+        "Arrow, animation"
+      ]
+    ],
+    [
+      "detail",
+      "stickers",
+      "jd-stk"
+    ],
+    [
+      "jstamps"
+    ],
+    [
+      "junite"
+    ],
+    [
+      "jdeck"
+    ],
+    [
+      "full",
+      "social1"
+    ],
+    [
+      "full",
+      "social2"
+    ],
+    [
+      "jclip",
+      "hiring.mp4",
+      "hiring.jpg",
+      "Hiring film for JUST"
+    ],
+    [
+      "full",
+      "scarf"
+    ],
+    [
+      "pair",
+      "studio1",
+      "studio2",
+      "jst-a"
+    ],
+    [
+      "pair",
+      "studio3",
+      "studio4",
+      "jst-b"
+    ]
   ],
-  [
-   "jword"
-  ],
-  [
-   "detail",
-   "door",
-   "jd-door"
-  ],
-  [
-   "jmark"
-  ],
-  [
-   "jpal"
-  ],
-  [
-   "pair",
-   "flag",
-   "hoodie",
-   "jfh"
-  ],
-  [
-   "text",
-   1
-  ],
-  [
-   "jfilm",
-   "idea-film.mp4",
-   "idea-film-poster.jpg",
-   "Start with logic. End with magic."
-  ],
-  [
-   "full",
-   "typebook"
-  ],
-  [
-   "text",
-   2
-  ],
-  [
-   "full",
-   "slogan1"
-  ],
-  [
-   "full",
-   "slogan2"
-  ],
-  [
-   "pair",
-   "book",
-   "poster",
-   "jbp"
-  ],
-  [
-   "cakes",
-   [
-    "ic-infinity.mp4",
-    "ic-infinity.jpg",
-    "Infinity, animation"
-   ],
-   [
-    "ic-question.mp4",
-    "ic-question.jpg",
-    "Question mark, animation"
-   ],
-   [
-    "ic-arrow.mp4",
-    "ic-arrow.jpg",
-    "Arrow, animation"
-   ]
-  ],
-  [
-   "detail",
-   "stickers",
-   "jd-stk"
-  ],
-  [
-   "jstamps"
-  ],
-  [
-   "junite"
-  ],
-  [
-   "jdeck"
-  ],
-  [
-   "full",
-   "social1"
-  ],
-  [
-   "full",
-   "social2"
-  ],
-  [
-   "jclip",
-   "hiring.mp4",
-   "hiring.jpg",
-   "Hiring film for JUST"
-  ],
-  [
-   "full",
-   "scarf"
-  ],
-  [
-   "pair",
-   "studio1",
-   "studio2",
-   "jst-a"
-  ],
-  [
-   "pair",
-   "studio3",
-   "studio4",
-   "jst-b"
-  ]
- ],
- "intro": {
-  "enter": "logo",
-  "pics": [
-   [
-    "pile",
-    "flag",
-    "door"
-   ],
-   [
-    "j",
+  "intro": {
+    "enter": "logo",
+    "pics": [
+      [
+        "pile",
+        "flag",
+        "door"
+      ],
+      [
+        "j",
+        "deck",
+        "slide",
+        "ask",
+        "st-do"
+      ],
+      [
+        "v-lasting",
+        "st-yes",
+        "egos",
+        "tip-mobile",
+        "st-82",
+        "logo"
+      ]
+    ]
+  },
+  "egg": "stickers",
+  "zoom": [
     "deck",
     "slide",
-    "ask",
-    "st-do"
-   ],
-   [
-    "v-lasting",
-    "st-yes",
+    "tips",
     "egos",
-    "tip-mobile",
-    "st-82",
+    "ask",
     "logo"
-   ]
   ]
- },
- "egg": "stickers",
- "zoom": [
-  "deck",
-  "slide",
-  "tips",
-  "egos",
-  "ask",
-  "logo"
- ]
 }

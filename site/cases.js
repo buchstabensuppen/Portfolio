@@ -504,6 +504,9 @@ window.CASE_LAYOUTS = {
     1
    ],
    [
+    "jfonts"
+   ],
+   [
     "jfilm",
     "idea-film.mp4",
     "idea-film-poster.jpg",
