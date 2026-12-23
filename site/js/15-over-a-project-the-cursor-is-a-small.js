@@ -14,6 +14,7 @@
   const extra = a => {
     const slug = a.getAttribute("href").slice(1);
     const p = App.nextProjects.find(x => x.slug === slug) || window.PROJECTS.find(x => x.slug === slug);
+    if (slug === "just-identity") return "images/just-identity/j-cursor.svg";
     return p && p.more && p.more[0];
   };
   const hide = () => {

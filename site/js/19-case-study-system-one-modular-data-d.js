@@ -139,30 +139,32 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
       },
       jfilm: (src, still, label) => {
         const v = el("video", { src: App.img(src), poster: App.img(still), playsinline: true, muted: true, preload: "auto", width: 1280, height: 720, "aria-label": label }); v.muted = true;
-        const sec = el("section", { class: "cs-sec cs-jfilm" }, el("div", { class: "jf-stick" }, v));
+        const pov = el("div", { class: "jf-ov", "aria-hidden": "true" }, el("img", { src: App.img("ft-parabola.svg"), alt: "", width: 803, height: 586 }));
+        const sec = el("section", { class: "cs-sec cs-jfilm" }, el("div", { class: "jf-stick" }, v, pov));
         if (calm) { v.controls = true; v.muted = false; sec.classList.add("calm"); return sec; }
         const K = x => Math.max(0, Math.min(1, x)); let seen = false, q = 0, want = 0;
         const draw = () => {
           if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
           const r = sec.getBoundingClientRect(), span = r.height - sec.firstChild.offsetHeight, p = span > 0 ? K((-r.top + 56) / span) : 0;
           if (v.duration) { const t = p * (v.duration - .05); if (Math.abs(v.currentTime - t) > .01) v.currentTime = t; }
+          pov.style.opacity = K((p - .8) / .12).toFixed(3);
         };
         const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
         addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); v.addEventListener("loadedmetadata", draw); requestAnimationFrame(draw); return sec;
       },
       jfonts: () => {
-        const FT = [["parabola", "Parabole", 803, 586], ["offbit", "Offbit", 738, 575], ["ten-point", "Ten Point", 799, 610], ["bubble-pixel", "Bubble Pixel", 768, 634], ["purple-haze", "Purple Haze", 827, 626], ["mona", "Mona", 736, 591], ["mondwest", "PP Mondwest", 700, 560], ["sheet", "All seven", 1276, 750]], N = FT.length;
+        const FT = [["parabola", "Parabole", 803, 586], ["offbit", "Offbit", 738, 575], ["ten-point", "Ten Point", 799, 610], ["bubble-pixel", "Bubble Pixel", 768, 634], ["purple-haze", "Purple Haze", 827, 626], ["mona", "Mona", 736, 591], ["mondwest", "PP Mondwest", 700, 560]], N = FT.length;
         /* the film's last frame; the blue half then cycles through the typefaces, black on blue */
         const base = el("img", { class: "jf-base", src: App.img("idea-end.jpg"), alt: "Start with logic. End with magic.", width: 1280, height: 720 });
         const ov = el("div", { class: "jf-ov", "aria-hidden": "true" }), sl = FT.map((f, i) => { const d = el("div", { class: "jf-s" }, el("img", { src: App.img("ft-" + f[0] + ".svg"), alt: "", width: f[2], height: f[3], loading: "lazy", decoding: "async" })); ov.append(d); return d; });
         const sec = el("section", { class: "cs-sec cs-jfonts" }, el("div", { class: "jf-stick" }, base, ov));
         if (calm) { sec.classList.add("calm"); ov.remove(); return sec; }
-        const K = x => Math.max(0, Math.min(1, x)); let seen = false, q = 0, cur = -2;
+        const K = x => Math.max(0, Math.min(1, x)); let seen = false, q = 0, cur = -2; 
         const draw = () => {
           if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
           const r = sec.getBoundingClientRect(), span = r.height - sec.firstChild.offsetHeight, p = span > 0 ? K((-r.top + 56) / span) : 0;
-          const i = p < .06 ? -1 : Math.min(N - 1, Math.floor(K((p - .06) / .94) * N));
-          if (i !== cur) { cur = i; ov.classList.toggle("on", i >= 0); ov.classList.toggle("all", i === N - 1); sl.forEach((d, j) => { d.style.opacity = j === i ? 1 : 0; }); }
+          const i = Math.min(N - 1, Math.floor(K(p) * N));
+          if (i !== cur) { cur = i; ov.classList.add("on"); sl.forEach((d, j) => { d.style.opacity = j === i ? 1 : 0; }); }
         };
         const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
         addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); requestAnimationFrame(draw); return sec;
@@ -210,7 +212,7 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         av.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#000"/><g transform="translate(11.1 7) scale(.035) translate(-410 -285)"><path d="M578 285H686V686H578Z" fill="#fff"/><path d="M578 686L491 686A22 22 0 0 1 469 664L469 638.5A58.5 58.5 0 1 0 410.5 697L443 697A26 26 0 0 1 469 723L469 796L578 796Z" fill="#FF7A41"/></g></svg>';
         hd.append(av, el("span", { class: "jg-nm" }, el("b", {}, "JUST"), el("small", {}, "Den Haag")), el("span", { class: "jg-more", "aria-hidden": "true" }, "···"));
         const ft = el("div", { class: "jg-ft", "aria-hidden": "true" }); ft.innerHTML = '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#000" stroke-width="1.8"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#000" stroke-width="1.8"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#000" stroke-width="1.8"><path d="M22 3L10 14M22 3l-7 18-5-7-7-5z"/></svg><svg class="jg-bm" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#000" stroke-width="1.8"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>';
-        post.append(hd, B.jclip(src, still, label), ft);
+        post.append(hd, B.jclip(src, still, label), ft, el("div", { class: "jg-meta", "aria-hidden": "true" }, el("p", { class: "jg-likes" }, "Liked by just.agency and 312 others"), el("p", {}, el("b", {}, "just.agency "), "Come work with us."), el("p", { class: "jg-sub" }, "View all 18 comments"), el("p", { class: "jg-time" }, "2 days ago")));
         sec.append(asset(bk), post); return sec;
       },
       jrow: (cls, ...ks) => { const sec = el("section", { class: "cs-sec cs-jrow " + cls }); ks.forEach(k => { const a = asset(k); a.style.flex = (F[k][1] / F[k][2]).toFixed(3) + " 1 0"; sec.append(a); }); return sec; },

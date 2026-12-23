@@ -925,3 +925,18 @@ main.cs-page>section.cs-nav{margin-bottom:0!important;margin-top:0!important}
 @media (prefers-reduced-motion:reduce){.cs-jstkp .jlp-st{transition:none}.cs-jstkp>.jlp-panel,.cs-jstkp>.jlp-wrap{transform:none}}
 @media (max-width:700px){.cs-jstkp{display:block}.cs-jstkp>.jlp-wrap{margin-top:8%;transform:rotate(-3deg)}.cs-jstkp>.jlp-panel{transform:none}}
 .cs-jstkp>.jlp-panel{grid-column:1/7!important}.cs-jstkp>.jlp-wrap{grid-column:6/13!important}
+
+/* parabole joins the film's last moment; the font stage keeps it as its starting state, no sheet at the end */
+.cs-jfilm .jf-stick{overflow:hidden}
+.cs-jfilm .jf-stick .jf-ov{position:absolute;top:0;right:0;width:50%;height:100%;background:#0962f6;opacity:0;pointer-events:none;overflow:hidden;transition:none}
+.cs-jfilm .jf-stick .jf-ov img{position:absolute;right:11%;bottom:7.6%;left:auto;top:auto;width:74%;height:auto;max-height:82%;max-width:none;object-fit:contain;object-position:right bottom;display:block}
+.cs-jfilm.calm .jf-ov{display:none}
+.cs-jfonts .jf-ov .jf-s{opacity:0}
+
+/* post meta under the icons, like a real feed post */
+.jg-post .jg-ft{padding:10px 14px 4px}
+.jg-meta{padding:0 14px 14px;font:13.5px/1.4 Helvetica,Arial,sans-serif;color:#000}
+.jg-meta p{margin:0 0 4px}
+.jg-meta .jg-likes{font-weight:700}
+.jg-meta .jg-sub{color:#737373}
+.jg-meta .jg-time{color:#737373;font-size:10.5px;letter-spacing:.02em;text-transform:uppercase;margin-top:6px}

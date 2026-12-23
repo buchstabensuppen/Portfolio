@@ -514,9 +514,7 @@ window.CASE_LAYOUTS = {
     "Start with logic. End with magic."
    ],
    [
-    "detail",
-    "cardstill",
-    "jd-card"
+    "jlent"
    ],
    [
     "jfonts"
