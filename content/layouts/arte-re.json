@@ -52,8 +52,20 @@
    "re-hs"
   ],
   [
+   "reposts",
+   "",
+   "re-jesus",
+   "re-future"
+  ],
+  [
    "full",
    "re-parent"
+  ],
+  [
+   "pair",
+   "re-refresh",
+   "re-nature",
+   "re-hs"
   ]
  ],
  "zoom": [
@@ -62,6 +74,8 @@
   "re-courier",
   "re-poster",
   "re-worker",
-  "re-follow"
+  "re-follow",
+  "re-refresh",
+  "re-nature"
  ]
 }

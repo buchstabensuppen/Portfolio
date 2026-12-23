@@ -556,5 +556,29 @@
   600,
   400,
   "re-coffee-still.jpg"
+ ],
+ "re-jesus": [
+  "re-jesus.gif",
+  480,
+  480,
+  "re-jesus-still.jpg"
+ ],
+ "re-future": [
+  "re-future.gif",
+  480,
+  480,
+  "re-future-still.jpg"
+ ],
+ "re-refresh": [
+  "re-refresh.jpg",
+  1200,
+  1772,
+  null
+ ],
+ "re-nature": [
+  "re-nature.jpg",
+  1200,
+  1772,
+  null
  ]
 }

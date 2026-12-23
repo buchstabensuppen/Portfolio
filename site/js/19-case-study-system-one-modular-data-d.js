@@ -259,6 +259,13 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         }
         return sec;
       },
+      reposts: (cls, ...ks) => {
+        const sec = B.jposts("re-po " + cls, ...ks);
+        sec.querySelectorAll(".jg-av").forEach(av => { av.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#000"/><circle cx="16" cy="16" r="4.2" fill="#fff"/></svg>'; });
+        sec.querySelectorAll(".jg-nm").forEach(n => { n.innerHTML = ""; n.append(el("b", {}, "arte.re")); });
+        sec.querySelectorAll(".jg-likes").forEach(n => { n.textContent = "Liked by others"; });
+        return sec;
+      },
       fpposts: (cls, ...ks) => {
         const sec = B.jposts("fp-po " + cls, ...ks);
         sec.querySelectorAll(".jg-av").forEach(av => { av.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#000"/><circle cx="16" cy="16" r="4.2" fill="#fff"/></svg>'; });
