@@ -1115,3 +1115,7 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-fpend .fe-n{font-variant-numeric:tabular-nums}
 .cs-fpend .fe-s{font-weight:700;font-size:clamp(22px,3.4vw,48px);line-height:1.12;letter-spacing:-.03em;margin-top:clamp(36px,5vw,72px);max-width:20em;font-family:inherit}
 .cs-fpend .fe-f{font-size:14px;line-height:1.4;margin-top:clamp(18px,2.4vw,32px);font-family:inherit}
+
+.cs-fpend .fe-l{font-size:clamp(40px,8vw,124px);line-height:1}
+.cs-fpend .fe-s{font-size:clamp(24px,3.8vw,56px);line-height:1.1;max-width:none;margin-top:clamp(40px,6vw,88px)}
+.cs-fpend,.cs-fpend p,.cs-fpend .fe-l,.cs-fpend .fe-s{text-align:center}.cs-fpend .fe-l{max-width:14em;margin-left:auto;margin-right:auto}

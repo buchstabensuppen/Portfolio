@@ -251,10 +251,10 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
       },
       fpend: () => {
         const sec = el("section", { class: "cs-sec cs-fpend" }), num = el("span", { class: "fe-n" }, "9.8%");
-        sec.append(el("p", { class: "fe-l" }, "Six years later.", el("br"), num, " less."), el("p", { class: "fe-s" }, "We\u2019d rather this campaign became irrelevant."), el("p", { class: "fe-f" }, "* Looking forward to removing this case from my portfolio."));
+        sec.append(el("p", { class: "fe-l" }, "* Looking forward to removing this case from my portfolio."), el("p", { class: "fe-s" }, "Six years later: ", num, " less.", el("br"), "Still not there."));
         if (!calm && "IntersectionObserver" in window) {
           num.textContent = "15%"; let done = false;
-          const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting || done) return; done = true; io.disconnect(); const t0 = performance.now(), D = 1800; const tick = t => { const k = Math.min(1, (t - t0) / D), v = 15 - (15 - 9.8) * (1 - Math.pow(1 - k, 3)); num.textContent = (k >= 1 ? "9.8" : v.toFixed(1).replace(/\.0$/, "")) + "%"; if (k < 1) requestAnimationFrame(tick); }; setTimeout(() => requestAnimationFrame(tick), 500); }), { threshold: .6 });
+          const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting || done) return; done = true; io.disconnect(); const t0 = performance.now(), D = 1800; const tick = t => { const k = Math.min(1, (t - t0) / D), v = 15 - (15 - 9.8) * (1 - Math.pow(1 - k, 3)); num.textContent = (k >= 1 ? "9.8" : v.toFixed(1).replace(/\.0$/, "")) + "%"; if (k < 1) requestAnimationFrame(tick); }; setTimeout(() => requestAnimationFrame(tick), 900); }), { threshold: .6 });
           io.observe(sec);
         }
         return sec;
