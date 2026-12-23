@@ -1282,3 +1282,7 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-title .cm-logo{display:none}
 .cs-logohero{display:flex;justify-content:center;align-items:center;width:auto;margin:0;padding:clamp(48px,10vh,120px) 0 clamp(32px,6vh,80px)}
 .cs-logohero .cm-logo{height:clamp(200px,58vh,560px);width:auto;display:block}
+.cs-blackhero{display:flex;justify-content:center;align-items:center;background:#000;width:100vw;margin:0 calc(50% - 50vw);height:min(88vh,860px)}
+.cs-blackhero img{width:min(58vw,720px);height:auto;display:block}
+.cs-blackhero{width:auto!important;margin-left:calc(var(--m,20px)*-1)!important;margin-right:calc(var(--m,20px)*-1)!important}
+.cs-blackhero img{width:min(58vw,720px)!important;max-width:none!important;height:auto!important;flex:none}

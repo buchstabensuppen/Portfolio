@@ -842,7 +842,7 @@ window.CASE_LAYOUTS = {
  "citizenm": {
   "blocks": [
    [
-    "logohero"
+    "blackhero"
    ],
    [
     "text",
@@ -857,10 +857,6 @@ window.CASE_LAYOUTS = {
    [
     "text",
     1
-   ],
-   [
-    "urltype",
-    "citizenm.design"
    ],
    [
     "laptop",
@@ -939,18 +935,8 @@ window.CASE_LAYOUTS = {
    ],
    [
     "rec",
-    7,
-    "citizenM, screen recording, error 404"
-   ],
-   [
-    "rec",
     1,
     "citizenM, screen recording, login"
-   ],
-   [
-    "rec",
-    2,
-    "citizenM, screen recording, design for the people"
    ],
    [
     "two3",
@@ -985,6 +971,11 @@ window.CASE_LAYOUTS = {
     "rec",
     8,
     "citizenM, screen recording, full experience"
+   ],
+   [
+    "rec",
+    7,
+    "citizenM, screen recording, error 404"
    ]
   ],
   "zoom": [
