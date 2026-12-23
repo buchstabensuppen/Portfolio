@@ -779,7 +779,19 @@ window.CASE_LAYOUTS = {
     "vwide",
     "209219703",
     "",
-    "ARTE Re:, the film"
+    "ARTE Re:, film 1"
+   ],
+   [
+    "vwide",
+    "209219681",
+    "",
+    "ARTE Re:, film 2"
+   ],
+   [
+    "vwide",
+    "209219471",
+    "",
+    "ARTE Re:, film 3"
    ],
    [
     "pair",
