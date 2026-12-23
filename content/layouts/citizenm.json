@@ -1,0 +1,48 @@
+{
+ "blocks": [
+  [
+   "open",
+   "cm-mock"
+  ],
+  [
+   "text",
+   0
+  ],
+  [
+   "trio",
+   "cm-sign",
+   "cm-banana",
+   "cm-finger"
+  ],
+  [
+   "text",
+   1
+  ],
+  [
+   "trio",
+   "cm-dog",
+   "cm-briefs",
+   "cm-thumb"
+  ],
+  [
+   "text",
+   2
+  ],
+  [
+   "pair",
+   "cm-folder",
+   "cm-paper"
+  ]
+ ],
+ "zoom": [
+  "cm-mock",
+  "cm-sign",
+  "cm-banana",
+  "cm-finger",
+  "cm-dog",
+  "cm-briefs",
+  "cm-thumb",
+  "cm-folder",
+  "cm-paper"
+ ]
+}

@@ -8,7 +8,7 @@
  "categories": [
   "branding"
  ],
- "discipline": "Digital brand experience",
+ "discipline": "Digital Brand Experience",
  "cover": {
   "src": "images/covers/citizenm.jpg",
   "ratio": "540:479",
@@ -17,45 +17,54 @@
  "collaborators": [
   "Art direction",
   "Creative direction",
-  "Creative direction",
-  "Coding",
+  "Development",
   "Illustration"
  ],
  "credits": [
   [
-   "Art direction and design",
+   "Client",
+   "citizenM"
+  ],
+  [
+   "Made at",
+   "KesselsKramer Digital"
+  ],
+  [
+   "Art Direction & Design",
    "Stephanie Lüscher + Adam Morton-Delaney"
   ],
   [
-   "Creative directors",
+   "Creative Direction",
    "Merijn Straathof + Alessandro Carosso"
   ],
   [
-   "Coding",
+   "Development",
    "Cas Le Rooij"
   ],
   [
-   "Illustrations",
+   "Illustration",
    "Haikoo Studio"
-  ],
-  [
-   "Realised at",
-   "KesselsKramer Digital"
   ]
  ],
  "blocks": [
   {
    "type": "text",
-   "heading": "Design for people",
-   "body": "citizenM, a disruptor in the hotel industry, emerged in 2006 at Amsterdam’s Schiphol airport. Expanding to iconic cities like Paris, London, New York, Copenhagen, Zurich, Taipei, Kuala Lumpur and Shanghai, citizenM caters to global travelers who traverse continents effortlessly. Their innovative design philosophy is at the heart of their legendary identity and communication."
+   "heading": "Challenge",
+   "body": "citizenM set out to challenge the conventions of the hotel industry. With hotels in cities across the globe, the brand has built a distinctive identity around the needs of the modern traveller, with design at the heart of everything it does. Our challenge was to create a digital brand experience that introduces prospective employees and design enthusiasts to the thinking behind citizenM. Not just what the brand looks like, but why it does things differently."
   },
   {
    "type": "text",
-   "heading": "",
-   "body": "I’ve been tasked with creating a digital brand experience to showcase their design philosophy, targeting prospective citizenM employees and design enthusiasts."
+   "heading": "Idea",
+   "body": "Design for people. Rather than simply showcasing citizenM's design, we wanted to communicate the philosophy behind it. An experience that reflects the brand's unconventional mentality and puts its human-centred approach to design front and centre. The digital experience becomes an expression of the very principles it sets out to explain."
+  },
+  {
+   "type": "text",
+   "heading": "Execution",
+   "body": "Through art direction, digital design and illustration, we translated citizenM's design philosophy into a dedicated online brand experience. Designed for an audience curious about the people and thinking behind the hotels, the experience offers a different way to discover citizenM, beyond the hotel room itself."
   }
  ],
  "more": [
-  "media/placeholders/citizenm-2.svg"
- ]
+  "images/covers/citizenm-cursor.jpg"
+ ],
+ "challenge": "How do you turn a design philosophy into a digital experience?"
 }
