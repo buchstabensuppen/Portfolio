@@ -288,7 +288,7 @@ window.PROJECTS = [
     "year": "2020, 2021",
     "location": "The Netherlands",
     "cover": {
-      "src": "images/covers/fifteen-percent.jpg",
+      "src": "images/covers/fifteen-percent.gif",
       "ratio": "4:3",
       "alt": ""
     },
