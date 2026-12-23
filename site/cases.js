@@ -652,7 +652,8 @@ window.CASE_LAYOUTS = {
     "vwide",
     "1257635718",
     "",
-    "15% less, the film"
+    "15% less, the film",
+    "4 / 3"
    ],
    [
     "text",

@@ -36,3 +36,10 @@
 - No hint, caption or label texts on animations or interactive blocks ("Scroll, click", "All seven", font names, "Tap" etc.). The animation speaks for itself. Never add them to any case.
 
 - Elements are never placed slanted/rotated (always straight); no hover effects on case images/mockups unless explicitly asked (23.12.2026).
+
+## Vimeo films (23.12.2026)
+- Block: `["vwide", "<vimeo id>", "<privacy hash or empty>", "<label>", "<ratio e.g. 4 / 3>"]`. The ratio must match the film, otherwise black bars show above/below. Without ratio the old 1:1 box is used.
+- Player: no Vimeo interface (`controls=0`, title/byline/portrait/badge off, `pip=0`, `keyboard=0`, `dnt=1`, `loop=1`, `autopause=0`, `api=1`).
+- Starts automatically with SOUND once about half of the film is in view, pauses when it scrolls away (Vimeo postMessage API: setVolume 1 + play). A click on the film toggles play/pause. Browsers may block autoplay with sound (e.g. Safari); then one click starts it.
+- Same behaviour for all Vimeo blocks (`vmFrame` is the shared helper). Unlisted films need the hash from the embed link.
+- Both trees (site/js and the publish tree index.html) must get the same change.
