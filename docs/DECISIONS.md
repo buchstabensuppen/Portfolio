@@ -45,3 +45,6 @@
 - Both trees (site/js and the publish tree index.html) must get the same change.
 
 - (removed 23.12.2026, builder `rewords` stays unused) ARTE Re: creative element = scroll-driven "Re:" + act/ply/port/gards/consider (brand colours #fa481c, #eeeef1, #001726; Gotham not available, Helvetica Neue Bold stand-in). Only in this case.
+
+## Screen recordings as own videos (23.12.2026)
+citizenM: screen recordings are self-hosted muted mp4 (1600 px wide, crf 23, no audio, poster still), builders `rec` / `recs`. Plays once >=45% in view, pauses when scrolled away, click toggles, loops. Not Vimeo (the Vimeo rule is for films with sound).
