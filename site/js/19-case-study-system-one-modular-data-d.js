@@ -215,6 +215,32 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         post.append(hd, B.jclip(src, still, label), ft, el("div", { class: "jg-meta", "aria-hidden": "true" }, el("p", { class: "jg-likes" }, "Liked by just.agency and 312 others"), el("p", {}, el("b", {}, "just.agency "), "Come work with us."), el("p", { class: "jg-sub" }, "View all 18 comments"), el("p", { class: "jg-time" }, "2 days ago")));
         sec.append(asset(bk), post); return sec;
       },
+      jposts: (cls, ...ks) => {
+        const sec = el("section", { class: "cs-sec cs-jrow cs-jposts " + cls });
+        ks.forEach(k => {
+          const post = el("div", { class: "jg-post" }), hd = el("div", { class: "jg-hd" }), av = el("span", { class: "jg-av" });
+          av.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#000"/><g transform="translate(11.1 7) scale(.035) translate(-410 -285)"><path d="M578 285H686V686H578Z" fill="#fff"/><path d="M578 686L491 686A22 22 0 0 1 469 664L469 638.5A58.5 58.5 0 1 0 410.5 697L443 697A26 26 0 0 1 469 723L469 796L578 796Z" fill="#FF7A41"/></g></svg>';
+          hd.append(av, el("span", { class: "jg-nm" }, el("b", {}, "JUST"), el("small", {}, "Den Haag")), el("span", { class: "jg-more", "aria-hidden": "true" }, "\u00b7\u00b7\u00b7"));
+          const ft = el("div", { class: "jg-ft", "aria-hidden": "true" }); ft.innerHTML = '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#000" stroke-width="1.8"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#000" stroke-width="1.8"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#000" stroke-width="1.8"><path d="M22 3L10 14M22 3l-7 18-5-7-7-5z"/></svg><svg class="jg-bm" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#000" stroke-width="1.8"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>';
+          const a = asset(k); a.style.margin = "0";
+          post.append(hd, a, ft, el("div", { class: "jg-meta", "aria-hidden": "true" }, el("p", { class: "jg-likes" }, "Liked by just.agency and 96 others"), el("p", {}, el("b", {}, "just.agency "), "Friday tips"), el("p", { class: "jg-time" }, "Friday")));
+          sec.append(post);
+        });
+        return sec;
+      },
+      jscarf: (k) => {
+        const sec = asset(k); sec.classList.add("cs-jscarf");
+        const im = sec.querySelector("img,video"); if (!im || calm) return sec;
+        const K = x => Math.max(0, Math.min(1, x)); let seen = false, q = 0;
+        /* the scarf sways in 3D as it passes through the viewport */
+        const draw = () => {
+          if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
+          const r = sec.getBoundingClientRect(), p = K((innerHeight - r.top) / (innerHeight + r.height)), t = p - .5;
+          im.style.transform = "perspective(1500px) rotateY(" + (t * -26).toFixed(2) + "deg) rotateX(" + (t * 9).toFixed(2) + "deg) rotateZ(" + (t * -2.5).toFixed(2) + "deg) scale(" + (1 + .05 * (1 - Math.abs(t) * 2)).toFixed(3) + ")";
+        };
+        const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
+        addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); requestAnimationFrame(draw); return sec;
+      },
       jrow: (cls, ...ks) => { const sec = el("section", { class: "cs-sec cs-jrow " + cls }); ks.forEach(k => { const a = asset(k); a.style.flex = (F[k][1] / F[k][2]).toFixed(3) + " 1 0"; sec.append(a); }); return sec; },
       jstkpair: (k) => {
         const sec = el("section", { class: "cs-sec cs-jstkp" }), wrap = el("div", { class: "jlp-wrap", role: "img", "aria-label": "A closed laptop with three JUST stickers" }, el("img", { class: "jlp-img", src: App.img("laptop.jpg"), alt: "", width: 1600, height: 1154, loading: "lazy", decoding: "async" }));

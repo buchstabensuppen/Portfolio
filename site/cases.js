@@ -499,6 +499,18 @@ window.CASE_LAYOUTS = {
    ],
    [
     "pair",
+    "studio1",
+    "studio2",
+    "jst-a"
+   ],
+   [
+    "pair",
+    "studio3",
+    "studio4",
+    "jst-b"
+   ],
+   [
+    "pair",
     "flag",
     "hoodie",
     "jfh"
@@ -538,32 +550,6 @@ window.CASE_LAYOUTS = {
     "Hiring film for JUST"
    ],
    [
-    "full",
-    "stickerpile"
-   ],
-   [
-    "jstkpair",
-    "stickers"
-   ],
-   [
-    "jstamps"
-   ],
-   [
-    "jrow",
-    "jr-st",
-    "values1",
-    "values2",
-    "values3",
-    "values4"
-   ],
-   [
-    "jrow",
-    "jr-tip",
-    "tip1",
-    "tip2",
-    "tip3"
-   ],
-   [
     "cakes",
     [
      "ic-infinity.mp4",
@@ -585,20 +571,34 @@ window.CASE_LAYOUTS = {
     "jdeck"
    ],
    [
+    "jrow",
+    "jr-st",
+    "values1",
+    "values2",
+    "values3",
+    "values4"
+   ],
+   [
+    "jposts",
+    "jr-tip",
+    "tip1",
+    "tip2",
+    "tip3"
+   ],
+   [
     "full",
+    "stickerpile"
+   ],
+   [
+    "jstkpair",
+    "stickers"
+   ],
+   [
+    "jstamps"
+   ],
+   [
+    "jscarf",
     "scarf"
-   ],
-   [
-    "pair",
-    "studio1",
-    "studio2",
-    "jst-a"
-   ],
-   [
-    "pair",
-    "studio3",
-    "studio4",
-    "jst-b"
    ]
   ],
   "intro": {
