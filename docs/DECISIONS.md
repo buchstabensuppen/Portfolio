@@ -28,3 +28,6 @@
 
 ## Work page footer
 - The script sets an inline height of 96px on `.foot` so the page is long enough for the footer to open. Never override it in CSS (an `!important` height of auto broke the Untitled footer on 22.12.2026).
+
+## Credits
+- The same title is always one line. Several names under one title are joined with " + " (no commas, no "&"). Applies to every case.

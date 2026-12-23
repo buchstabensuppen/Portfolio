@@ -1,67 +1,67 @@
 {
-  "slug": "summer-of-brothers-sisters",
-  "curious": [
-    "favourites",
-    "unusual",
-    "behind"
+ "slug": "summer-of-brothers-sisters",
+ "curious": [
+  "favourites",
+  "unusual",
+  "behind"
+ ],
+ "title": "Summer of Brothers & Sisters",
+ "client": "Arte TV",
+ "categories": [
+  "campaigns"
+ ],
+ "discipline": "Campaign, analog photography",
+ "cover": {
+  "src": "images/covers/summer-of-brothers-sisters.jpg",
+  "ratio": "835:540",
+  "alt": "Summer of Brothers & Sisters"
+ },
+ "collaborators": [
+  "Creative direction",
+  "Creative direction",
+  "Copywriting",
+  "Photography and film"
+ ],
+ "credits": [
+  [
+   "Design and art direction",
+   "Stephanie Lüscher"
   ],
-  "title": "Summer of Brothers & Sisters",
-  "client": "Arte TV",
-  "categories": [
-    "campaigns"
+  [
+   "Creative directors",
+   "Maartje Slijpens + Gijs van den Berg"
   ],
-  "discipline": "Campaign, analog photography",
-  "cover": {
-    "src": "images/covers/summer-of-brothers-sisters.jpg",
-    "ratio": "835:540",
-    "alt": "Summer of Brothers & Sisters"
-  },
-  "collaborators": [
-    "Creative direction",
-    "Creative direction",
-    "Copywriting",
-    "Photography and film"
+  [
+   "Copywriter",
+   "Brenda Waegemaekers"
   ],
-  "credits": [
-    [
-      "Design and art direction",
-      "Stephanie Lüscher"
-    ],
-    [
-      "Creative directors",
-      "Maartje Slijpens, Gijs van den Berg"
-    ],
-    [
-      "Copywriter",
-      "Brenda Waegemaekers"
-    ],
-    [
-      "Photography and film",
-      "Daniel Gebhart"
-    ],
-    [
-      "Realised at",
-      "KesselsKramer"
-    ]
+  [
+   "Photography and film",
+   "Daniel Gebhart"
   ],
-  "blocks": [
-    {
-      "type": "text",
-      "heading": "Summer of Brothers & Sisters",
-      "body": "Venus & Serena, William & Harry and Beyoncé & Solange all star in ARTE’s ‘Summer of Brothers & Sisters’. Brothers and sisters are often portrayed in a harmonious manner. How can we create a campaign that promotes the programming theme, while staying true to what actually goes down within the family sphere?"
-    },
-    {
-      "type": "text",
-      "heading": "",
-      "body": "In the campaign we see young kids jump from innocence to guilt in the blink of an eye. To trigger a sense of childhood nostalgia we captured all visuals through analog photography and a camcorder."
-    },
-    {
-      "type": "text",
-      "heading": "",
-      "body": "The warm, messy home video aesthetic takes you back to simpler times at your family home, but mostly: to that one sibling who always got under your skin."
-    }
-  ],
-  "more": [
-    "media/placeholders/summer-of-brothers-sisters-2.svg"
+  [
+   "Realised at",
+   "KesselsKramer"
   ]
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "heading": "Summer of Brothers & Sisters",
+   "body": "Venus & Serena, William & Harry and Beyoncé & Solange all star in ARTE’s ‘Summer of Brothers & Sisters’. Brothers and sisters are often portrayed in a harmonious manner. How can we create a campaign that promotes the programming theme, while staying true to what actually goes down within the family sphere?"
+  },
+  {
+   "type": "text",
+   "heading": "",
+   "body": "In the campaign we see young kids jump from innocence to guilt in the blink of an eye. To trigger a sense of childhood nostalgia we captured all visuals through analog photography and a camcorder."
+  },
+  {
+   "type": "text",
+   "heading": "",
+   "body": "The warm, messy home video aesthetic takes you back to simpler times at your family home, but mostly: to that one sibling who always got under your skin."
+  }
+ ],
+ "more": [
+  "media/placeholders/summer-of-brothers-sisters-2.svg"
+ ]
 }

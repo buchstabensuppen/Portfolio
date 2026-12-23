@@ -510,9 +510,6 @@ window.CASE_LAYOUTS = {
     "Start with logic. End with magic."
    ],
    [
-    "jtype"
-   ],
-   [
     "text",
     2
    ],
@@ -523,6 +520,12 @@ window.CASE_LAYOUTS = {
    [
     "full",
     "slogan2"
+   ],
+   [
+    "pair",
+    "book",
+    "poster",
+    "jbp"
    ],
    [
     "cakes",
@@ -543,13 +546,32 @@ window.CASE_LAYOUTS = {
     ]
    ],
    [
-    "full",
-    "icons-grid"
-   ],
-   [
     "detail",
     "stickers",
     "jd-stk"
+   ],
+   [
+    "jstamps"
+   ],
+   [
+    "junite"
+   ],
+   [
+    "jdeck"
+   ],
+   [
+    "full",
+    "social1"
+   ],
+   [
+    "full",
+    "social2"
+   ],
+   [
+    "jclip",
+    "hiring.mp4",
+    "hiring.jpg",
+    "Hiring film for JUST"
    ],
    [
     "full",

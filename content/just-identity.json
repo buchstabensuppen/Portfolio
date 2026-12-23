@@ -1,64 +1,64 @@
 {
-  "slug": "just-identity",
-  "curious": [
-    "favourites",
-    "behind",
-    "fresh"
+ "slug": "just-identity",
+ "curious": [
+  "favourites",
+  "behind",
+  "fresh"
+ ],
+ "title": "JUST identity",
+ "client": "just.agency",
+ "categories": [
+  "branding"
+ ],
+ "discipline": "Visual identity",
+ "cover": {
+  "src": "images/covers/just-identity.jpg",
+  "ratio": "540:540",
+  "alt": "JUST identity"
+ },
+ "collaborators": [
+  "Animation",
+  "Design",
+  "Design",
+  "Design",
+  "Creative direction",
+  "Creative direction"
+ ],
+ "credits": [
+  [
+   "Art director",
+   "Stephanie Lüscher"
   ],
-  "title": "JUST identity",
-  "client": "just.agency",
-  "categories": [
-    "branding"
+  [
+   "Creative directors",
+   "Merijn Straathof + Alessandro Carosso"
   ],
-  "discipline": "Visual identity",
-  "cover": {
-    "src": "images/covers/just-identity.jpg",
-    "ratio": "540:540",
-    "alt": "JUST identity"
-  },
-  "collaborators": [
-    "Animation",
-    "Design",
-    "Design",
-    "Design",
-    "Creative direction",
-    "Creative direction"
+  [
+   "Designers",
+   "Roland Cos + Simone van Delft + Melissa Akkoc"
   ],
-  "credits": [
-    [
-      "Art director",
-      "Stephanie Lüscher"
-    ],
-    [
-      "Creative directors",
-      "Merijn Straathof + Alessandro Carosso"
-    ],
-    [
-      "Designers",
-      "Roland Cos + Simone van Delft, Melissa Akkoc"
-    ],
-    [
-      "Animation",
-      "Liam van Dijk"
-    ],
-    [
-      "Realised at",
-      "JUST"
-    ]
+  [
+   "Animation",
+   "Liam van Dijk"
   ],
-  "blocks": [
-    {
-      "type": "text",
-      "heading": "Start with logic. End with magic.",
-      "body": "Designing a new visual identity for the agency you love and work at is no easy task. At JUST, we’ve crafted our new identity around two core design principles: Simplicity and Wonder. These values guide every step of the creative process and are embodied in JUST’s mantra: “Start with logic. End with magic.”"
-    },
-    {
-      "type": "text",
-      "heading": "",
-      "body": "Breaking away from the standard black-and-white minimalism typical of design studios, JUST embraces vibrant color to reflect the energy and spirit of our culture. Alongside the bold use of color, we’ve developed a rich set of illustrations and stickers, adding a sense of wonder to everything from presentations and Figma files to our team’s laptops."
-    }
-  ],
-  "more": [
-    "media/placeholders/just-identity-2.svg"
+  [
+   "Realised at",
+   "JUST"
   ]
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "heading": "Start with logic. End with magic.",
+   "body": "Designing a new visual identity for the agency you love and work at is no easy task. At JUST, we’ve crafted our new identity around two core design principles: Simplicity and Wonder. These values guide every step of the creative process and are embodied in JUST’s mantra: “Start with logic. End with magic.”"
+  },
+  {
+   "type": "text",
+   "heading": "",
+   "body": "Breaking away from the standard black-and-white minimalism typical of design studios, JUST embraces vibrant color to reflect the energy and spirit of our culture. Alongside the bold use of color, we’ve developed a rich set of illustrations and stickers, adding a sense of wonder to everything from presentations and Figma files to our team’s laptops."
+  }
+ ],
+ "more": [
+  "media/placeholders/just-identity-2.svg"
+ ]
 }

@@ -710,3 +710,29 @@ main.cs-page>section.cs-nav{margin-bottom:0!important;margin-top:0!important}
 /* JUST stickers: small, right */
 .cs-detail.jd-stk .cs-a{width:48%!important;margin-left:auto!important;margin-right:0!important}
 @media (max-width:700px){.cs-detail.jd-stk .cs-a{width:84%!important}}
+
+/* JUST slide stack: sticky stage, next slide slides over the previous one */
+.cs-jdeck{height:900vh;position:relative}
+.cs-jdeck.calm{height:auto}
+.cs-jdeck .jk-stick{position:sticky;top:56px;width:min(100%,calc((100vh - 110px) * 16 / 9));margin:0 auto}
+.cs-jdeck.calm .jk-stick{position:relative;top:0;display:grid;gap:var(--s1)}
+.cs-jdeck .jk-box{position:relative;aspect-ratio:16/9;overflow:hidden;background:#000}
+.cs-jdeck.calm .jk-box{aspect-ratio:auto;overflow:visible;display:grid;gap:var(--s1);background:none}
+.cs-jdeck .jk-s{position:absolute;inset:0;will-change:transform}
+.cs-jdeck.calm .jk-s{position:relative;inset:auto}
+.cs-jdeck .jk-s img{display:block;width:100%;height:100%;object-fit:cover}
+.cs-jdeck .jk-cnt{display:block;margin-top:10px;font-size:13px;color:#777}
+
+/* JUST: cursor stamps over the text parts, typed code block */
+.cs-jstamps{display:none}
+.jn-stamp{position:fixed;pointer-events:none;z-index:40;height:auto;user-select:none;animation:jns 1.5s ease-out forwards;transform:translate(-50%,-50%)}
+@keyframes jns{0%{opacity:0;transform:translate(-50%,-50%) scale(.55)}9%{opacity:1;transform:translate(-50%,-50%) scale(1)}72%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-50%) scale(1)}}
+.cs-junite .jn-box{width:min(100%,520px);background:#000;padding:clamp(18px,3.4vw,40px);margin-left:var(--jn-ml,0)}
+.cs-junite img{display:block;width:100%;height:auto}
+@media (prefers-reduced-motion:reduce){.jn-stamp{display:none}}
+.cs-pair.jbp{grid-template-columns:1fr 1fr;align-items:start;gap:var(--s1)}
+@media (max-width:700px){.cs-pair.jbp{grid-template-columns:1fr 1fr}}
+
+.cs-jclip .jc-box{position:relative;width:min(100%,calc(100vh - 110px));background:#000;cursor:pointer}
+.cs-jclip video{display:block;width:100%;height:auto;aspect-ratio:1/1}
+.cs-jclip .jc-btn{position:absolute;left:0;bottom:0;background:#fff;color:#000;border:0;border-radius:0;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer}

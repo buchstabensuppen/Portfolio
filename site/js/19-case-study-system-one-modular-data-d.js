@@ -6,7 +6,7 @@
     [["film", "16:9"], ["img", "9:16"], ["img", "9:16"], ["img", "21:9"], ["gif", "1:1"], ["img", "1:1"], ["img", "16:9"], ["img", "4:5"]],
     [["img", "4:5"], ["img", "4:5"], ["gif", "16:9"], ["img", "3:2"], ["film", "4:5"], ["img", "16:9"], ["img", "1:1"], ["img", "3:2"]]
   ];
-  const F = {"pile": ["pile.jpg", 1600, 996, null], "flag": ["flag.jpg", 1600, 995, null], "scarf": ["scarf.jpg", 1600, 900, null], "slogan1": ["slogan1.jpg", 1920, 1080, null], "slogan2": ["slogan2.jpg", 1920, 1080, null], "stickers": ["stickers.jpg", 1400, 1400, null], "icons-grid": ["icons-grid.jpg", 1920, 1284, null], "hoodie": ["hoodie.jpg", 1000, 1000, null], "studio1": ["studio1.jpg", 1000, 1000, null], "studio2": ["studio2.jpg", 1000, 1000, null], "studio3": ["studio3.jpg", 1000, 1000, null], "studio4": ["studio4.jpg", 1000, 1000, null], "stairs": ["stairs.jpg", 1080, 1080, null], "door": ["door.jpg", 1600, 900, null], "tip-mobile": ["tip-mobile.jpg", 1000, 1000, null], "egos": ["egos.jpg", 1000, 1000, null], "hashtag": ["hashtag.webp", 223, 223, "hashtag-still.webp"], "tips": ["tips.jpg", 1000, 1000, null], "logo": ["logo.jpg", 1600, 900, null], "slide": ["slide.jpg", 1600, 900, null], "ask": ["ask.jpg", 1600, 900, null], "deck": ["deck.jpg", 1600, 900, null], "st-82": ["st-82.webp", 550, 220, "st-82-still.webp"], "st-yes": ["st-yes.webp", 720, 220, "st-yes-still.webp"], "st-88": ["st-88.webp", 250, 220, "st-88-still.webp"], "v-lasting": ["v-lasting.jpg", 900, 1600, null], "v-sync": ["v-sync.jpg", 900, 1600, null], "v-process": ["v-process.jpg", 900, 1600, null], "book": ["book.jpg", 1500, 1500, null], "question": ["question.webp", 600, 600, "question-still.webp"], "arrow-purple": ["arrow-purple.webp", 600, 600, "arrow-purple-still.webp"], "arrow-green": ["arrow-green.webp", 600, 600, "arrow-green-still.webp"], "j": ["j.webp", 600, 600, "j-still.webp"], "socks": ["socks.jpg", 1500, 1500, null], "st-do": ["st-do.webp", 236, 177, "st-do-still.webp"], "st-smile": ["st-smile.webp", 467, 477, "st-smile-still.webp"]};
+  const F = {"pile": ["pile.jpg", 1600, 996, null], "flag": ["flag.jpg", 1600, 995, null], "scarf": ["scarf.jpg", 1600, 900, null], "slogan1": ["slogan1.jpg", 1920, 1080, null], "slogan2": ["slogan2.jpg", 1920, 1080, null], "stickers": ["stickers.jpg", 1400, 1400, null], "icons-grid": ["icons-grid.jpg", 1920, 1284, null], "book": ["book.jpg", 1000, 1000, null], "poster": ["poster.jpg", 884, 1000, null], "social1": ["social1.jpg", 1920, 1080, null], "social2": ["social2.jpg", 1920, 1080, null], "hoodie": ["hoodie.jpg", 1000, 1000, null], "studio1": ["studio1.jpg", 1000, 1000, null], "studio2": ["studio2.jpg", 1000, 1000, null], "studio3": ["studio3.jpg", 1000, 1000, null], "studio4": ["studio4.jpg", 1000, 1000, null], "stairs": ["stairs.jpg", 1080, 1080, null], "door": ["door.jpg", 1600, 900, null], "tip-mobile": ["tip-mobile.jpg", 1000, 1000, null], "egos": ["egos.jpg", 1000, 1000, null], "hashtag": ["hashtag.webp", 223, 223, "hashtag-still.webp"], "tips": ["tips.jpg", 1000, 1000, null], "logo": ["logo.jpg", 1600, 900, null], "slide": ["slide.jpg", 1600, 900, null], "ask": ["ask.jpg", 1600, 900, null], "deck": ["deck.jpg", 1600, 900, null], "st-82": ["st-82.webp", 550, 220, "st-82-still.webp"], "st-yes": ["st-yes.webp", 720, 220, "st-yes-still.webp"], "st-88": ["st-88.webp", 250, 220, "st-88-still.webp"], "v-lasting": ["v-lasting.jpg", 900, 1600, null], "v-sync": ["v-sync.jpg", 900, 1600, null], "v-process": ["v-process.jpg", 900, 1600, null], "book": ["book.jpg", 1500, 1500, null], "question": ["question.webp", 600, 600, "question-still.webp"], "arrow-purple": ["arrow-purple.webp", 600, 600, "arrow-purple-still.webp"], "arrow-green": ["arrow-green.webp", 600, 600, "arrow-green-still.webp"], "j": ["j.webp", 600, 600, "j-still.webp"], "socks": ["socks.jpg", 1500, 1500, null], "st-do": ["st-do.webp", 236, 177, "st-do-still.webp"], "st-smile": ["st-smile.webp", 467, 477, "st-smile-still.webp"]};
   const JUST = {
     order: ["logo", "j", "deck", "slide", "ask", "v-lasting", "v-sync", "v-process", "tip-mobile", "egos", "tips", "st-yes", "hashtag", "question", "arrow-purple", "arrow-green", "st-82", "st-do", "book", "socks", "flag", "stairs", "door"],
     text: [["Challenge", "Designing a new identity for the agency you work at is a different kind of challenge. During my time at JUST, I experienced a studio full of energy, curiosity and creative ambition. Yet its visual identity didn\u2019t quite capture that spirit. We wanted to create an identity that felt as much like JUST on the outside as it did on the inside."], ["Idea", "Start with logic. End with magic. The new identity is built around two principles that guide JUST\u2019s creative process: Simplicity and Wonder. Every project starts by stripping things back to their essence, creating a clear foundation from which unexpected ideas can emerge. Rather than choosing between simplicity and expressiveness, we embraced the tension between the two."], ["Execution", "The contrast between Simplicity and Wonder runs through every element of the identity. From the expressive letterforms in the logo to the combination of clean typography, vibrant colours and playful illustrations. Moving away from the monochrome minimalism typical of design studios, we created a visual language that reflects the energy of the people behind it. A flexible collection of graphic elements and stickers brings little moments of wonder to everything from presentations and Figma files to laptops and the studio itself."]],
@@ -128,6 +128,62 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         };
         const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
         addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); v.addEventListener("loadedmetadata", draw); requestAnimationFrame(draw); return sec;
+      },
+      jdeck: () => {
+        const AL = ["Our process, or how we make things work", "Today: who we are, design vision, work examples, creative process, next steps", "It all starts with understanding", "Defining the process", "Discover, define, design, develop, deliver", "Keeping design and development in sync", "Full circle projects", "Making things that last", "You won’t find big egos here"], N = AL.length;
+        const sec = el("section", { class: "cs-sec cs-jdeck" }), st = el("div", { class: "jk-stick" }), box = el("div", { class: "jk-box" }), cnt = el("span", { class: "jk-cnt", "aria-hidden": "true" }, "1 / " + N);
+        const sl = AL.map((a, i) => { const im = el("img", { src: App.img("deck" + (i + 1) + ".jpg"), alt: a, width: 1600, height: 900, loading: i < 2 ? "eager" : "lazy", decoding: "async" }); const f = el("div", { class: "jk-s" }, im); box.append(f); return f; });
+        if (calm) { sec.classList.add("calm"); sl.forEach(f => { f.style.position = "relative"; }); st.append(box); sec.append(st); return sec; }
+        st.append(box, cnt); sec.append(st);
+        const K = x => Math.max(0, Math.min(1, x)), E = x => 1 - Math.pow(1 - x, 3); let seen = false, q = 0;
+        const draw = () => {
+          if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
+          const r = sec.getBoundingClientRect(), span = r.height - st.offsetHeight, p = span > 0 ? K((-r.top + 56) / span) : 0, t = p * (N - 1);
+          sl.forEach((f, i) => { const e = i === 0 ? 1 : E(K(t - (i - 1))); f.style.transform = "translateY(" + ((1 - e) * 100).toFixed(2) + "%)"; f.style.zIndex = i + 1; });
+          cnt.textContent = (Math.min(N, Math.round(t) + 1)) + " / " + N;
+        };
+        const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
+        addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); requestAnimationFrame(draw); return sec;
+      },
+      jstamps: () => {
+        const SK = [["dots", "Dots", 1.0], ["100", "100", 2.699], ["arrows", "Arrows", 1.04], ["coffee-time", "Coffee time", 2.377], ["end-with-magic", "End with magic", 1.222], ["feedback-please", "Feedback please", 2.745], ["happy-face", "Happy face", 0.639], ["hashtag", "Hashtag", 1.208], ["high-five", "High five", 0.847], ["hive-mind", "Hive mind", 1.451], ["recap", "Recap", 3.386], ["lets-do-it", "Let’s do it", 1.528], ["yesss", "Yesss", 3.556], ["lets-start", "Let’s start", 1.794], ["lets-talk", "Let’s talk", 1.574], ["newbie", "Newbie", 4.254], ["question", "Question", 0.762], ["sad-face", "Sad face", 0.665]], holder = el("div", { class: "cs-jstamps", "aria-hidden": "true" });
+        if (calm) return holder;
+        let n = 0, lx = -999, ly = -999, seen = false;
+        const alive = [];
+        const stamp = (x, y) => {
+          const s = SK[n++ % SK.length], w = Math.round(Math.min(170, 100 * s[2]));
+          const im = el("img", { class: "jn-stamp", src: App.img("sk-" + s[0] + ".svg"), alt: "", width: w, height: Math.round(w / s[2]), draggable: "false" });
+          im.style.left = x + "px"; im.style.top = y + "px"; im.style.width = w + "px";
+          document.body.append(im); alive.push(im);
+          if (alive.length > 7) alive.shift().remove();
+          setTimeout(() => { im.remove(); const i = alive.indexOf(im); if (i > -1) alive.splice(i, 1); }, 1500);
+        };
+        const inText = t => t && t.closest && t.closest(".cs-text") && holder.parentNode && holder.parentNode.contains(t);
+        const gone = () => { if (!holder.isConnected) { if (seen) { removeEventListener("pointermove", mv); removeEventListener("pointerdown", dn); } return true; } seen = true; return false; };
+        const mv = e => { if (gone() || e.pointerType === "touch" || !inText(e.target)) return; if (Math.hypot(e.clientX - lx, e.clientY - ly) < 110) return; lx = e.clientX; ly = e.clientY; stamp(lx, ly); };
+        const dn = e => { if (gone() || !inText(e.target)) return; lx = e.clientX; ly = e.clientY; stamp(lx, ly); };
+        addEventListener("pointermove", mv, { passive: true }); addEventListener("pointerdown", dn, { passive: true });
+        return holder;
+      },
+      junite: () => {
+        const sec = el("section", { class: "cs-sec cs-junite" }), box = el("div", { class: "jn-box" }), im = el("img", { src: App.img("unite-code.svg"), alt: "Code snippet: Designers and developers, working together. Let’s build a website that’s both beautiful and functional!", width: 1132, height: 1411, loading: "lazy", decoding: "async" });
+        box.append(im); sec.append(box);
+        const B = [61, 122, 183, 244, 305, 366, 433, 488, 543, 598, 653, 707].map(v => v / 707 * 100);
+        const set = i => { im.style.clipPath = "inset(0 0 " + (100 - B[i]).toFixed(2) + "% 0)"; };
+        if (calm) return sec;
+        set(0); let go = false;
+        const io = new IntersectionObserver(es => { if (es[0].isIntersecting && !go) { go = true; io.disconnect(); let i = 0; set(0); const t = setInterval(() => { i++; if (i >= B.length) { im.style.clipPath = "none"; clearInterval(t); return; } set(i); }, 300); } }, { threshold: 0.3 });
+        requestAnimationFrame(() => io.observe(sec)); return sec;
+      },
+      jclip: (src, still, label) => {
+        const v = el("video", { src: App.img(src), poster: App.img(still), playsinline: true, preload: "metadata", width: 1080, height: 1080, "aria-label": label, loop: true });
+        const b = el("button", { class: "jc-btn", type: "button", "aria-label": "Play: " + label }, "Play");
+        const sec = el("section", { class: "cs-sec cs-jclip" }, el("div", { class: "jc-box" }, v, b));
+        const sync = () => { b.textContent = v.paused ? "Play" : "Pause"; b.setAttribute("aria-label", (v.paused ? "Play: " : "Pause: ") + label); };
+        const tog = () => { if (v.paused) { v.muted = false; v.play().catch(() => { v.muted = true; v.play().catch(() => {}); }); } else v.pause(); };
+        b.addEventListener("click", tog); v.addEventListener("click", tog); v.addEventListener("play", sync); v.addEventListener("pause", sync);
+        const io = new IntersectionObserver(es => { if (!sec.isConnected) { io.disconnect(); return; } if (!es[0].isIntersecting && !v.paused) v.pause(); }, { threshold: 0.15 });
+        requestAnimationFrame(() => io.observe(sec)); return sec;
       },
       jtype: () => {
         const FS = [["Helvetica Neue", "inherit"], ["PP Mondwest", "JT Mondwest"], ["Parabole", "JT Parabole"], ["Offbit", "JT Offbit"], ["Ten Point", "JT Ten Point"], ["Bubble Pixel", "JT Bubble Pixel"], ["Purple Haze", "JT Purple Haze"]];

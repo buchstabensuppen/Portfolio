@@ -170,7 +170,7 @@ window.PROJECTS = [
       ],
       [
         "Photography",
-        "Bastian Thiery, Jan Höfer"
+        "Bastian Thiery + Jan Höfer"
       ],
       [
         "Realised at",
@@ -305,7 +305,7 @@ window.PROJECTS = [
       ],
       [
         "Creative directors",
-        "Maartje Slijpens, Gijs van den Berg"
+        "Maartje Slijpens + Gijs van den Berg"
       ],
       [
         "Copywriter",
@@ -608,11 +608,11 @@ window.PROJECTS = [
     "credits": [
       [
         "Art direction and design",
-        "Stephanie Lüscher, Adam Morton-Delaney"
+        "Stephanie Lüscher + Adam Morton-Delaney"
       ],
       [
         "Creative directors",
-        "Merijn Straathof, Alessandro Carosso"
+        "Merijn Straathof + Alessandro Carosso"
       ],
       [
         "Coding",
@@ -680,7 +680,7 @@ window.PROJECTS = [
       ],
       [
         "Designers",
-        "Roland Cos + Simone van Delft, Melissa Akkoc"
+        "Roland Cos + Simone van Delft + Melissa Akkoc"
       ],
       [
         "Animation",
@@ -836,7 +836,7 @@ window.PROJECTS = [
       ],
       [
         "Creative directors",
-        "Maartje Slijpens, Erik Kessels"
+        "Maartje Slijpens + Erik Kessels"
       ],
       [
         "Copywriter",
@@ -888,7 +888,7 @@ window.PROJECTS = [
     "credits": [
       [
         "Art direction",
-        "Stephanie Lüscher & Annika Hänni"
+        "Stephanie Lüscher + Annika Hänni"
       ]
     ],
     "blocks": [
@@ -1065,7 +1065,7 @@ window.PROJECTS = [
       ],
       [
         "Art Direction & Design",
-        "Stephanie Lüscher, Roland Cos"
+        "Stephanie Lüscher + Roland Cos"
       ],
       [
         "Creative Direction",
