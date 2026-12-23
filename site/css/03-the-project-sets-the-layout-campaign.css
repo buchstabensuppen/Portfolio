@@ -1,0 +1,76 @@
+.ghost{position:fixed;z-index:50;pointer-events:none;transform-origin:0 0}
+.case{padding-bottom:64px}
+.case-bar{position:sticky;top:var(--head);z-index:20;background:var(--paper);height:var(--bar);
+  display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);align-items:center;padding:0 var(--m);white-space:nowrap}
+.case-bar h1{grid-column:1/span 3;font-size:var(--text);overflow:hidden;text-overflow:ellipsis}
+.case-bar h1:focus{outline:none}
+.case-bar>span{grid-column:4/span 5}
+.case-bar a{grid-column:span 1}
+.case-bar a:hover,.close:hover span{text-decoration:underline;text-underline-offset:3px}
+.close{grid-column:11/span 2;justify-self:end;display:flex;align-items:center;gap:8px;min-height:36px}
+.close .dot{width:25px;height:25px;transition:transform .25s var(--ease)}
+.close:hover .dot{transform:scale(.55)}
+
+.hero{container-type:size;height:calc(100vh - var(--head) - var(--bar) - 92px);height:calc(100svh - var(--head) - var(--bar) - 92px);min-height:240px;margin:0 var(--m);display:flex;justify-content:center;align-items:center}
+.facts{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--g);margin:16px var(--m) 72px;padding-top:8px;border-top:1px solid var(--ink)}
+.facts>div{grid-column:span 2}
+.facts>div:last-child{grid-column:span 6}
+dt{font-size:var(--small)}
+dd .team{margin-right:6px;vertical-align:middle}
+
+.blocks{display:flex;flex-direction:column;gap:72px}
+.b{margin:0 var(--m)}
+.b h2,.b-credits h2{font-size:var(--text);font-weight:700}
+.b figure .media{width:100%;display:block}
+figcaption,.cap{font-size:var(--small);padding-top:6px}
+.b-text,.b-specimen,.b-credits{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);width:calc(100% - 2 * var(--m))}
+.b-text h2,.b-specimen h2,.b-credits h2{grid-column:1/span 3}
+.b-text p{grid-column:4/span 5;font-size:17px;line-height:1.4}
+.blocks .b-text+.b-text{margin-top:-48px}
+.b-statement{font-size:clamp(24px,3.4vw,44px);line-height:1.1;font-weight:700;letter-spacing:-.01em;max-width:18em;margin-left:var(--m)}
+.b-large{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g)}
+.b-large figure{grid-column:3/span 8}
+.b-small{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g)}
+.b-small figure{grid-column:5/span 4}
+.b-row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);row-gap:var(--g);align-items:end}
+.b-row figure{grid-column:var(--start,auto)/span var(--span,6)}
+.b-grid{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:var(--g)}
+.b-grid .cap{grid-column:1/-1;padding-top:0}
+.b-video video{width:100%;height:auto;max-height:86vh;background:var(--ink)}
+.b-specimen .sample{grid-column:4/-1;font-size:clamp(40px,8vw,120px);line-height:1;letter-spacing:-.02em;overflow-wrap:anywhere}
+.b-specimen .cap{grid-column:4/-1}
+.b-credits{margin-top:72px;border-top:1px solid var(--ink);padding-top:8px}
+.b-credits dl{grid-column:4/-1;columns:3 180px}
+.b-credits dl div{break-inside:avoid;margin-bottom:8px}
+.after{display:flex;align-items:flex-end;gap:var(--g);margin:96px var(--m) 0}
+.after-frame{width:120px;height:120px;container-type:size;display:flex;align-items:flex-end}
+.after .media{width:min(100cqw,100cqh * var(--r));aspect-ratio:var(--r)}
+.after img{width:100%;height:100%;object-fit:cover}
+.hero .media{display:block}
+
+/* The project sets the layout. Campaigns run edge to edge; identities show their system on a ruled grid. */
+.case-campaign .b-full,.case-film .b-full,.case-campaign .b-video{margin:0}
+.case-campaign .b-video figcaption{padding-left:var(--m)}
+.case-identity .blocks{gap:48px}
+.case-identity .b-grid,.case-identity .b-specimen,.case-identity .b-row{border-top:1px solid var(--ink);padding-top:var(--g)}
+
+@media (max-width:699px){
+  .case-bar{display:flex;gap:14px}
+  .case-bar h1{margin-right:auto}
+  .case-bar>span,.close>span{display:none}
+  .case-bar a{padding:8px 0}
+  .close{min-width:44px;justify-content:flex-end}
+  .hero{height:calc((100vw - 2 * var(--m)) * 1.25)}
+  .facts{margin-bottom:48px}
+  .facts>div{grid-column:span 4}
+  .facts>div:last-child{grid-column:1/-1}
+  .blocks{gap:40px}
+  .b-text h2,.b-text p,.b-specimen h2,.b-specimen .sample,.b-specimen .cap,.b-credits h2,.b-credits dl{grid-column:1/-1}
+  .blocks .b-text+.b-text{margin-top:-16px}
+  .b-large figure,.b-small figure{grid-column:1/-1}
+  .b-row figure{grid-column:1/-1}
+  .b-row figure:nth-child(2n){grid-column:4/-1}
+  .b-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .b-grid figure:last-of-type:nth-of-type(odd){grid-column:1/-1}
+}
+.case-identity .blocks .b-text+.b-text{margin-top:-32px}

@@ -1,0 +1,62 @@
+/* Every custom case has its own colours and type. The bars above stay black and white. */
+.scene{height:calc(var(--len) * 100vh);position:relative}
+.pin{position:sticky;top:calc(var(--head) + var(--bar));height:calc(100vh - var(--head) - var(--bar));height:calc(100svh - var(--head) - var(--bar));overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:16px;padding:var(--m)}
+.scene.still{height:auto}
+.still .pin{position:static;height:auto;overflow:visible;min-height:0}
+.stage{background:var(--case-bg,var(--paper));color:var(--case-ink,var(--ink))}
+.chapter{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);padding:64px var(--m)}
+.chapter h2{grid-column:1/span 3;font-size:var(--text)}
+.chapter p{grid-column:4/span 7;font-size:clamp(20px,2.4vw,32px);line-height:1.25}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+/* Greetings from a flat country: postcard sky, a serif, ink blue. */
+.x-flat-country{--case-bg:#cfe6f2;--case-ink:#10324a;font-family:Georgia,"Times New Roman",serif}
+.x-flat-country .chapter h2{font-style:italic}
+.x-flat-country .pin{justify-content:flex-end}
+.x-flat-country .scene:first-child .pin{padding:0}
+.x-flat-country svg{width:100%;flex:1 1 0;min-height:0;display:block}
+.x-flat-country path{fill:var(--case-ink)}
+.flat-word{font-size:clamp(64px,16vw,240px);font-style:italic;line-height:1;margin-top:3vh}
+.x-flat-country h3{font-size:clamp(40px,8vw,112px);font-weight:400;font-style:italic;line-height:1;margin-bottom:auto;text-align:center}
+.x-flat-country .card{width:min(100%,82vh);flex:none}
+.x-flat-country .card .media{display:block;width:100%}
+.altitude{font-size:22px;font-variant-numeric:tabular-nums}
+.ruler{position:absolute;left:var(--m);bottom:var(--m);width:10px;height:calc(var(--cm) / 26 * 60%);transform-origin:bottom;
+  background:repeating-linear-gradient(to top,var(--case-ink) 0 1px,transparent 1px 8px)}
+
+/* Big / small: red room, heavy type. */
+.x-big-small{--case-bg:#e5391f;--case-ink:#fff}
+.x-big-small video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.still.scene video{position:static;height:auto}
+.grow{display:flex;align-items:baseline;gap:.1em;font-weight:700;letter-spacing:-.04em;line-height:.8;font-size:30vw;white-space:nowrap}
+.grow span{letter-spacing:-.03em}
+.grow span:first-child{font-size:calc(var(--a,.5) * .5em)}
+.grow span:last-child{font-size:calc(var(--b,.5) * .75em)}
+.wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--g);padding:var(--m)}
+.wall .media{width:100%;display:block}
+
+/* One system: ultramarine on cream paper, modules. */
+.x-one-system{--case-bg:#f1ecdd;--case-ink:#1d2fb0}
+.board{position:relative;width:min(80vw,62vh);aspect-ratio:1;flex:none}
+.board i{position:absolute;background:var(--case-ink);transition:all .7s var(--ease)}
+.board-cap{font-weight:700}
+.still .pin figure{width:100%;display:flex;flex-direction:column;align-items:center;margin-bottom:32px}
+.specimen-line{font-size:clamp(40px,11vw,180px);font-weight:700;letter-spacing:-.03em;padding:0 var(--m);line-height:1}
+
+/* Sequence: a dark room. */
+.x-sequence{--case-bg:#000;--case-ink:#fff}
+.reel{position:relative;width:100%;height:80%}
+.reel .media{position:absolute;inset:0;margin:auto;width:auto;height:auto;max-width:100%;max-height:100%;opacity:0}
+.reel .media img{object-fit:contain}
+.reel .media.on{opacity:1}
+.still .reel{height:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--g)}
+.still .reel .media{position:static;opacity:1;width:100%}
+.counter{font-variant-numeric:tabular-nums}
+
+@media (max-width:699px){
+  .chapter{padding:40px var(--m)}
+  .chapter h2,.chapter p{grid-column:1/-1}
+  .chapter h2{margin-bottom:8px}
+  .wall{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

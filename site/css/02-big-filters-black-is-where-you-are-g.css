@@ -1,0 +1,140 @@
+.tools{position:sticky;top:var(--head);z-index:20;background:var(--paper);height:var(--bar);
+  display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);align-items:center;padding:0 var(--m)}
+/* Big filters: black is where you are, grey is where you can go. */
+.filters{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.5em;row-gap:.1em;padding:7vh var(--m) 2vh;font-size:var(--fs-display-filter);font-weight:700;letter-spacing:-.04em;line-height:1.1}
+.filters button{display:flex;align-items:center;white-space:nowrap;color:var(--inactive);transition:color .2s}
+.filters button:hover,.filters button:focus-visible,.filters button[aria-pressed="true"]{color:var(--ink)}
+.filters button::before{content:"";width:0;height:.22em;background:var(--ink);transform:scale(0);transition:transform .25s var(--ease),width .25s var(--ease),margin .25s var(--ease)}
+.filters button[aria-pressed="true"]::before{transform:scale(1);width:.22em;margin-right:.18em}
+.filters sup{font-size:max(11px,.3em);letter-spacing:0;align-self:flex-start;margin:.55em 0 0 .25em}
+.filters sup::before{content:"("}
+.filters sup::after{content:")"}
+.filters .curious-open{margin-left:auto;align-self:center;justify-content:center;min-width:36px;min-height:36px;color:var(--ink)}
+.filters .curious-open svg{width:max(19px,.6em);height:max(19px,.6em);fill:none;stroke:currentColor;stroke-width:2.2;transition:transform .35s var(--ease)}
+.filters .curious-open:hover svg,.filters .curious-open:focus-visible svg{transform:scale(1.2)}
+@media (min-width:700px){.filters .curious-open{position:relative;top:.1em;margin-right:-.35em}}
+/* Project details appear here on hover or focus, so nothing ever covers the work. */
+.readout{grid-column:1/span 10;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.readout b{margin-right:16px}
+.readout span{margin-right:16px}
+.scales{grid-column:11/span 2;justify-self:end;display:flex;align-items:center;margin-right:-6px}
+.scales button{width:32px;height:36px;display:grid;place-items:center}
+.scales i{display:block;width:var(--d);height:var(--d);border:1px solid var(--ink);transition:background-color .2s,transform .25s var(--ease)}
+.scales [data-scale="1"]{--d:6px}
+.scales [data-scale="2"]{--d:10px}
+.scales [data-scale="3"]{--d:15px}
+.scales [data-scale="4"]{--d:20px}
+.scales [data-scale="5"]{--d:26px}
+.scales button:hover i{transform:scale(1.18)}
+.scales [aria-checked="true"] i{background:var(--ink)}
+
+.grid{--cols:8;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));
+  column-gap:var(--g);row-gap:var(--rows,var(--g));align-items:start;padding:8px var(--m) 64px;touch-action:pan-y}
+.tile a{display:block}
+/* Equal cells, uncropped work: every image keeps its own proportion and stands on a shared baseline. */
+.frame{container-type:size;aspect-ratio:1;width:100%;display:flex;align-items:flex-end;justify-content:flex-start}
+.media{width:min(100cqw, 100cqh * var(--r));aspect-ratio:var(--r);position:relative;transform-origin:0 0;flex:none}
+.media>img,.media>video{width:100%;height:100%;object-fit:cover}
+.media>video{position:absolute;inset:0}
+.meta{display:block;padding-top:6px;font-size:var(--small);line-height:1.35;min-height:44px}
+.meta b{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.meta b>span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.meta .info{display:flex;flex-wrap:wrap;column-gap:10px}
+.team{display:inline-flex;gap:2px;flex:none}
+.team i{width:4px;height:4px;background:var(--ink)}
+
+.grid[data-size="1"]{--rows:var(--g)}
+.grid[data-size="1"] .meta{display:none}
+.grid[data-size="1b"]{--rows:12px}
+.grid[data-size="1b"] .meta{min-height:24px}
+.grid[data-size="1b"] .info,.grid[data-size="1b"] .team{display:none}
+.grid[data-size="2"]{--rows:20px}
+.grid[data-size="3"]{--rows:40px}
+.grid[data-size="3"] .meta{font-size:var(--text)}
+
+/* Largest dot: full page view. Every project is one horizontal image, edge to edge. */
+.grid[data-size="4"]{--rows:20px;padding:0 0 64px}
+.grid[data-size="4"] .frame{aspect-ratio:auto;container-type:normal;height:calc(100vh - var(--head) - var(--bar) - 40px);height:calc(100svh - var(--head) - var(--bar) - 40px);min-height:240px}
+.grid[data-size="4"] .media{width:100%;height:100%;aspect-ratio:auto}
+.media>img.wide{display:none}
+.grid[data-size="4"] .media.has-wide>img{display:none}
+.grid[data-size="4"] .media.has-wide>img.wide{display:block}
+.grid[data-size="4"] .meta{min-height:0;padding:10px var(--m) 0;font-size:var(--small)}
+.grid[data-size="4"] .meta b{justify-content:flex-start}
+
+@media (max-width:1100px){
+  .readout{grid-column:1/span 9}
+  .scales{grid-column:10/span 3}
+}
+/* Phone: the controls move to the thumb. */
+@media (max-width:699px){
+  .tools{position:fixed;top:auto;bottom:0;left:0;right:0;height:calc(56px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);border-top:1px solid var(--ink);display:flex;justify-content:center}
+  .filters{padding-top:28px;padding-bottom:8px;font-size:28px}
+  .readout{display:none}
+  .scales{margin-right:-8px}
+  .scales button{width:31px;height:44px}
+  .grid[data-size="1b"] .meta{display:none}
+  .grid{padding-bottom:88px;padding-top:12px}
+  .grid[data-size="2"]{--rows:14px}
+  .grid[data-size="2"] .meta{min-height:24px}
+  .grid[data-size="2"] .meta .info,.grid[data-size="2"] .team{display:none}
+  .grid[data-size="3"]{--rows:22px}
+  .grid[data-size="3"] .meta{font-size:var(--small)}
+  /* An upright screen stays horizontal too. */
+  .grid[data-size="4"]{--rows:20px;padding:0 0 88px}
+  .grid[data-size="4"] .frame{height:auto;min-height:0;aspect-ratio:3/2}
+}
+@media (max-width:370px){ .filters{font-size:25px} }
+
+/* Justified rows: every image keeps its shape, every row is one height and fills the width. */
+.grid:not([data-size="4"]){display:flex;flex-wrap:wrap;align-items:flex-start;gap:var(--gap);--gap:clamp(12px,2.2vw,44px);--h:16vw}
+.grid:not([data-size="4"]) .tile{flex:var(--r) 1 calc(var(--r) * var(--h));min-width:0}
+.grid:not([data-size="4"]) .tile[hidden]{display:none}
+.grid:not([data-size="4"])::after{content:"";flex:1000000 1 0}
+.grid:not([data-size="4"]) .frame{display:block;aspect-ratio:auto;container-type:normal}
+.grid:not([data-size="4"]) .media{display:block;width:100%}
+.grid[data-size="1"]{--h:7vw!important}
+.grid[data-size="1b"]{--h:11vw!important}
+.grid[data-size="3"]{--h:26vw!important}
+.grid[data-size="1"] .meta,.grid[data-size="1b"] .meta,.grid[data-size="2"] .meta{display:none}
+/* The bar above already names the project on hover, so no caption under the work. Phones keep it: they have no bar. */
+@media (min-width:700px){.grid .meta{display:none!important}}
+/* The readout, on one line: title and client, discipline and challenge, then the project's one line. */
+@media (min-width:700px){
+  #view-work{--bar:32px}
+  .scales button{height:32px}
+  .readout{display:flex;align-items:baseline;gap:32px;white-space:nowrap;overflow:hidden}
+  .readout>span,.readout>b{margin:0;flex:none}
+  .readout .r3{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+}
+/* The five size dots sit at the end of the filter line, set like type: grey where you can go, black where you are. */
+@media (min-width:700px){
+  .tools .readout{grid-column:1/-1}
+  .filters .scales{display:flex;align-items:center;align-self:center;gap:.14em;margin:0 0 0 .5em}
+  .filters .scales button{width:auto;height:auto;min-width:.9em;min-height:.9em;padding:0;display:grid;place-items:center}
+  .filters .scales i{border:max(1.5px,.045em) solid var(--inactive);transition:background-color .2s,border-color .2s,transform .25s var(--ease)}
+  .filters .scales [data-scale="1"]{--d:.18em}
+  .filters .scales [data-scale="2"]{--d:.3em}
+  .filters .scales [data-scale="3"]{--d:.45em}
+  .filters .scales [data-scale="4"]{--d:.62em}
+  .filters .scales [data-scale="5"]{--d:.82em}
+  .filters .scales button:hover i,.filters .scales button:focus-visible i{border-color:var(--ink)}
+  .filters .scales [aria-checked="true"] i{background:var(--ink);border-color:var(--ink)}
+}
+/* No dot before the name in the header. */
+.head-name .dot{display:none}
+/* The filters: smaller, all on one line. */
+@media (min-width:700px){
+  .filters{flex-wrap:nowrap;font-size:clamp(16px,2.5vw,50px);column-gap:.6em;padding-top:3vh;padding-bottom:.6vh;line-height:1}
+}
+@media (max-width:699px){
+  .grid:not([data-size="4"]){--gap:10px;--h:128px}
+  .grid[data-size="1"]{--h:52px!important}
+  .grid[data-size="1b"]{--h:80px!important}
+  .grid[data-size="3"]{--h:230px!important}
+}
+
+/* The camera move to and from the full page view (js/overview.js). */
+.zoomer{position:fixed;left:0;right:0;bottom:0;z-index:19;overflow:hidden;background:var(--paper);pointer-events:none}
+.zoomer>span{position:absolute}
+.zoomer img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}

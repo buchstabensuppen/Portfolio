@@ -1,0 +1,79 @@
+/* The footer: one dot, then the whole screen (js/dots.js). */
+.foot{height:calc(38vh + 32px);margin:0;font-size:var(--small)}
+#view-project{overflow:clip}
+.ink{--sheet:#fff;--type:#000;position:fixed;inset:0;z-index:65;pointer-events:none}
+.ink.off{clip-path:inset(100%)}
+.ink.full{pointer-events:auto;background:var(--sheet)}
+.ink a:hover{text-decoration:underline;text-underline-offset:.15em}
+.ink a:focus-visible,.ink button:focus-visible{outline:2px solid var(--type);outline-offset:3px}
+/* One half of the footer: it has the proportions of its tile and grows with it. */
+.panel{position:absolute;container-type:size;overflow:hidden;border:var(--line-hairline) solid var(--ink)}
+.panel .was{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.panel .tag{position:absolute;left:6cqw;top:5cqw;font-size:4.75cqw;line-height:1.2}
+.panel h2{position:absolute;left:5.2cqw;top:calc((33 - 13 * var(--a,0)) * 1%);font-size:min(17.5cqw,22cqh);font-weight:700;letter-spacing:-.035em;line-height:.99}
+.panel-big h2{left:4.5cqw;top:calc((17 - 1 * var(--a,0)) * 1%);font-size:min(29.5cqw,27cqh)}
+.panel .more{position:absolute;left:max(5.2cqw,var(--m));right:var(--m);bottom:clamp(56px,12cqh,110px);display:flex;flex-direction:column;align-items:flex-start;gap:8px;opacity:0;transition:opacity .25s}
+.ink.full .panel .more{opacity:1;transition:opacity .45s}
+.panel .go{font-size:clamp(20px,2.4vw,36px);font-weight:700;letter-spacing:-.025em;text-decoration:underline;text-underline-offset:.2em}
+.panel .lines{display:flex;flex-wrap:wrap;gap:4px 24px}
+.panel .lines a{overflow-wrap:anywhere}
+.ink.full .panel-big{border-left-color:#fff}
+.ink-top,.ink .foot-line{position:absolute;left:var(--m);right:var(--m);color:var(--type);opacity:0;transition:opacity .25s}
+.ink.full .ink-top,.ink.full .foot-line{opacity:1;transition:opacity .45s}
+.ink-top{top:0;min-height:var(--head);display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:700}
+.ink-top span{display:flex;gap:18px}
+.ink .foot-line{bottom:0}
+.foot-line{display:flex;justify-content:flex-end;align-items:center;gap:12px;padding:12px 0 16px;border-top:1px solid var(--type)}
+.morph{position:fixed;z-index:64;overflow:hidden;background:#000;pointer-events:none}
+.morph img{width:100%;height:100%;object-fit:cover}
+/* Phone: the halves sit one above the other. */
+@media (max-width:699px){
+  .panel h2{top:calc((33 - 12 * var(--a,0)) * 1%)}
+  .panel-big h2{top:calc((17 - 8 * var(--a,0)) * 1%)}
+  .panel-small .more{bottom:16px}
+  .ink.full .panel-big{border-left-color:transparent;border-top-color:#fff}
+  .ink .foot-line{font-size:11px}
+  .ink .foot-line>span:first-child{display:none}
+}
+/* The one tile: plus, title, invitation. */
+.panel-one .plus{position:absolute;left:50%;top:31%;transform:translate(-50%,-50%);width:13cqmin;height:13cqmin;background:linear-gradient(currentColor,currentColor) center/100% max(2px,.35cqmin) no-repeat,linear-gradient(currentColor,currentColor) center/max(2px,.35cqmin) 100% no-repeat}
+.panel-one .motto{position:absolute;right:var(--m);bottom:clamp(88px,13cqh,130px);text-align:right;font-size:clamp(20px,1.8vw,28px);font-weight:700;letter-spacing:-.025em;line-height:1.15}
+@media (max-width:999px){.panel-one .motto{right:auto;left:var(--m);bottom:auto;top:max(10cqh,60px);text-align:left}}
+.panel-one .motto span{display:block}
+.panel-one .motto,.panel-one .tag,.panel-one .more>.go,.panel-one .more .lines a:nth-child(n+5){display:none}
+/* The footer keeps the real header, same size, instead of its own small menu. */
+.ink-top,.ink.full .ink-top{display:none}
+body:has(.ink:not(.off)) .head{z-index:66}
+.grid[data-size="4"] .tile:last-child img{object-fit:contain}
+.panel-one h2{left:0;right:0;top:42%;text-align:center;font-size:min(16cqmin,17cqw);letter-spacing:-.04em}
+.panel-one h2 .sub{display:block;margin-top:clamp(10px,2cqh,18px);padding:0 var(--m);font-size:clamp(15px,1.35vw,20px);font-weight:400;letter-spacing:0;line-height:1.35}
+.panel-one .tag{font-size:clamp(14px,1.2vw,18px);font-weight:700}
+.panel-one .lines{font-size:clamp(14px,1.15vw,17px);font-weight:400}
+.panel-one .lines a{text-decoration:underline;text-underline-offset:.3em}
+.panel-one .more{left:var(--m);bottom:clamp(88px,13cqh,130px);gap:14px}
+.panel-one .go{font-size:clamp(22px,2.1vw,32px);line-height:1.1;letter-spacing:-.025em;text-decoration:none}
+/* Reduced motion: no growing, just a black footer at the end of the page. */
+@media (prefers-reduced-motion:reduce){
+  .foot{height:auto}
+  .ink,.ink.off{position:static;clip-path:none;pointer-events:auto;background:var(--sheet);display:flex;flex-direction:column}
+  .panel{position:relative;width:100%;height:70vh;background:var(--sheet);color:var(--type);border:0;border-bottom:1px solid var(--type)}
+  .panel.panel-one{height:max(100vh,640px)}
+  .panel .tag{display:none}
+  .panel .more{opacity:1}
+  .ink-top,.ink .foot-line{position:static;margin:0 var(--m);opacity:1}
+  .ink .foot-line{padding-bottom:64px}
+  .ink-top{order:-1}
+}
+@media print{.foot,.ender{display:none}}
+/* The closing footer belongs to the work page only. */
+body:not([data-view="work"]) .foot{display:none}
+body:not([data-view="work"]) main{padding-bottom:64px}
+body[data-view="work"] .ender{display:none}
+.ender{margin:0;padding:0 var(--m) 56px;background:#fff;color:#000}
+.ender-main{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:32px;padding:48px 0 32px;border-top:1px solid var(--ink)}
+.ender .go{display:inline-block;font-size:clamp(22px,2.1vw,32px);font-weight:700;letter-spacing:-.025em;line-height:1.1}
+.ender .lines{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:14px;font-size:clamp(14px,1.15vw,17px)}
+.ender .lines a{text-decoration:underline;text-underline-offset:.3em}
+.ender .motto{font-size:clamp(20px,1.8vw,28px);font-weight:700;letter-spacing:-.025em;line-height:1.15}
+.ender .motto span{display:block}
+.ender-line{display:flex;justify-content:flex-end;border-top:1px solid var(--ink);padding-top:12px;font-size:var(--small)}

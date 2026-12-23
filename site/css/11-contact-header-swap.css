@@ -1,0 +1,43 @@
+/* ===== Contact: header swap ===== */
+.head-nav a[data-nav="contact"] .hint{display:none}
+body:has(.head-nav a[data-nav="contact"]:hover):not(:has(.x-next)) .head{--ink:#000;--paper:#fff;background:#fff;color:#000;border-color:#000}
+.swap{position:fixed;top:0;right:0;height:calc(var(--head) - 1px);z-index:80;background:#fff;color:#000;display:flex;align-items:center;justify-content:flex-end;gap:clamp(16px,3vw,48px);padding:0 var(--m) 0 24px;font-weight:700;letter-spacing:-.02em;font-size:clamp(16px,2vw,30px);white-space:nowrap;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .4s cubic-bezier(.7,0,.2,1),visibility 0s .4s}
+.swap.on{clip-path:inset(0);visibility:visible;transition:clip-path .4s cubic-bezier(.7,0,.2,1)}
+.swap a{color:inherit;text-decoration:none}
+.swap a:hover{text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:2px}
+.swap button{font:inherit;font-weight:400;font-size:30px;line-height:1;width:44px;height:44px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
+.swap :focus-visible{outline:var(--line-outline) solid var(--ink);outline-offset:3px}
+@media (max-width:999px){.swap{left:0;top:var(--head);height:auto;border-bottom:var(--line-hairline) solid var(--ink);justify-content:space-between;gap:8px;padding:6px var(--m);font-size:16px}}
+
+/* ===== Footer: cross, "Untitled.", one dot ===== */
+.panel-one:not(.rest)>h2,.panel-one:not(.rest)>.plus,.panel-one>.more{visibility:hidden}
+.fx{position:absolute;left:0;right:0;top:var(--head);bottom:78px;opacity:var(--a,0);pointer-events:none;color:#000;font-weight:700;letter-spacing:-.02em;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
+.ink.full .fx,.ink.full .fx a{pointer-events:auto}
+.fx a{color:inherit;text-decoration:none}
+.fx :focus-visible{outline:var(--line-outline) solid var(--ink);outline-offset:3px}
+.fx .cross{display:block;flex:none;width:clamp(64px,13vh,130px);aspect-ratio:1;margin-bottom:clamp(8px,2vh,22px);background:linear-gradient(#000,#000) center/100% 3px no-repeat,linear-gradient(#000,#000) center/3px 100% no-repeat;transition:rotate .45s cubic-bezier(.7,0,.2,1)}
+.fx .cross:hover,.fx .cross:focus-visible{rotate:90deg}
+.fx h2{position:static!important;margin:0;font-size:var(--fs-footer-headline);letter-spacing:-.055em;line-height:.95;white-space:nowrap}
+.fx h3{margin:0;font-size:var(--fs-footer-sub)}
+.fx p{margin:6px 0 0;font-weight:400;font-size:clamp(14px,1.15vw,18px);line-height:1.4;letter-spacing:0;max-width:30em}
+.fx .copy{display:flex;flex-direction:column;align-items:center;padding:0 var(--m);margin-top:clamp(8px,1.6vh,18px)}
+.fx nav{display:flex;justify-content:center;align-items:flex-end;gap:clamp(28px,5vw,80px);margin:clamp(28px,7vh,72px) 0 0;padding:0}
+.fx nav a{display:flex;flex-direction:column;align-items:center;gap:8px;padding:6px 0}
+.fx nav b{display:flex;align-items:center;gap:10px;font-size:clamp(20px,2vw,30px);white-space:nowrap}
+.fx nav em{font-style:normal}
+.fx nav small{font-size:13px;font-weight:400;letter-spacing:0}
+.fx nav a:hover small{text-decoration:underline;text-underline-offset:.25em}
+.fx nav a::after{content:"";width:16px;height:16px;margin-top:6px;border-radius:50%;background:#000;scale:0;transition:scale .3s cubic-bezier(.3,1.6,.5,1)}
+.fx nav a:first-child::after,.fx nav a:hover::after,.fx nav a:focus-visible::after{scale:1}
+.fx nav:has(a:hover,a:focus-visible) a:first-child:not(:hover):not(:focus-visible)::after{scale:0}
+@media (min-width:700px){.fx h3{white-space:nowrap}}
+@media (max-width:699px){
+.fx{bottom:84px}
+.fx .cross{width:52px;margin-bottom:10px}
+.fx h2{font-size:clamp(68px,22vw,130px)}
+.fx p{font-size:13px}
+.fx nav{display:grid;grid-template-columns:1fr 1fr;align-self:stretch;align-items:end;margin:26px 8px 0;gap:14px 6px}
+.fx nav a{gap:4px}.fx nav b{font-size:19px}.fx nav small{font-size:10px}
+}
+@media (prefers-reduced-motion:reduce){.fx{opacity:1;pointer-events:auto;position:relative;top:0;bottom:auto;padding:32px 0;width:100%}}
+body:not(:has(.x-next)):has(.head-nav a[data-nav="contact"]:focus-visible) .head{--ink:#000;--paper:#fff;background:#fff;color:#000;border-color:#000}

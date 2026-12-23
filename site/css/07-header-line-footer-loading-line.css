@@ -1,0 +1,287 @@
+/* Header line, footer, loading line */
+.head-sig{display:flex;align-items:center;gap:6px;text-align:left;min-height:32px;justify-self:start}
+.head-sig .dot{width:7px;height:7px}
+.head-sig:hover .dot{transform:scale(1.6)}
+.head-sig{cursor:pointer}
+.head-sig .dot{animation:sig-nudge 1.1s var(--ease) 2s 3}
+@keyframes sig-nudge{50%{transform:scale(2)}}
+@media (hover:hover){
+.head-sig span{position:relative}
+.head-sig:not(.told):hover span,.head-sig:not(.told):focus-visible span{color:transparent}
+.head-sig:not(.told):hover span::after,.head-sig:not(.told):focus-visible span::after{content:"Go on, click me.";position:absolute;left:0;top:0;white-space:nowrap;color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}}
+@media (prefers-reduced-motion:reduce){.head-sig .dot{animation:none}}
+.to-top{min-height:44px;text-decoration:underline;text-underline-offset:3px}
+.grid{padding-bottom:32px}
+.unfolding{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:55;background:var(--paper);padding:4px 8px;white-space:nowrap}
+.filters .curious-open::after{content:none}
+/* The filters stay put under the header while the work scrolls. */
+#view-work>.filters{position:sticky;top:var(--head);z-index:21;background:var(--paper)}
+@media (min-width:700px){#view-work>.tools{top:calc(var(--head) + var(--filters,0px))}}
+@media (max-width:699px){
+  .filters{font-size:20px;column-gap:12px;row-gap:0;padding-top:10px;padding-bottom:6px}
+  .filters button{min-height:36px}}
+
+/* What are you curious about? */
+.ask,.pocket{border:1px solid var(--ink);background:var(--paper);color:var(--ink)}
+.ask{margin:auto;width:min(640px,calc(100vw - 24px));max-height:calc(100vh - 24px);padding:24px}
+.ask::backdrop{background:transparent}
+/* Across borders */
+.borders{margin-top:24px;padding-top:18px;border-top:1px solid var(--ink)}
+.borders h3{font-size:clamp(18px,2vw,24px);font-weight:700;letter-spacing:-.02em;margin-bottom:6px}
+.borders div{display:flex;flex-wrap:wrap;column-gap:24px}
+.borders button{display:flex;align-items:center;gap:8px;min-height:44px;font-size:clamp(16px,1.8vw,22px)}
+.borders i{width:.8em;height:.8em;border-radius:50%;border:1.5px solid var(--ink);transition:background .2s}
+.borders button:hover i,.borders button:focus-visible i,.borders button[aria-pressed="true"] i{background:var(--ink)}
+.borders+.scale-of{margin-top:14px}
+
+/* A matter of scale */
+.scale-of{margin-top:28px;padding-top:20px;border-top:1px solid var(--ink)}
+.scale-of h3{font-size:clamp(18px,2vw,24px);font-weight:700;letter-spacing:-.02em}
+.scale-of .five{display:flex;justify-content:space-between;align-items:center;margin:8px 0}
+.scale-of .five button{flex:1;display:grid;place-items:center;min-height:44px;padding:4px 0}
+.scale-of .five button:last-child{flex:0 0 auto}
+.scale-of i{width:var(--s);height:var(--s);border-radius:50%;background:var(--ink);transition:transform .3s var(--ease)}
+.scale-of button:nth-child(1){--s:clamp(12px,1.6vw,20px)}
+.scale-of button:nth-child(2){--s:clamp(22px,3vw,38px)}
+.scale-of button:nth-child(3){--s:clamp(34px,4.8vw,60px)}
+.scale-of button:nth-child(4){--s:clamp(46px,6.6vw,84px)}
+.scale-of button:nth-child(5){--s:clamp(58px,8.6vw,110px)}
+.scale-of button:hover i,.scale-of button:focus-visible i{transform:scale(1.12)}
+.scale-of p{display:flex;justify-content:space-between;gap:12px;font-size:var(--small)}
+.scale-of .now{text-align:center}
+@media (max-width:699px){.scale-of p{flex-wrap:wrap}.scale-of .now{order:3;flex:0 0 100%;min-height:1.3em}}
+/* Behind the box: the home page grid at its smallest size, covers quietly trading places. */
+.shuffle{position:fixed;inset:0;z-index:60;overflow:hidden;background:var(--paper);display:flex;flex-wrap:wrap;align-content:flex-start;align-items:flex-start;gap:clamp(12px,2.2vw,44px);padding:24px}
+.shuffle .media{display:block;flex:var(--r) 1 calc(var(--r) * 7vw);min-width:0;margin:0;aspect-ratio:var(--r);overflow:hidden}
+.shuffle .media img{width:100%;height:100%;object-fit:cover;transition:opacity .6s}
+.shuffle .media img.away{opacity:0}
+@media (max-width:699px){.shuffle{gap:10px;padding:12px}.shuffle .media{flex-basis:calc(var(--r) * 52px)}}
+@media (prefers-reduced-motion:reduce){.shuffle .media img{transition:none}}
+
+/* A light veil between the wall and the box: you can still see the work change places. */
+.shuffle::after{content:"";position:fixed;inset:0;background:rgba(255,255,255,.3);-webkit-backdrop-filter:blur(2.5px);backdrop-filter:blur(2.5px)}
+
+/* The box: no rules and no frames, the type does the ordering. */
+.ask[open]{display:flex;flex-direction:column;align-items:stretch;width:min(900px,calc(100vw - 48px));height:fit-content;max-width:none;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow:hidden auto;padding:36px 44px;border:0}
+.ask[open]>*{flex:none}
+.ask[open] .shut{top:22px;right:22px}
+.ask[open] h2,.ask[open] h3{margin:0;padding:0;border:0;font-size:17px;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+.ask[open] .mood{display:none}
+.ask[open] ul{margin:12px 0 0;padding:0;border:0}
+.ask[open] li button{display:flex;flex-direction:row;align-items:baseline;justify-content:flex-start;gap:16px;width:100%;min-height:0;padding:.06em 0;border:0;background:none;color:var(--ink);font-size:clamp(34px,min(6.8vw,9.2vh),92px);font-weight:700;letter-spacing:-.045em;line-height:1.06;text-align:left}
+.ask[open] li button::before{display:none}
+.ask[open] li button .q,.ask[open] li button .n{flex:none;padding:0}
+.ask[open] li button .n{font-size:14px;font-weight:700;letter-spacing:0;opacity:0;transition:opacity .2s}
+.ask[open] li button:hover .n,.ask[open] li button:focus-visible .n{opacity:1}
+.ask[open] ul:hover li button{color:#b5b5b5}
+.ask[open] ul li button:hover,.ask[open] ul li button:focus-visible{color:var(--ink);background:none;transform:none}
+.ask[open] .borders,.ask[open] .scale-of{display:block;margin:min(36px,4vh) 0 0;padding:0;border:0}
+.ask[open] .borders div{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px;font-size:14px}
+.ask[open] .borders button{--sign-gap:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-width:96px;min-height:84px;padding:12px 10px 10px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font-size:inherit;font-weight:700;letter-spacing:-.01em;cursor:pointer;transition:background .15s,color .15s}
+.ask[open] .borders i{display:block;width:36px;height:36px;border:0;border-radius:0;background:none}
+.ask[open] .borders svg{display:block;width:100%;height:100%}
+.ask[open] .borders button:hover,.ask[open] .borders button:focus-visible,.ask[open] .borders button[aria-pressed="true"]{--sign-gap:var(--ink);background:var(--ink);color:var(--paper)}
+/* Across borders, as plain words: no boxes, no icons. */
+.ask[open] .borders div{gap:0 22px;margin-top:4px;font-size:clamp(20px,2.4vw,30px)}
+.ask[open] .borders button{display:block;min-width:0;min-height:44px;padding:0;border:0;font-weight:700;letter-spacing:-.025em}
+.ask[open] .borders i{display:none}
+/* A wider box, and the hover notes wrap inside it instead of being cut off. */
+.ask[open]{width:min(1180px,calc(100vw - 48px))}
+.ask[open] li button .n{flex:0 1 auto;min-width:0;line-height:1.3}
+@media (max-width:999px){.ask[open] li button .n{display:none}}
+@media (max-width:699px){.ask[open]{width:calc(100vw - 24px)}}
+.ask[open] .borders button[aria-pressed="true"]{background:none;color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
+/* Same hover as the moods above: the others fade, the chosen word stays black, a small note appears. */
+.ask[open] .borders div{position:relative;width:max-content;max-width:100%}
+.ask[open] .borders button .n{position:absolute;left:100%;bottom:13px;margin-left:16px;font-size:14px;letter-spacing:0;white-space:nowrap;opacity:0;transition:opacity .2s;pointer-events:none}
+.ask[open] .borders div:has(button:hover,button:focus-visible) button{color:#b5b5b5}
+.ask[open] .borders div button:hover:hover,.ask[open] .borders div button:focus-visible:focus-visible{background:none;color:var(--ink)}
+.ask[open] .borders button:hover .n,.ask[open] .borders button:focus-visible .n{opacity:1}
+@media (max-width:699px){.ask[open] .borders button .n{display:none}}
+.ask[open] .scale-of .bar{display:flex;align-items:center;gap:14px;max-width:460px;font-size:15px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
+.scale-of input{--d:calc(8px + var(--v) * 4px);flex:1;min-width:0;height:44px;margin:0;-webkit-appearance:none;appearance:none;background:linear-gradient(var(--ink),var(--ink)) center/100% 2px no-repeat;cursor:grab;touch-action:none}
+.scale-of input:active{cursor:grabbing}
+.scale-of input::-webkit-slider-thumb{-webkit-appearance:none;width:var(--d);height:var(--d);border:0;border-radius:50%;background:var(--ink)}
+.scale-of input::-moz-range-thumb{width:var(--d);height:var(--d);border:0;border-radius:50%;background:var(--ink)}
+@media (hover:none){.ask[open] li button .n{display:none}}
+@media (max-width:699px){
+.ask[open]{width:calc(100vw - 24px);padding:22px 18px}
+.ask[open] .shut{top:12px;right:10px}
+.ask[open] li button{flex-wrap:wrap;gap:0;padding:.16em 0}
+.ask[open] li button .n{display:none}
+.ask[open] li button{font-size:clamp(34px,11vw,46px);line-height:1;padding:.14em 0}
+.ask[open] li button .q{flex:0 1 auto;min-width:0}
+.ask[open] .scale-of .bar{gap:10px}}
+.ask h2{font-size:20px;margin-bottom:12px;padding-right:32px}
+.ask li{border-bottom:1px solid var(--ink)}
+.ask li button{display:flex;align-items:center;gap:10px;width:100%;min-height:56px;text-align:left;font-size:16px}
+.ask li button::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--ink);transition:transform .25s var(--ease)}
+.ask li button:hover::before{transform:scale(1.7)}
+.shut{position:absolute;top:10px;right:10px;width:32px;height:32px;display:grid;place-items:center}
+.shut i{width:16px;height:16px;border-radius:50%;background:var(--ink)}
+
+/* Pocket edition */
+.pocket-dot{position:fixed;right:16px;bottom:14px;z-index:25;display:flex;align-items:center;gap:8px;min-height:36px;padding:0 4px 0 8px;background:var(--paper);font-size:var(--small)}
+.pocket-dot i{width:14px;height:14px;border-radius:50%;background:var(--ink);transition:transform .25s var(--ease)}
+.pocket-dot:hover i{transform:scale(1.6)}
+.pocket{position:fixed;inset:auto 16px 16px auto;margin:0;width:min(270px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;padding:18px;font-size:12px;line-height:1.4;transform-origin:100% 100%}
+.pocket::backdrop{background:rgba(255,255,255,.85)}
+.pocket-name{margin-bottom:28px}
+.pocket h2{font-size:19px;margin-bottom:8px}
+.pocket-grid{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:14px 0;height:250px;overflow:auto}
+.pocket-grid a{display:block;aspect-ratio:4/3}
+.pocket-grid img{width:100%;height:100%;object-fit:cover}
+.pocket nav{border-top:1px solid var(--ink);padding-top:12px}
+.pocket p{margin-top:6px}
+.pocket .pocket-name{margin-top:0}
+.pocket-pdf,.pocket p a{text-decoration:underline;text-underline-offset:2px}
+
+.facts dd b{display:block}
+
+@media (max-width:699px){
+  .head-sig{min-height:18px;order:4;font-size:var(--small)}
+  .head-nav{gap:16px}
+  .pocket-dot{bottom:calc(64px + env(safe-area-inset-bottom));right:8px}
+  .pocket-dot span{display:none}
+  body:not([data-view="work"]) .pocket-dot{bottom:10px}
+}
+
+.ask ul+h2{margin-top:32px}
+.ask li button{min-height:48px}
+@media (max-width:699px){ .pocket-dot{background:transparent} .pocket-dot i{box-shadow:0 0 0 3px var(--paper)} }
+
+/* Curious dialog: bold type */
+.ask{width:min(980px,calc(100vw - 24px));padding:32px 32px 28px}
+.ask h2{font-size:var(--text);font-weight:400;margin-bottom:20px}
+.ask li{border-bottom:0}
+.ask li button{min-height:0;padding:.12em 0;gap:.3em;font-size:clamp(28px,5.4vw,76px);font-weight:700;letter-spacing:-.04em;line-height:1}
+.ask li button::before{width:.4em;height:.4em;transform:scale(.3);transition:transform .3s var(--ease)}
+.ask li button:hover::before,.ask li button:focus-visible::before{transform:scale(1)}
+.ask li button:hover{transform:translateX(.1em)}
+.ask li button{transition:transform .3s var(--ease)}
+
+/* Each filter: the line in big type, what it means beside it */
+.ask li button .q{flex:1 1 auto}
+.ask li button .n{flex:0 0 14em;font-size:var(--small);font-weight:400;letter-spacing:0;line-height:1.3}
+.ask li button{font-size:clamp(26px,4.2vw,58px);padding:.16em 0}
+@media (max-width:699px){.ask{padding:24px 16px}.ask li button{flex-wrap:wrap;row-gap:2px;padding:.3em 0}.ask li button .q{flex:0 0 calc(100% - .7em)}.ask li button .n{flex:0 0 100%;padding-left:1em}}
+
+/* Layout and dot animation, as edited by Stephanie */
+@media (min-width:1101px){.readout{grid-column:1/span 10}}
+@keyframes sizeup{0%,35%{transform:scale(.45)}55%,75%{transform:scale(1.8)}95%,100%{transform:scale(.45)}}
+.head-name .dot{transform:scale(.45);animation:sizeup 7s var(--ease) infinite}
+.head-name:hover .dot{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.head-name .dot{animation:none;transform:none}}
+/* Header type, as edited by Stephanie */
+.head-name{font-size:21px;letter-spacing:-.035em;line-height:1;gap:9px}
+.head-name .dot{width:15px;height:15px}
+.head-role,.head-cities{font-size:var(--small)}
+.head-sig{font-size:var(--small);letter-spacing:.01em}
+.head-nav{font-weight:700;letter-spacing:-.01em;white-space:nowrap}
+/* "Small talk" says the rest on hover or keyboard focus: it grows out of the link and takes the whole page. */
+.head-nav .hint{position:fixed;left:0;right:0;top:var(--head);height:calc(100vh - var(--head));height:calc(100dvh - var(--head));display:flex;align-items:flex-end;padding:var(--m) var(--m) calc(var(--m) + .1em);background:var(--ink);color:var(--paper);font-size:clamp(56px,13vw,240px);font-weight:700;letter-spacing:-.05em;line-height:.92;white-space:normal;text-wrap:balance;pointer-events:none;visibility:hidden;clip-path:circle(0 at calc(100% - 48px) 0);transition:clip-path .45s var(--ease),visibility .45s}
+.head-nav a:focus-visible .hint{visibility:visible;clip-path:circle(150% at calc(100% - 48px) 0)}
+@media (hover:hover){.head-nav a:hover .hint{visibility:visible;clip-path:circle(150% at calc(100% - 48px) 0);transition:clip-path .7s var(--ease) .1s,visibility 0s .1s}}
+.head-nav .hint.light{background:var(--paper);color:var(--ink)}
+/* Once clicked, it gets out of the way of the page it opened. */
+.head-nav a.went .hint{visibility:hidden;clip-path:circle(0 at calc(100% - 48px) 0)}
+@media (prefers-reduced-motion:reduce){.head-nav .hint{transition:none!important}}
+/* Phones: keep name and three links on one line. */
+@media (max-width:699px){.head .head-nav{gap:11px}}
+@media (max-width:389px){.head .head-nav{gap:7px;font-size:11px}.head .head-name{font-size:15px}}
+
+/* Small talk: the black screen */
+.talk{display:block;position:relative;width:100%;height:100%;background:#000;color:#fff;text-align:left}
+.talk-kicker{position:absolute;left:var(--m);top:var(--m);font-size:clamp(16px,1.6vw,24px);font-weight:400;letter-spacing:0;line-height:1.3;max-width:60%}
+.talk-dot{position:absolute;right:var(--m);top:var(--m);width:clamp(48px,7vw,104px);height:clamp(48px,7vw,104px);border-radius:50%;background:#fff}
+.talk-big{position:absolute;left:var(--m);right:var(--m);bottom:var(--m);font-size:clamp(56px,min(13vw,27vh),240px);font-weight:700;letter-spacing:-.05em;line-height:.95}
+.talk-big>span{display:block;overflow:hidden;padding-bottom:.12em;margin-bottom:-.12em}
+.talk-big>span>span{display:block}
+.head-nav a[data-nav="contact"] .hint{display:block;padding:0;background:#000;color:#fff}
+.hint .talk-big>span>span{transform:translateY(115%);transition:transform .6s var(--ease)}
+.hint .talk-dot{transform:scale(0);transition:transform .5s var(--ease)}
+.hint .talk-kicker{opacity:0;transition:opacity .4s}
+.head-nav a[data-nav="contact"]:focus-visible .talk-big>span>span,.head-nav a[data-nav="contact"]:focus-visible .talk-dot{transform:none}
+.head-nav a[data-nav="contact"]:focus-visible .talk-kicker{opacity:1}
+@media (hover:hover){
+.head-nav a[data-nav="contact"]:hover .talk-big>span>span{transform:none;transition-delay:.3s}
+.head-nav a[data-nav="contact"]:hover .talk-big>span+span>span{transition-delay:.38s}
+.head-nav a[data-nav="contact"]:hover .talk-dot{transform:none;transition-delay:.55s}
+.head-nav a[data-nav="contact"]:hover .talk-kicker{opacity:1;transition-delay:.5s}}
+.head-nav a[data-nav="contact"].went .hint{visibility:hidden;transition:none}
+
+/* The header goes dark with it, and stays dark on the page. */
+.head{transition:background .35s,color .35s,border-color .35s}
+body:has(.x-next) .head{--ink:#fff;--paper:#000;background:#000;color:#fff;border-color:#000}
+@media (hover:hover){body:has(.head-nav a[data-nav="contact"]:hover) .head{--ink:#fff;--paper:#000;background:#000;color:#fff;border-color:#000;transition-delay:.15s}}
+body:has(.head-nav a[data-nav="contact"]:focus-visible) .head{--ink:#fff;--paper:#000;background:#000;color:#fff;border-color:#000}
+body:has(.x-next) .case-bar{--ink:#fff;--paper:#000;background:#000;color:#fff;border-color:#000}
+body:has(.x-next) .pocket-dot{display:none}
+/* The screen already says the title. */
+body:has(.x-next) .case-bar h1,body:has(.x-next) .case-bar>span{opacity:0}
+body:has(.x-next) .hero{display:block;height:calc(100vh - var(--head) - var(--bar));height:calc(100dvh - var(--head) - var(--bar));margin:0 0 32px;padding:0}
+body:has(.x-next) .hero>.media{display:none}
+/* Seen from the menu, the words sit exactly where they will be on the page. */
+.head-nav .hint .talk-kicker,.head-nav .hint .talk-dot{margin-top:var(--bar)}
+@media (prefers-reduced-motion:reduce){.head,.hint .talk *{transition:none!important}}
+@media (max-width:699px){.head-name{font-size:19px}.head-name .dot{width:13px;height:13px}}
+/* Narrowest phones: keep name and menu on one line */
+@media (max-width:379px){
+  .head-name{font-size:17px}
+  .head-name .dot{width:12px;height:12px}
+  .head-nav{gap:14px;font-size:12px}
+  .head .head-sig{display:none}
+  .head .head-role{max-width:100%}
+}
+@media (max-width:699px){.head .head-sig{display:none}}
+/* The longer claim needs its own width: below wide screens the header spaces itself by content. */
+@media (min-width:700px) and (max-width:1339px){
+  .head{display:flex;justify-content:space-between;align-items:center;column-gap:16px}
+  .head>*{white-space:nowrap}
+}
+@media (min-width:700px) and (max-width:879px){ .head-cities{display:none} }
+/* No point before the claim. */
+.head .head-sig .dot{display:none}
+.head-cities{font-variant-numeric:tabular-nums;white-space:nowrap}
+/* The header says what she does, at every width, in place of the claim. */
+.head .head-sig{display:none}
+@media (min-width:700px){.head .head-role{display:block;white-space:nowrap}}
+@media (min-width:700px) and (max-width:999px){ .head .head-cities{display:none} }
+/* The cities and their times: menu size, regular weight. */
+.head .head-cities{font-size:13px;font-weight:400}
+body:has(.x-next) #view-project>.b-credits{display:none}
+/* Once "Small talk" is clicked the header goes light again for the ride down. */
+body:not(:has(.x-next)):has(.head-nav a[data-nav="contact"].went) .head{--ink:#000;--paper:#fff;background:#fff;color:#000;border-color:#000}
+/* The two crosses that start an email. */
+.grid .tile:has(.tile-plus){position:relative}
+.tile-plus{position:absolute;z-index:3;border-radius:50%;transition:background-color .2s,transform .35s var(--ease)}
+.tile-plus::before,.tile-plus::after{content:"";position:absolute;left:50%;top:50%;width:44%;height:2px;background:#fff;transform:translate(-50%,-50%);opacity:0;transition:opacity .2s}
+.tile-plus::after{width:2px;height:44%}
+.tile-plus:hover,.tile-plus:focus-visible{background:#000;transform:scale(1.12)}
+.tile-plus:hover::before,.tile-plus:hover::after,.tile-plus:focus-visible::before,.tile-plus:focus-visible::after{opacity:1}
+/* Untitled tile in the grid: no hover state. */
+.grid .tile:has(.tile-plus):hover .tile-plus,.grid .tile .tile-plus:hover{background:transparent;transform:none}
+.grid .tile .tile-plus:hover::before,.grid .tile .tile-plus:hover::after{opacity:0}
+body:has(.grid .tile:last-child:hover) .asset-float{display:none}
+html.previewing:has(.grid .tile:last-child:hover),html.previewing:has(.grid .tile:last-child:hover) *{cursor:auto}
+.panel-one a.plus{cursor:pointer;pointer-events:auto;transition:transform .35s var(--ease)}
+/* While the card still looks like its tile, the plus sits on the drawn cross. */
+.ink .panel-one.rest a.plus{top:38%;width:auto;height:max(36px,34%);aspect-ratio:1;border-radius:50%;background:none;transition:transform .35s var(--ease),background-color .2s}
+.panel-one.rest a.plus::before,.panel-one.rest a.plus::after{content:"";position:absolute;left:50%;top:50%;width:44%;height:2px;background:#fff;transform:translate(-50%,-50%);opacity:0;transition:opacity .2s}
+.panel-one.rest a.plus::after{width:2px;height:44%}
+.ink .panel-one.rest a.plus:hover,.ink .panel-one.rest a.plus:focus-visible{background:#000;transform:translate(-50%,-50%) scale(1.12)}
+.panel-one.rest a.plus:hover::before,.panel-one.rest a.plus:hover::after,.panel-one.rest a.plus:focus-visible::before,.panel-one.rest a.plus:focus-visible::after{opacity:1}
+.panel-one a.plus:hover,.panel-one a.plus:focus-visible{transform:translate(-50%,-50%) rotate(90deg) scale(1.3)}
+/* Contact page: no facts table and no "Next" project underneath. */
+body:has(.x-next) #view-project>dl,body:has(.x-next) #view-project>a.after{display:none}
+#view-about .you-and-me{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:12vh var(--m) 64px;padding-top:12px;border-top:1px solid var(--ink);font-size:clamp(14px,1.2vw,18px);letter-spacing:0;line-height:1.35}
+#view-about .you-and-me dt{font-weight:400}
+#view-about .you-and-me dd{margin:2px 0 0;font-weight:700}
+#view-about .you-and-me dd b,#view-about .you-and-me dd span{display:block}
+#view-about .you-and-me dd span{font-weight:400}
+@media (max-width:699px){#view-about .you-and-me{grid-template-columns:1fr 1fr}}
+@media (min-width:700px){.head .head-role{font-size:13px;font-weight:400}}
+/* The name is set as large as the filters underneath. */
+@media (min-width:700px){:root{--head:clamp(52px,calc(2.5vw + 28px),78px)}.head .head-name{font-size:clamp(16px,2.5vw,50px)}}
+@media (max-width:699px){.head .head-name{font-size:20px}.head .head-nav{gap:9px;font-size:12px}}
+@media (max-width:389px){.head .head-name{font-size:19px}.head .head-nav{gap:7px;font-size:11px}}
