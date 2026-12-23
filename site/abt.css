@@ -760,3 +760,24 @@ main.cs-page>section.cs-nav{margin-bottom:0!important;margin-top:0!important}
 
 .cs-sec>.cs-full:has(img[src$="social1.jpg"]),.cs-sec>.cs-full:has(img[src$="social2.jpg"]){width:100vw;max-width:none;margin-left:calc(50% - 50vw)}.cs-sec>.cs-full:has(img[src$="social1.jpg"]) img,.cs-sec>.cs-full:has(img[src$="social2.jpg"]) img{width:100%}
 .cs-jask .jq-stick{width:min(86%,calc((100vh - 150px) * 16 / 9))}
+
+.cs-jdeck .jk-stick.jk-app{width:min(100%,calc((100vh - 190px) * 16 / 9 + 120px));border:1px solid #000;background:#f4f4f4}
+.cs-jdeck .jk-bar{height:30px;display:flex;align-items:center;padding:0 12px;border-bottom:1px solid #000;font-size:12px;background:#fff}
+.cs-jdeck .jk-body{display:grid;grid-template-columns:112px 1fr;gap:12px;padding:12px;align-items:stretch}
+.cs-jdeck .jk-rail{display:flex;flex-direction:column;gap:6px;min-height:0;overflow:hidden}
+.cs-jdeck .jk-th{position:relative;flex:1 1 0;min-height:0;display:flex;align-items:center;gap:6px;opacity:.45}
+.cs-jdeck .jk-th.on{opacity:1}
+.cs-jdeck .jk-th span{font-size:10px;width:10px;text-align:right;flex:none}
+.cs-jdeck .jk-th img{display:block;height:100%;aspect-ratio:16/9;object-fit:cover;outline:2px solid transparent;outline-offset:1px;min-width:0}
+.cs-jdeck .jk-th.on img{outline-color:#000}
+.cs-jdeck .jk-app .jk-box{align-self:start}
+.cs-jdeck .jk-app .jk-cnt{margin:0;padding:0 12px 10px}
+@media (max-width:700px){.cs-jdeck .jk-body{grid-template-columns:1fr}.cs-jdeck .jk-rail{display:none}}
+
+.cs-jms{height:360vh;position:relative}
+.cs-jms.calm{height:auto}
+.cs-jms .cs-jmark{position:sticky;top:56px;width:min(100%,calc((100vh - 110px) * 16 / 9));margin:0 auto}
+.cs-jms.calm .cs-jmark{position:relative;top:0}
+.cs-pair.jbp{grid-template-columns:1.12fr .88fr;align-items:start}
+.cs-pair.jbp>*:last-child{margin-top:clamp(48px,14vw,240px)}
+@media (max-width:700px){.cs-pair.jbp>*:last-child{margin-top:clamp(24px,10vw,80px)}}
