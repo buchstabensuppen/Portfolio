@@ -1,0 +1,37 @@
+{
+  "slug": "kolliker-immobilien",
+  "curious": [
+    "small"
+  ],
+  "title": "Kölliker Immobilien",
+  "client": "Kölliker Immobilien",
+  "categories": [
+    "branding"
+  ],
+  "discipline": "Identity",
+  "cover": {
+    "src": "media/placeholders/kolliker-immobilien.svg",
+    "ratio": "4:5",
+    "alt": "Image to come for Kölliker Immobilien"
+  },
+  "collaborators": [],
+  "credits": [
+    [
+      "Design and art direction",
+      "Stephanie Lüscher"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "Let’s move",
+      "body": "Kölliker Immobilien is a real estate agency in the Swiss city of Davos that aims to make your move as smooth and easy as can be. As moving begins with packing and ends with unpacking boxes, the tape you use to seal them became the most important visual element in the identity."
+    }
+  ],
+  "more": [
+    "media/placeholders/kolliker-immobilien-2.svg"
+  ],
+  "wide": {
+    "src": "media/placeholders/kolliker-immobilien-wide.svg"
+  }
+}

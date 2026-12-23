@@ -1,0 +1,55 @@
+{
+  "slug": "out-of-office",
+  "curious": [
+    "small",
+    "odds",
+    "unusual",
+    "heart"
+  ],
+  "title": "Out of Office",
+  "client": "KesselsKramer",
+  "categories": [
+    "campaigns",
+    "pocket"
+  ],
+  "discipline": "Activism, digital communication",
+  "cover": {
+    "src": "media/covers/out-of-office.jpg",
+    "ratio": "562:563",
+    "alt": "Out of Office"
+  },
+  "collaborators": [
+    "Copywriting"
+  ],
+  "credits": [
+    [
+      "Design",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Copywriting",
+      "Brenda Waegemaekers"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "Problem",
+      "body": "On 27 September, more than 25,000 people marched through The Hague to demand climate action from the Dutch government. My employer at the time, KesselsKramer, joined the strike. But how could we make a statement even when nobody was in the office?"
+    },
+    {
+      "type": "text",
+      "heading": "Solution",
+      "body": "Turn an everyday automated email into a small act of activism. Instead of simply announcing our absence, we used our out-of-office message to communicate why we were absent."
+    },
+    {
+      "type": "text",
+      "heading": "Execution",
+      "body": "As we left our church in Amsterdam to join the climate strike, an unconventional out-of-office reply took our place. A small digital intervention addressing a big global issue."
+    }
+  ],
+  "more": [
+    "just/ooo-group.jpg"
+  ],
+  "challenge": "How to make a statement when nobody is in the office?"
+}

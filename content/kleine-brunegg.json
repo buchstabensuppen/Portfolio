@@ -1,0 +1,45 @@
+{
+  "slug": "kleine-brunegg",
+  "curious": [
+    "small",
+    "odds"
+  ],
+  "title": "Kleine Brunegg",
+  "client": "Brunegg",
+  "categories": [
+    "branding"
+  ],
+  "discipline": "Pop-up restaurant, concept and identity",
+  "cover": {
+    "src": "media/placeholders/kleine-brunegg.svg",
+    "ratio": "4:3",
+    "alt": "Image to come for Kleine Brunegg"
+  },
+  "collaborators": [
+    "Art direction"
+  ],
+  "credits": [
+    [
+      "Art direction",
+      "Stephanie Lüscher & Annika Hänni"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "A pop-up restaurant where time stands still",
+      "body": "Somewhere in the Kreis 2 in Zurich, the pop-up restaurant “Kleine Brunegg” opened its doors for the next four months. I had the chance to develop a concept and the whole visual identity in collaboration with a friend."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "A pop-up is something really ephemeral, and in general people are always busy and pressed for time. So we decided to create a cozy place where time stands still and people can talk, eat and drink a glass of wine. We decided not to confine ourselves to a single visual direction, as long as the graphics fit the topic ‘time’."
+    }
+  ],
+  "more": [
+    "media/placeholders/kleine-brunegg-2.svg"
+  ],
+  "wide": {
+    "src": "media/placeholders/kleine-brunegg-wide.svg"
+  }
+}

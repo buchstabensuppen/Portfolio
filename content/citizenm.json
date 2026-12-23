@@ -1,0 +1,61 @@
+{
+  "slug": "citizenm",
+  "curious": [
+    "fresh"
+  ],
+  "title": "citizenM",
+  "client": "citizenM",
+  "categories": [
+    "branding"
+  ],
+  "discipline": "Digital brand experience",
+  "cover": {
+    "src": "media/covers/citizenm.jpg",
+    "ratio": "540:479",
+    "alt": "citizenM"
+  },
+  "collaborators": [
+    "Art direction",
+    "Creative direction",
+    "Creative direction",
+    "Coding",
+    "Illustration"
+  ],
+  "credits": [
+    [
+      "Art direction and design",
+      "Stephanie Lüscher, Adam Morton-Delaney"
+    ],
+    [
+      "Creative directors",
+      "Merijn Straathof, Alessandro Carosso"
+    ],
+    [
+      "Coding",
+      "Cas Le Rooij"
+    ],
+    [
+      "Illustrations",
+      "Haikoo Studio"
+    ],
+    [
+      "Realised at",
+      "KesselsKramer Digital"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "Design for people",
+      "body": "citizenM, a disruptor in the hotel industry, emerged in 2006 at Amsterdam’s Schiphol airport. Expanding to iconic cities like Paris, London, New York, Copenhagen, Zurich, Taipei, Kuala Lumpur and Shanghai, citizenM caters to global travelers who traverse continents effortlessly. Their innovative design philosophy is at the heart of their legendary identity and communication."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "I’ve been tasked with creating a digital brand experience to showcase their design philosophy, targeting prospective citizenM employees and design enthusiasts."
+    }
+  ],
+  "more": [
+    "media/placeholders/citizenm-2.svg"
+  ]
+}

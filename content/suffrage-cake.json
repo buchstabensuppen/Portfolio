@@ -1,0 +1,81 @@
+{
+  "slug": "suffrage-cake",
+  "curious": [
+    "favourites",
+    "unusual"
+  ],
+  "title": "100 years of women’s suffrage",
+  "client": "WOMEN Inc.",
+  "categories": [
+    "campaigns"
+  ],
+  "discipline": "Campaign",
+  "year": "2019",
+  "location": "The Netherlands",
+  "cover": {
+    "src": "media/covers/suffrage-cake.gif",
+    "ratio": "1:1",
+    "alt": ""
+  },
+  "collaborators": [
+    "Design",
+    "Copywriting",
+    "Creative direction",
+    "Photography"
+  ],
+  "credits": [
+    [
+      "Client",
+      "WOMEN Inc."
+    ],
+    [
+      "Agency",
+      "KesselsKramer"
+    ],
+    [
+      "Art Direction & Design",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Copywriting",
+      "Sophie Rijnaard"
+    ],
+    [
+      "Creative Direction",
+      "Rens de Jonge + Krista Rozema"
+    ],
+    [
+      "Photography",
+      "Thalia de Jong"
+    ],
+    [
+      "Presenter",
+      "Emma Wortelboer"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "The challenge",
+      "body": "In 2019, the Netherlands celebrated 100 years of women’s suffrage. To mark the occasion, WOMEN Inc. wanted to highlight the history behind this milestone on International Women’s Day. How could we make a century of political history accessible, engaging and relevant?"
+    },
+    {
+      "type": "text",
+      "heading": "The idea",
+      "body": "What’s a birthday without cake? We used the anniversary as a starting point and turned cakes into visual storytelling devices. A playful and unexpected way to explain an important chapter in Dutch history."
+    },
+    {
+      "type": "text",
+      "heading": "The execution",
+      "body": "Together with Dutch television presenter Emma Wortelboer, we created a short film that tells the story of women’s suffrage through cake. Combining playful art direction with historical storytelling, the film makes a complex subject a little easier to digest."
+    }
+  ],
+  "more": [
+    "media/previews/suffrage-cake.gif"
+  ],
+  "wide": {
+    "src": "media/covers/suffrage-cake-wide.jpg"
+  },
+  "challenge": "How do you celebrate 100 years of women’s suffrage?",
+  "tagline": "How do you celebrate 100 years of women’s suffrage?"
+}

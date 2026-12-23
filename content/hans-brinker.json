@@ -1,0 +1,58 @@
+{
+  "slug": "hans-brinker",
+  "curious": [
+    "unusual"
+  ],
+  "title": "The worst hotel in the world",
+  "client": "Hans Brinker Hostel",
+  "categories": [
+    "campaigns"
+  ],
+  "discipline": "Online photography, merchandise and social",
+  "cover": {
+    "src": "media/placeholders/hans-brinker.svg",
+    "ratio": "4:5",
+    "alt": "Image to come for The worst hotel in the world"
+  },
+  "collaborators": [
+    "Copywriting",
+    "Creative direction",
+    "Creative direction",
+    "Photography"
+  ],
+  "credits": [
+    [
+      "Design and art direction",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Creative directors",
+      "Maartje Slijpens, Erik Kessels"
+    ],
+    [
+      "Copywriter",
+      "Sophie Rijnaard"
+    ],
+    [
+      "Photography",
+      "Jan-Dirk van der Burg"
+    ],
+    [
+      "Realised at",
+      "KesselsKramer"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "The worst hotel in the world",
+      "body": "For 45 years, the Hans Brinker Budget Hotel in Amsterdam has remained the same. I was responsible for the art direction for the online photography and some small additionals in the hotel’s merchandise and social media channel."
+    }
+  ],
+  "more": [
+    "media/placeholders/hans-brinker-2.svg"
+  ],
+  "wide": {
+    "src": "media/placeholders/hans-brinker-wide.svg"
+  }
+}

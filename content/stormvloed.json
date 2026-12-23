@@ -1,0 +1,65 @@
+{
+  "slug": "stormvloed",
+  "curious": [
+    "small",
+    "fresh"
+  ],
+  "title": "Stormvloed",
+  "client": "Stormvloed",
+  "categories": [
+    "branding"
+  ],
+  "discipline": "Branding & Website",
+  "cover": {
+    "src": "media/covers/stormvloed.jpg",
+    "ratio": "3:2",
+    "alt": ""
+  },
+  "collaborators": [
+    "Design",
+    "Creative direction"
+  ],
+  "credits": [
+    [
+      "Client",
+      "Stormvloed"
+    ],
+    [
+      "Art Direction & Design",
+      "Stephanie Lüscher, Roland Cos"
+    ],
+    [
+      "Creative Direction",
+      "Merijn Straathof"
+    ],
+    [
+      "Agency",
+      "KesselsKramer Digital"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "The challenge",
+      "body": "Stormvloed is an organisational consultancy tackling some of society’s biggest challenges, from the energy transition to the housing shortage and infrastructure maintenance. With a team of young, ambitious advisors, Stormvloed brings fresh energy to complex projects. The challenge was to create an identity that captures this energy while communicating the confidence and expertise needed to tackle such important issues."
+    },
+    {
+      "type": "text",
+      "heading": "The idea",
+      "body": "Taking inspiration from the name Stormvloed, Dutch for storm flood, we turned the rising waterline into a simple graphic principle. An upward movement that symbolises the consultancy’s ambition to raise the bar, move projects forward and help young talent grow."
+    },
+    {
+      "type": "text",
+      "heading": "The execution",
+      "body": "A single graphic principle became the foundation of a bold and flexible visual identity. The rising line creates a recognisable visual language that feels energetic without being complicated. An identity that is constantly moving upwards, just like the organisation behind it."
+    }
+  ],
+  "more": [
+    "media/previews/stormvloed.jpg"
+  ],
+  "wide": {
+    "src": "media/covers/stormvloed-wide.jpg"
+  },
+  "challenge": "How to make consultancy less corporate?",
+  "tagline": "How to make consultancy less corporate?"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "datamonster",
+  "curious": [],
+  "title": "Mijn lieve Datamonster",
+  "client": "",
+  "categories": [
+    "campaigns",
+    "pocket"
+  ],
+  "discipline": "",
+  "blocks": [],
+  "more": [
+    "media/placeholders/datamonster-2.svg"
+  ],
+  "cover": {
+    "src": "media/covers/datamonster.jpg",
+    "ratio": "429:540",
+    "alt": "Mijn lieve Datamonster"
+  }
+}

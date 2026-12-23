@@ -1,0 +1,71 @@
+{
+  "slug": "kinderboekenweek",
+  "curious": [
+    "small"
+  ],
+  "title": "Kinderboekenweek",
+  "client": "CPNB / Kinderboekenweek",
+  "categories": [
+    "campaigns",
+    "branding"
+  ],
+  "discipline": "Campaign & Visual Identity",
+  "year": "2018, 2019",
+  "cover": {
+    "src": "media/covers/kinderboekenweek.jpg",
+    "ratio": "5:7",
+    "alt": ""
+  },
+  "collaborators": [
+    "Copywriting",
+    "Illustration",
+    "Photography"
+  ],
+  "credits": [
+    [
+      "Client",
+      "CPNB / Kinderboekenweek"
+    ],
+    [
+      "Art Direction & Design",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Copywriting",
+      "Sophie Rijnaard"
+    ],
+    [
+      "Illustration",
+      "Sue Doeksen"
+    ],
+    [
+      "Photography",
+      "Marie Wanders + Eva Roefs"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "The challenge",
+      "body": "Since 1955, Kinderboekenweek has been celebrating children’s literature across the Netherlands. For ten days every year, schools, libraries and bookshops turn their attention to the wonderful world of books. The creative challenge was to give this long-standing tradition a visual language that feels fresh, playful and relevant to a new generation of readers."
+    },
+    {
+      "type": "text",
+      "heading": "The idea",
+      "body": "A book is so much more than words on paper. It’s a way to travel without moving, meet people who don’t exist and discover worlds that haven’t been invented yet. With the limitless imagination of children as a starting point, the aim was to create a visual world that feels just as adventurous as the stories it celebrates. Something that sparks curiosity, invites discovery and doesn’t take itself too seriously."
+    },
+    {
+      "type": "text",
+      "heading": "The execution",
+      "body": "I developed the visual identity for Kinderboekenweek as well as the annual campaigns for 2018 and 2019. Together with copywriter Sophie Rijnaard and illustrator Sue Doeksen, we brought the world of children’s literature to life through playful illustrations, expressive typography and a colourful visual language. The result is an identity with enough personality to be instantly recognisable, yet enough flexibility to tell an entirely different story every year."
+    }
+  ],
+  "more": [
+    "media/covers/kinderboekenweek-wide.jpg"
+  ],
+  "wide": {
+    "src": "media/covers/kinderboekenweek-wide.jpg"
+  },
+  "challenge": "How do you get little people excited about big stories?",
+  "tagline": "Small readers. Big adventures."
+}

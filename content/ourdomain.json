@@ -1,0 +1,56 @@
+{
+  "slug": "ourdomain",
+  "curious": [],
+  "title": "OurDomain",
+  "client": "Greystar",
+  "categories": [
+    "branding"
+  ],
+  "discipline": "Naming, branding and image style",
+  "cover": {
+    "src": "media/placeholders/ourdomain.svg",
+    "ratio": "3:2",
+    "alt": "Image to come for OurDomain"
+  },
+  "collaborators": [
+    "Copywriting",
+    "Creative direction",
+    "Photography"
+  ],
+  "credits": [
+    [
+      "Design and art direction",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Creative director",
+      "Gijs van den Berg"
+    ],
+    [
+      "Copywriter",
+      "Sophie Rijnaard"
+    ],
+    [
+      "Photography",
+      "Lauren Hillebrandt"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "OurDomain",
+      "body": "The OurDomain complexes are home to a community of (inter)national city lovers, looking for either a short-stay apartment or long term accommodation."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "‘OurDomain’ highlights the balance between modern shared living and personal space that is an integral part of life in the city. Next to the naming and branding, I created a distinct image style."
+    }
+  ],
+  "more": [
+    "media/placeholders/ourdomain-2.svg"
+  ],
+  "wide": {
+    "src": "media/placeholders/ourdomain-wide.svg"
+  }
+}

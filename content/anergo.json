@@ -1,0 +1,49 @@
+{
+  "slug": "anergo",
+  "curious": [
+    "small",
+    "odds"
+  ],
+  "title": "Anergo",
+  "client": "Anergo",
+  "categories": [
+    "branding"
+  ],
+  "discipline": "Brand refresh",
+  "cover": {
+    "src": "media/placeholders/anergo.svg",
+    "ratio": "4:3",
+    "alt": "Image to come for Anergo"
+  },
+  "collaborators": [
+    "DTP"
+  ],
+  "credits": [
+    [
+      "Art direction and design",
+      "Stephanie Lüscher"
+    ],
+    [
+      "DTP",
+      "Danny Algera"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "Hands for hands",
+      "body": "Anergo, a top-notch hand therapy practice, decided it was time to spruce up their brand to stand out and attract new team members."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "They kept their familiar colors, logo, and fonts, but we spiced things up with some eye-catching visuals to give their brand a new look and feel."
+    }
+  ],
+  "more": [
+    "media/placeholders/anergo-2.svg"
+  ],
+  "wide": {
+    "src": "media/placeholders/anergo-wide.svg"
+  }
+}

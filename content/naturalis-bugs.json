@@ -1,0 +1,53 @@
+{
+  "slug": "naturalis-bugs",
+  "curious": [
+    "small"
+  ],
+  "title": "For the love of bugs",
+  "client": "Naturalis",
+  "categories": [
+    "campaigns"
+  ],
+  "discipline": "Online campaign",
+  "cover": {
+    "src": "media/placeholders/naturalis-bugs.svg",
+    "ratio": "1:1",
+    "alt": "Image to come for For the love of bugs"
+  },
+  "collaborators": [
+    "Creative direction",
+    "Copywriting"
+  ],
+  "credits": [
+    [
+      "Art direction",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Creative director",
+      "Gijs van den Berg"
+    ],
+    [
+      "Copywriter",
+      "Sophie Rijnaard"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "For the love of bugs",
+      "body": "Naturalis collaborated with Albert Heijn, the Netherlands’ biggest supermarket, to create a collection of very cool insect tattoos for young collectors to discover while doing the groceries."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "To make sure Naturalis has its own way of promoting the tattoos, I worked on an online campaign featuring three very smart kids and a whole lot of insects."
+    }
+  ],
+  "more": [
+    "media/placeholders/naturalis-bugs-2.svg"
+  ],
+  "wide": {
+    "src": "media/placeholders/naturalis-bugs-wide.svg"
+  }
+}

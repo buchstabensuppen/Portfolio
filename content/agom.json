@@ -1,0 +1,62 @@
+{
+  "slug": "agom",
+  "curious": [
+    "heart"
+  ],
+  "title": "Komt een mens bij de dokter",
+  "client": "AGOM, the Alliance for Fitting Care",
+  "categories": [
+    "campaigns"
+  ],
+  "discipline": "Campaign",
+  "cover": {
+    "src": "media/placeholders/agom.svg",
+    "ratio": "4:3",
+    "alt": "Image to come for Komt een mens bij de dokter"
+  },
+  "collaborators": [
+    "Creative direction",
+    "Copywriting",
+    "Photography"
+  ],
+  "credits": [
+    [
+      "Design and art direction",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Creative director",
+      "Rens de Jonge + Krista Rozema"
+    ],
+    [
+      "Copywriter",
+      "Sophie Rijnaard"
+    ],
+    [
+      "Photographer",
+      "Imke Panhuijzen"
+    ],
+    [
+      "Realised at",
+      "KesselsKramer"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "Bringing sexuality up for discussion at the doctor",
+      "body": "Every day the doctor’s office is filled with a variety of people, ranging from men and women to gays, cisgenders and transsexuals. They all visit their doctors in search of health care that fits their needs, yet due to shame and ignorance, it often leads to delayed or wrong diagnoses."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "To tackle that problem, I created a campaign for AGOM (the Alliance for Fitting Care) that opens up the doctor’s office for topics related to sexuality and gender."
+    }
+  ],
+  "more": [
+    "media/placeholders/agom-2.svg"
+  ],
+  "wide": {
+    "src": "media/placeholders/agom-wide.svg"
+  }
+}

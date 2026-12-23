@@ -1,0 +1,60 @@
+{
+  "slug": "arte-re",
+  "curious": [
+    "favourites"
+  ],
+  "title": "Arte RE:",
+  "client": "Arte TV",
+  "categories": [
+    "campaigns"
+  ],
+  "discipline": "Campaign",
+  "cover": {
+    "src": "media/covers/arte-re.jpg",
+    "ratio": "563:563",
+    "alt": "Arte RE:"
+  },
+  "collaborators": [
+    "Creative direction",
+    "Copywriting",
+    "Photography",
+    "Photography"
+  ],
+  "credits": [
+    [
+      "Design and art direction",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Creative director",
+      "Gijs van den Berg"
+    ],
+    [
+      "Copywriter",
+      "Sophie Rijnaard"
+    ],
+    [
+      "Photography",
+      "Bastian Thiery, Jan Höfer"
+    ],
+    [
+      "Realised at",
+      "KesselsKramer"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "Arte RE:",
+      "body": "Arte: RE, short for ‘regards’, is a documentary series that sheds light on Europe’s untold stories. Re: offers a fresh look at current events that move Europe in 30 minute episodes."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "In the campaigns that went live over the course of 3 years, we challenge our audience to reconsider their worldview."
+    }
+  ],
+  "more": [
+    "media/placeholders/arte-re-2.svg"
+  ]
+}

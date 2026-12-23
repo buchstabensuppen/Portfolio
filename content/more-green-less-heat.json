@@ -1,0 +1,97 @@
+{
+  "slug": "more-green-less-heat",
+  "curious": [
+    "small"
+  ],
+  "title": "More green. Less heat.",
+  "client": "Grün Stadt Zürich",
+  "categories": [
+    "campaigns"
+  ],
+  "discipline": "Awareness Campaign",
+  "year": "2026",
+  "cover": {
+    "src": "media/covers/more-green-less-heat.jpg",
+    "ratio": "3:2",
+    "alt": ""
+  },
+  "collaborators": [
+    "Consulting",
+    "Copywriting",
+    "Final Artwork",
+    "Media & Performance",
+    "Illustration & Animation",
+    "Exhibition Stand Production"
+  ],
+  "credits": [
+    [
+      "Client",
+      "Grün Stadt Zürich"
+    ],
+    [
+      "Agency",
+      "Rosarot"
+    ],
+    [
+      "Art Direction",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Consulting",
+      "Nadine Ticozzelli"
+    ],
+    [
+      "Copy",
+      "Carmen Stähelin"
+    ],
+    [
+      "Final Artwork",
+      "Claire Hulla"
+    ],
+    [
+      "Media & Performance",
+      "Antonia Lattarulo + Moritz Egger"
+    ],
+    [
+      "Illustration & Animation",
+      "Vaudeville Studios"
+    ],
+    [
+      "Exhibition Stand Production",
+      "Pengland"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "Challenge",
+      "body": "In 2023, the people of Zurich voted for a greener, cooler and more liveable city. But while urban cooling, biodiversity and climate adaptation are important topics, they often remain abstract. How can we make the benefits of a greener city tangible for the people who live there?"
+    },
+    {
+      "type": "text",
+      "heading": "Idea",
+      "body": "Instead of explaining complex environmental measures, we focused on what they actually mean for everyday life. Building on Zurich’s distinctive illustration style, we translated abstract topics into simple, relatable and playful visual messages."
+    },
+    {
+      "type": "text",
+      "heading": "Execution",
+      "body": "The campaign came to life across social media, digital advertising and a mobile exhibition stand. At its heart, an oversized leaf doubles as a roof and a source of shade. A simple visual idea with a practical purpose, allowing people to experience the cooling effect of greenery for themselves."
+    }
+  ],
+  "more": [
+    "media/previews/more-green-less-heat.jpg"
+  ],
+  "wide": {
+    "src": "media/covers/more-green-less-heat.jpg"
+  },
+  "challenge": "How do you make a greener city tangible?",
+  "role": "Art Direction",
+  "location": "Switzerland",
+  "deliverables": [
+    "Awareness Campaign",
+    "Visual Concept",
+    "Digital Campaign",
+    "Social Media",
+    "Exhibition Stand"
+  ]
+}

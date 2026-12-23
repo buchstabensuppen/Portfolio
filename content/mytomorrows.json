@@ -1,0 +1,65 @@
+{
+  "slug": "mytomorrows",
+  "curious": [],
+  "title": "myTomorrows",
+  "client": "myTomorrows",
+  "categories": [
+    "branding"
+  ],
+  "discipline": "Identity",
+  "cover": {
+    "src": "media/placeholders/mytomorrows.svg",
+    "ratio": "1:1",
+    "alt": "Image to come for myTomorrows"
+  },
+  "collaborators": [
+    "Creative direction",
+    "Copywriting",
+    "Photography",
+    "Illustration"
+  ],
+  "credits": [
+    [
+      "Design and art direction",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Creative director",
+      "Rens de Jonge"
+    ],
+    [
+      "Copywriter",
+      "Sophie Rijnaard"
+    ],
+    [
+      "Photography",
+      "Renee de Groot"
+    ],
+    [
+      "Illustrator",
+      "Joost Stokhof"
+    ],
+    [
+      "Website",
+      "In collaboration with JUST"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "myTomorrows",
+      "body": "myTomorrows is a platform that links patients who have exhausted all regular treatment options to experimental treatments for all kinds of diseases. It’s a complex work field on the borders of patient interests, healthcare providers and the pharmaceutical industry."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "I built an identity that creates a personal feel that welcomes patients, supports the physicians by their side, and accommodates the wants and needs of the industry."
+    }
+  ],
+  "more": [
+    "media/placeholders/mytomorrows-2.svg"
+  ],
+  "wide": {
+    "src": "media/placeholders/mytomorrows-wide.svg"
+  }
+}

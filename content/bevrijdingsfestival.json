@@ -1,0 +1,47 @@
+{
+  "slug": "bevrijdingsfestival",
+  "curious": [
+    "small",
+    "behind"
+  ],
+  "title": "Bevrijdingsfestival",
+  "client": "4 en 5 mei",
+  "categories": [
+    "branding"
+  ],
+  "discipline": "Identity and brand guidelines",
+  "cover": {
+    "src": "media/placeholders/bevrijdingsfestival.svg",
+    "ratio": "4:5",
+    "alt": "Image to come for Bevrijdingsfestival"
+  },
+  "collaborators": [],
+  "credits": [
+    [
+      "Art direction",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Realised at",
+      "KesselsKramer"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "Celebrating freedom",
+      "body": "On May 5th every year, Dutch citizens everywhere celebrate the free society they live in. 14 different ‘Bevrijdingsfestivals’ take place across the country, featuring both Dutch and international artists. We were asked to come up with a new identity for them, and create useful brand guidelines all 14 parties could work with."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "Our identity is inspired by a traditional element the organisation has been using for years: the freedom fire. Using this freedom fire, we created our own pattern and hand-drawn typography."
+    }
+  ],
+  "more": [
+    "media/placeholders/bevrijdingsfestival-2.svg"
+  ],
+  "wide": {
+    "src": "media/placeholders/bevrijdingsfestival-wide.svg"
+  }
+}

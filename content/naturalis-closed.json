@@ -1,0 +1,58 @@
+{
+  "slug": "naturalis-closed",
+  "curious": [
+    "odds",
+    "unusual"
+  ],
+  "title": "Naturalis is closed",
+  "client": "Naturalis",
+  "categories": [
+    "campaigns"
+  ],
+  "discipline": "Campaign",
+  "cover": {
+    "src": "media/placeholders/naturalis-closed.svg",
+    "ratio": "1:1",
+    "alt": "Image to come for Naturalis is closed"
+  },
+  "collaborators": [
+    "Copywriting",
+    "Creative direction"
+  ],
+  "credits": [
+    [
+      "Design and art direction",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Creative director",
+      "Gijs van den Berg"
+    ],
+    [
+      "Copywriter",
+      "Sophie Rijnaard"
+    ],
+    [
+      "Realised at",
+      "KesselsKramer"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "Naturalis is closed",
+      "body": "Just like a caterpillar that retreats to turn itself into a butterfly, or a squirrel that hibernates to wake up like new in the summer, biodiversity museum Naturalis in Leiden is closing for a thorough renovation."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "The challenge to only use stock imagery led us to a small campaign, where a crab burrows itself, a hedgehog curls up into a ball and an owl disappears into its hole as a metaphor for the closing of the public museum."
+    }
+  ],
+  "more": [
+    "media/placeholders/naturalis-closed-2.svg"
+  ],
+  "wide": {
+    "src": "media/placeholders/naturalis-closed-wide.svg"
+  }
+}

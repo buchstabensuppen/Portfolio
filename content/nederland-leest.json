@@ -1,0 +1,69 @@
+{
+  "slug": "nederland-leest",
+  "curious": [
+    "favourites",
+    "odds"
+  ],
+  "title": "Nederland Leest",
+  "client": "CPNB",
+  "categories": [
+    "campaigns",
+    "branding"
+  ],
+  "discipline": "Book, cover and campaign",
+  "cover": {
+    "src": "media/placeholders/nederland-leest.svg",
+    "ratio": "1:1",
+    "alt": "Image to come for Nederland Leest"
+  },
+  "collaborators": [
+    "Copywriting",
+    "Creative direction",
+    "Illustration"
+  ],
+  "credits": [
+    [
+      "Design and art direction",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Creative director",
+      "Gijs van den Berg"
+    ],
+    [
+      "Copywriter",
+      "Sophie Rijnaard"
+    ],
+    [
+      "Illustrations",
+      "Laurène Boglio"
+    ],
+    [
+      "Realised at",
+      "KesselsKramer"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "You are what you eat",
+      "body": "Every November the Netherlands celebrates reading. For 31 days in a row, you can pick up a free book in all libraries throughout the country. The theme of Nederland Leest changes every year, and the book is always connected to it. This year’s theme is ‘food’."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "As this is a theme too diverse to find only one story about, the CPNB decided to move away from its own beaten path and create a completely new book, consisting of five different stories and articles written by five different authors."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "I got to develop the book, the book cover, the campaign, the title of the book and the campaign slogan."
+    }
+  ],
+  "more": [
+    "media/placeholders/nederland-leest-2.svg"
+  ],
+  "wide": {
+    "src": "media/placeholders/nederland-leest-wide.svg"
+  }
+}

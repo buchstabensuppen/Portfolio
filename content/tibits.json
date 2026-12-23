@@ -1,0 +1,52 @@
+{
+  "slug": "tibits",
+  "curious": [
+    "small"
+  ],
+  "title": "Tibits",
+  "client": "Tibits",
+  "categories": [
+    "branding"
+  ],
+  "discipline": "Magazine, packaging and print ads",
+  "cover": {
+    "src": "media/placeholders/tibits.svg",
+    "ratio": "1:1",
+    "alt": "Image to come for Tibits"
+  },
+  "collaborators": [
+    "Art direction",
+    "Illustration"
+  ],
+  "credits": [
+    [
+      "Design",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Art director",
+      "Dominique Magnusson"
+    ],
+    [
+      "Illustrator",
+      "Katrin van Niederhäusern"
+    ],
+    [
+      "Realised at",
+      "WIRZ / BBDO Zurich"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "Vegetarian designs",
+      "body": "The Swiss restaurant chain ‘tibits’ serves vegetarian and vegan food only. I designed a print publication for them which appears every three months, created new packaging and some print ads."
+    }
+  ],
+  "more": [
+    "media/placeholders/tibits-2.svg"
+  ],
+  "wide": {
+    "src": "media/placeholders/tibits-wide.svg"
+  }
+}

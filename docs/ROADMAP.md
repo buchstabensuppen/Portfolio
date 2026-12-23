@@ -1,7 +1,7 @@
 # Roadmap to a production site
 
 1. Backup and repository (done: this repo).
-2. Split `site/index.html`: texts and credits per case in `content/<slug>.json`, code in separate files, images per case folder.
+2. Split `site/index.html`. Done: project data (texts, credits, covers) now lives in `content/<slug>.json`. Next: the case page layouts (`CASES`), then code into separate files, then images per case folder.
 3. Keep originals outside the site; a script makes the web versions.
 4. Real URLs per case instead of `#slug`.
 5. Per page: title, description, share image, favicon, sitemap, 404.

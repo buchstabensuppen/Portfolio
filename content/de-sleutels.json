@@ -1,0 +1,63 @@
+{
+  "slug": "de-sleutels",
+  "curious": [
+    "fresh"
+  ],
+  "title": "De Sleutels",
+  "client": "De Sleutels",
+  "categories": [
+    "branding"
+  ],
+  "discipline": "Visual identity",
+  "cover": {
+    "src": "media/placeholders/de-sleutels.svg",
+    "ratio": "4:5",
+    "alt": "Image to come for De Sleutels"
+  },
+  "collaborators": [
+    "Design",
+    "Copywriting",
+    "Illustration",
+    "Creative direction"
+  ],
+  "credits": [
+    [
+      "Art direction and design",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Creative director",
+      "Merijn Straathof"
+    ],
+    [
+      "Designer",
+      "Simone van Delft"
+    ],
+    [
+      "Copywriter",
+      "Huibert Jan van der Fange"
+    ],
+    [
+      "Illustrator",
+      "Fried Cactus Studio"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "For a good home",
+      "body": "The Netherlands is facing a severe housing shortage, so the 8,000 homes under their management were not enough to assist people with lower incomes. In response, housing corporation “De Sleutels” started building new homes, a departure from its traditional role as a landlord."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "As part of this change, De Sleutels collaborated with us to create a visual identity."
+    }
+  ],
+  "more": [
+    "media/placeholders/de-sleutels-2.svg"
+  ],
+  "wide": {
+    "src": "media/placeholders/de-sleutels-wide.svg"
+  }
+}

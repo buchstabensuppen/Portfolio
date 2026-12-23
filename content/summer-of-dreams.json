@@ -1,0 +1,71 @@
+{
+  "slug": "summer-of-dreams",
+  "curious": [
+    "small"
+  ],
+  "title": "Summer of Dreams",
+  "client": "ARTE",
+  "categories": [
+    "campaigns"
+  ],
+  "discipline": "Campaign",
+  "year": "2020",
+  "cover": {
+    "src": "media/covers/summer-of-dreams.jpg",
+    "ratio": "1400:990",
+    "alt": ""
+  },
+  "collaborators": [
+    "Design",
+    "Creative direction",
+    "Copywriting",
+    "Photography"
+  ],
+  "credits": [
+    [
+      "Client",
+      "ARTE"
+    ],
+    [
+      "Art Direction & Design",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Creative Direction",
+      "Gijs van den Berg"
+    ],
+    [
+      "Copywriting",
+      "Sophie Rijnaard"
+    ],
+    [
+      "Photography & Film",
+      "Daniel Gebhart"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "The challenge",
+      "body": "In the summer of 2020, Covid-19 put travel plans on hold and made everyday life feel smaller than ever. ARTE launched Summer of Dreams, a curated programme of films and documentaries celebrating the classics of pop culture. The challenge was to make a summer spent at home feel a little less ordinary."
+    },
+    {
+      "type": "text",
+      "heading": "The idea",
+      "body": "You don’t have to go anywhere to be somewhere else. Dreams can take us anywhere, even in the middle of the most mundane activities. We brought this idea to life by letting people drift off in the most unexpected everyday situations."
+    },
+    {
+      "type": "text",
+      "heading": "The execution",
+      "body": "From a supermarket checkout to a bicycle, a kitchen counter and a painter’s ladder, the campaign captures people falling asleep in the middle of everyday life. The surreal photography is paired with playful, flowing typography that brings a dreamlike quality to otherwise ordinary surroundings. A little absurd, a little surreal and an invitation to escape reality through ARTE."
+    }
+  ],
+  "more": [
+    "media/previews/summer-of-dreams.jpg"
+  ],
+  "wide": {
+    "src": "media/covers/summer-of-dreams-wide.jpg"
+  },
+  "challenge": "How do you escape without going anywhere?",
+  "tagline": "How do you escape without going anywhere?"
+}

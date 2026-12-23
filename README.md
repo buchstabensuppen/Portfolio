@@ -4,7 +4,9 @@
 
 ## Structure
 
-- `site/`   the website as it is live today (static: `index.html` plus css/js, `just/` and `media/` for images and films)
+- `content/`   one JSON file per project (texts, credits, cover, tags) plus `_order.json` for the order on the home page. Edit texts here.
+- `build/`   `node build/make-projects.js` turns `content/` into `site/projects.js`. Run it after every content change.
+- `site/`   the website (static: `index.html` plus css/js, generated `projects.js`, `just/` and `media/` for images and films)
 - `docs/DECISIONS.md`   rules that apply to the whole site (spacing, hover, end of case, images)
 - `docs/BACKLOG.md`   what is open, per case and for going live
 - `docs/ROADMAP.md`   the way from artifact to production site

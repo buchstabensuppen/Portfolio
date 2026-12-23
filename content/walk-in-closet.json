@@ -1,0 +1,49 @@
+{
+  "slug": "walk-in-closet",
+  "curious": [
+    "small",
+    "heart"
+  ],
+  "title": "Walk In Closet",
+  "client": "Walk In Closet Switzerland",
+  "categories": [
+    "campaigns"
+  ],
+  "discipline": "Campaign for clothing swaps",
+  "cover": {
+    "src": "media/placeholders/walk-in-closet.svg",
+    "ratio": "1:1",
+    "alt": "Image to come for Walk In Closet"
+  },
+  "collaborators": [
+    "Illustration"
+  ],
+  "credits": [
+    [
+      "Design and art direction",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Illustrator",
+      "Alice Kolb"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "Walking from one closet to the next",
+      "body": "In a world in which everything is on its way to becoming both sharable and sustainable, clothing could not stay behind."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "To celebrate and facilitate this new travelling lifestyle of our clothes, non-profit organisation ‘Walk-in Closet’ organises clothing swap events all over Switzerland."
+    }
+  ],
+  "more": [
+    "media/placeholders/walk-in-closet-2.svg"
+  ],
+  "wide": {
+    "src": "media/placeholders/walk-in-closet-wide.svg"
+  }
+}

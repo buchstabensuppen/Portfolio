@@ -1,0 +1,62 @@
+{
+  "slug": "opkop",
+  "curious": [
+    "fresh"
+  ],
+  "title": "OpKop",
+  "client": "OpKop",
+  "categories": [
+    "branding"
+  ],
+  "discipline": "Identity and photography",
+  "cover": {
+    "src": "media/placeholders/opkop.svg",
+    "ratio": "3:4",
+    "alt": "Image to come for OpKop"
+  },
+  "collaborators": [
+    "Strategy",
+    "Photography",
+    "Creative direction"
+  ],
+  "credits": [
+    [
+      "Art direction and design",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Creative director",
+      "Merijn Straathof"
+    ],
+    [
+      "Strategy",
+      "Annika Geurtsen"
+    ],
+    [
+      "Photographer",
+      "Susanne Stange"
+    ],
+    [
+      "Realised at",
+      "JUST"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "OpKop",
+      "body": "OpKop is an online platform that connects young job seekers and employers in the Kop of Noord-Holland region. The platform emphasizes the importance of mentality and shared values in creating successful employment relationships."
+    },
+    {
+      "type": "text",
+      "heading": "",
+      "body": "With a tag-based design concept, OpKop enables users to find companies and opportunities that align with their mindset. The brand photography captures the essence of the region, showcasing its beauty and people."
+    }
+  ],
+  "more": [
+    "media/placeholders/opkop-2.svg"
+  ],
+  "wide": {
+    "src": "media/placeholders/opkop-wide.svg"
+  }
+}
