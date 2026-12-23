@@ -715,7 +715,9 @@ window.CASE_LAYOUTS = {
     "vwide",
     "1257653966",
     "",
-    "Summer of Brothers & Sisters, the film"
+    "Summer of Brothers & Sisters, the film",
+    "1588 / 1090",
+    1.2204
    ],
    [
     "full",
