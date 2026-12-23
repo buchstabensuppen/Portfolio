@@ -54,6 +54,10 @@
    "re-jungle"
   ],
   [
+   "full",
+   "re-parent"
+  ],
+  [
    "pair",
    "re-worker",
    "re-follow",
@@ -64,10 +68,6 @@
    "",
    "re-jesus",
    "re-future"
-  ],
-  [
-   "full",
-   "re-parent"
   ],
   [
    "pair",

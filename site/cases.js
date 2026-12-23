@@ -802,6 +802,10 @@ window.CASE_LAYOUTS = {
     "re-jungle"
    ],
    [
+    "full",
+    "re-parent"
+   ],
+   [
     "pair",
     "re-worker",
     "re-follow",
@@ -812,10 +816,6 @@ window.CASE_LAYOUTS = {
     "",
     "re-jesus",
     "re-future"
-   ],
-   [
-    "full",
-    "re-parent"
    ],
    [
     "pair",
