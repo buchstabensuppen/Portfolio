@@ -483,6 +483,9 @@ window.CASE_LAYOUTS = {
     "jword"
    ],
    [
+    "jpal"
+   ],
+   [
     "full",
     "door"
    ],
@@ -510,9 +513,6 @@ window.CASE_LAYOUTS = {
    [
     "full",
     "scarf"
-   ],
-   [
-    "jpal"
    ]
   ],
   "intro": {
