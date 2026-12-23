@@ -510,6 +510,9 @@ window.CASE_LAYOUTS = {
     "Start with logic. End with magic."
    ],
    [
+    "jtype"
+   ],
+   [
     "text",
     2
    ],
@@ -522,7 +525,31 @@ window.CASE_LAYOUTS = {
     "slogan2"
    ],
    [
-    "jtype"
+    "cakes",
+    [
+     "ic-infinity.mp4",
+     "ic-infinity.jpg",
+     "Infinity, animation"
+    ],
+    [
+     "ic-question.mp4",
+     "ic-question.jpg",
+     "Question mark, animation"
+    ],
+    [
+     "ic-arrow.mp4",
+     "ic-arrow.jpg",
+     "Arrow, animation"
+    ]
+   ],
+   [
+    "full",
+    "icons-grid"
+   ],
+   [
+    "detail",
+    "stickers",
+    "jd-stk"
    ],
    [
     "full",

@@ -706,3 +706,7 @@ main.cs-page>section.cs-nav{margin-bottom:0!important;margin-top:0!important}
 /* JUST flag + hoodie side by side */
 .cs-pair.jfh{grid-template-columns:54% 34%;justify-content:space-between;align-items:start;padding:0 6% 0 0}.cs-pair.jfh>:nth-child(2){margin-top:14%}
 @media (max-width:700px){.cs-pair.jfh{grid-template-columns:56% 38%;padding:0}}
+
+/* JUST stickers: small, right */
+.cs-detail.jd-stk .cs-a{width:48%!important;margin-left:auto!important;margin-right:0!important}
+@media (max-width:700px){.cs-detail.jd-stk .cs-a{width:84%!important}}
