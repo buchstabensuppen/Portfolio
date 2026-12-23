@@ -245,22 +245,7 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         });
         return sec;
       },
-      jscarf: (k) => {
-        const a = asset(k), im = a.querySelector("img,video"); if (!im) return a;
-        const sec = el("section", { class: "cs-sec cs-jscarf" }), st = el("div", { class: "sc-stick" }), tw = el("div", { class: "sc-turn" }), fr = el("div", { class: "sc-f sc-front" }), bk = el("div", { class: "sc-f sc-back" });
-        const im2 = im.cloneNode(true); im2.removeAttribute("loading"); im2.setAttribute("alt", ""); im2.setAttribute("aria-hidden", "true");
-        fr.append(im); bk.append(im2); tw.append(fr, bk); st.append(tw); sec.append(st);
-        if (calm) { sec.classList.add("calm"); bk.remove(); return sec; }
-        const K = x => Math.max(0, Math.min(1, x)), IO = x => x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; let seen = false, q = 0;
-        /* the scarf turns over as you scroll: one side, then the other */
-        const draw = () => {
-          if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
-          const r = sec.getBoundingClientRect(), span = r.height - st.offsetHeight, p = span > 0 ? K((-r.top + 56) / span) : 0, f = IO(K((p - .12) / .76));
-          tw.style.transform = "rotateY(" + (f * 180).toFixed(2) + "deg)";
-        };
-        const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
-        addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); requestAnimationFrame(draw); return sec;
-      },
+      jscarf: (k) => asset(k),
       jrow: (cls, ...ks) => { const sec = el("section", { class: "cs-sec cs-jrow " + cls }); ks.forEach(k => { const a = asset(k); a.style.flex = (F[k][1] / F[k][2]).toFixed(3) + " 1 0"; sec.append(a); }); return sec; },
       jstkpair: (k) => {
         const sec = el("section", { class: "cs-sec cs-jstkp" }), wrap = el("div", { class: "jlp-wrap", role: "img", "aria-label": "A closed laptop with three JUST stickers" }, el("img", { class: "jlp-img", src: App.img("laptop.jpg"), alt: "", width: 1600, height: 1154, loading: "lazy", decoding: "async" }));

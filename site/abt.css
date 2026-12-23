@@ -1012,7 +1012,6 @@ main.cs-page>:is(.cs-detail,.cs-pair,.cs-trio,.cs-asym,.cs-two3)+:is(.cs-detail,
 .cs-jposts>.jg-post:nth-child(3){margin-top:clamp(6px,2vw,34px)!important}
 .cs-jstkp>.jlp-wrap{transform:translateY(calc(var(--p) * 40px))!important}
 
-.cs-jstkp .jlp-st{--r:0deg!important}
 .cs-jstkp .jlp-body{transform:none!important}
 @media (max-width:700px){.cs-jstkp>.jlp-wrap{transform:none!important}}
 
@@ -1037,3 +1036,7 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-jfonts .jf-lent .jx-card img{backface-visibility:visible;-webkit-backface-visibility:visible}
 .cs-jfonts .jf-lent .jx-card .jx-b{transform:none}
 .cs-jfonts .jf-lent .jx-card .jx-sheen{display:block}
+
+/* stickers on the laptop stay tilted (asked for); laptop sits lower */
+.cs-jstkp>.jlp-wrap{margin-top:clamp(120px,22vw,300px)!important}
+@media (max-width:700px){.cs-jstkp>.jlp-wrap{margin-top:48px!important}}
