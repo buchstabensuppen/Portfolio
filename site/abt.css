@@ -1067,3 +1067,10 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-jposts.fp-po>.jg-post:nth-child(1){margin-top:0!important}
 .cs-jposts.fp-po>.jg-post:nth-child(2){margin-top:clamp(60px,12vw,200px)!important}
 @media (max-width:700px){.cs-jposts.fp-po>.jg-post:nth-child(2){margin-top:0!important}}
+
+/* 15% less: posters big, stacked */
+.cs-pair.fp-st{display:grid;grid-template-columns:1fr;gap:var(--s2)}
+.cs-pair.fp-st>*{width:min(100%,clamp(520px,62vw,900px));margin:0!important}
+.cs-pair.fp-st>:nth-child(1){justify-self:start}
+.cs-pair.fp-st>:nth-child(2){justify-self:end}
+@media (max-width:700px){.cs-pair.fp-st>*{width:100%}}
