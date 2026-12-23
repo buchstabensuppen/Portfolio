@@ -25,3 +25,6 @@
 
 ## Wording
 - When reporting changes to artifacts say "created or updated", never "published".
+
+## Work page footer
+- The script sets an inline height of 96px on `.foot` so the page is long enough for the footer to open. Never override it in CSS (an `!important` height of auto broke the Untitled footer on 22.12.2026).
