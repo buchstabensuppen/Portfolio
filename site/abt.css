@@ -1196,3 +1196,7 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 
 .cs-pair.cm-lh{grid-template-columns:30% 16%;justify-content:end;column-gap:4%;align-items:end;padding-right:clamp(0px,10vw,160px)}
 @media(max-width:760px){.cs-pair.cm-lh{grid-template-columns:56% 34%;padding-right:4%;justify-content:center}}
+
+.cs-objs{position:relative;overflow:visible}
+.cs-objs .cs-ob{position:absolute;margin:0;will-change:transform}
+@media(max-width:700px){.cs-objs .cs-ob{width:44vw!important}}
