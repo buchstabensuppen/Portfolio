@@ -483,7 +483,15 @@ window.CASE_LAYOUTS = {
     "jword"
    ],
    [
+    "full",
+    "door"
+   ],
+   [
     "jmark"
+   ],
+   [
+    "full",
+    "flag"
    ],
    [
     "text",
@@ -492,6 +500,9 @@ window.CASE_LAYOUTS = {
    [
     "text",
     2
+   ],
+   [
+    "jpal"
    ]
   ],
   "intro": {

@@ -8,7 +8,15 @@
    "jword"
   ],
   [
+   "full",
+   "door"
+  ],
+  [
    "jmark"
+  ],
+  [
+   "full",
+   "flag"
   ],
   [
    "text",
@@ -17,6 +25,9 @@
   [
    "text",
    2
+  ],
+  [
+   "jpal"
   ]
  ],
  "intro": {
