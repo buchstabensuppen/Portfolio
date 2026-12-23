@@ -9,6 +9,12 @@
    0
   ],
   [
+   "pair",
+   "re-hunter",
+   "re-courier",
+   "re-hs"
+  ],
+  [
    "two3",
    "re-poster",
    "r re-sm"
@@ -58,6 +64,8 @@
   "re-trolley",
   "re-boxes",
   "re-worker",
-  "re-follow"
+  "re-follow",
+  "re-hunter",
+  "re-courier"
  ]
 }

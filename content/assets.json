@@ -532,5 +532,17 @@
   600,
   400,
   "re-banner-still.jpg"
+ ],
+ "re-hunter": [
+  "re-hunter.jpg",
+  1120,
+  1479,
+  null
+ ],
+ "re-courier": [
+  "re-courier.jpg",
+  1120,
+  1479,
+  null
  ]
 }
