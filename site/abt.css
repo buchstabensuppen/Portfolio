@@ -1129,3 +1129,7 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-pair.sb-hs{align-items:start}
 .cs-pair.sb-hs>:nth-child(2){margin-top:clamp(40px,7vw,110px)}
 @media(max-width:760px){.cs-pair.sb-hs>:nth-child(2){margin-top:clamp(20px,6vw,48px)}}
+
+.cs-two3.re-sm .cs-a{width:clamp(240px,30vw,440px)}
+.cs-two3.re-sm.r{padding-right:clamp(0px,12vw,200px)}
+@media(max-width:760px){.cs-two3.re-sm .cs-a{width:68%}.cs-two3.re-sm.r{padding-right:4%}}

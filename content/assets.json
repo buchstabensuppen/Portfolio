@@ -484,5 +484,17 @@
   2000,
   1336,
   null
+ ],
+ "re-poster": [
+  "re-poster.jpg",
+  1400,
+  2100,
+  null
+ ],
+ "re-cover": [
+  "re-cover.jpg",
+  563,
+  563,
+  null
  ]
 }
