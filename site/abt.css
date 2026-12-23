@@ -1158,3 +1158,7 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-jposts.re-po{width:min(980px,92%);box-sizing:border-box}
 
 .cs-jposts.re-po{margin-left:auto!important;margin-right:auto!important}
+
+.cs-two3.re-jg .cs-a{width:clamp(300px,44vw,640px)}
+.cs-two3.re-jg.r{padding-right:clamp(0px,8vw,130px)}
+@media(max-width:760px){.cs-two3.re-jg .cs-a{width:84%}.cs-two3.re-jg.r{padding-right:4%}}

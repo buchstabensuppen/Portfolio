@@ -798,8 +798,9 @@ window.CASE_LAYOUTS = {
     "re-night"
    ],
    [
-    "full",
-    "re-jungle"
+    "two3",
+    "re-jungle",
+    "r re-jg"
    ],
    [
     "full",
