@@ -97,6 +97,9 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
       jmark: () => {
         const outer = el("section", { class: "cs-sec cs-jms" }), s = el("div", { class: "cs-jl cs-jmark" }); s.innerHTML = '<svg viewBox="340 270 358 540" role="img" aria-label="JUST short logo"><path class="jm-bar" d="M578 285H686V686H578Z" fill="#fff"/><path class="jm-hook" d="M578 686L491 686A22 22 0 0 1 469 664L469 638.5A58.5 58.5 0 1 0 410.5 697L443 697A26 26 0 0 1 469 723L469 796L578 796Z" fill="#00C46D"/></svg>';
         outer.append(s);
+        /* sized in pixels from the stage, so no browser has to resolve percentage heights */
+        const sv = s.querySelector("svg"), fit = () => { const w = s.clientWidth * .2685, h = w * 540 / 358; if (!w) return; sv.style.cssText = "position:absolute;left:50%;top:50%;width:" + w.toFixed(1) + "px;height:" + h.toFixed(1) + "px;margin:" + (-h / 2).toFixed(1) + "px 0 0 " + (-w / 2).toFixed(1) + "px;transform:none;max-height:none"; };
+        fit(); addEventListener("resize", fit); if (window.ResizeObserver) new ResizeObserver(fit).observe(s); requestAnimationFrame(fit);
         const bar = s.querySelector(".jm-bar"), hook = s.querySelector(".jm-hook"), cols = ["#00C46D", "#0064FF", "#FFC852", "#A23EF1", "#FF7A41", "#F3A0D6"];
         let ci = 0; const col = i => { if (i !== ci) { ci = i; hook.style.fill = cols[ci]; } };
         s.addEventListener("click", () => { col((ci + 1) % cols.length); hook.animate([{ transform: hook.style.transform || "none" }, { transform: "translate(0,-14px) scale(1.04,.96)" }, { transform: hook.style.transform || "none" }], { duration: 520, easing: "cubic-bezier(.3,1.5,.5,1)" }); });
