@@ -1,0 +1,74 @@
+{
+  "slug": "fifteen-percent",
+  "curious": [
+    "unusual"
+  ],
+  "title": "15% less",
+  "client": "WOMEN Inc.",
+  "categories": [
+    "campaigns"
+  ],
+  "discipline": "Social Campaign",
+  "year": "2020, 2021",
+  "location": "The Netherlands",
+  "cover": {
+    "src": "images/covers/fifteen-percent.jpg",
+    "ratio": "5:7",
+    "alt": ""
+  },
+  "collaborators": [
+    "Copywriting",
+    "Creative direction",
+    "Film direction"
+  ],
+  "credits": [
+    [
+      "Client",
+      "WOMEN Inc."
+    ],
+    [
+      "Agency",
+      "KesselsKramer"
+    ],
+    [
+      "Art Direction & Design",
+      "Stephanie Lüscher"
+    ],
+    [
+      "Copywriting",
+      "Sophie Rijnaard"
+    ],
+    [
+      "Creative Direction",
+      "Krista Rozema + Rens de Jonge"
+    ],
+    [
+      "Film Direction",
+      "FromForm"
+    ]
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "Challenge",
+      "body": "In 2020, women in the Netherlands still earned 15% less than men. Yet many Dutch CEOs and HR managers didn’t believe the wage gap existed and consequently saw little reason to take action. Together with WOMEN Inc., we set out to make employers part of the solution rather than the problem."
+    },
+    {
+      "type": "text",
+      "heading": "Idea",
+      "body": "You wouldn’t give women 15% less coffee. Then why do you pay them 15% less? We took the wage gap out of the world of statistics and into the everyday workplace. By applying the same percentage to seemingly ordinary situations, we exposed the absurdity of something that had become far too normal."
+    },
+    {
+      "type": "text",
+      "heading": "Execution",
+      "body": "Through a series of short films, GIFs and campaign visuals, we created a world in which women consistently receive 15% less. Less coffee, less lunch, less working material and even less presentation time. Carefully composed scenes, a nostalgic office aesthetic and a touch of dry humour make the inequality immediately visible. The art direction deliberately avoids dramatic imagery, letting the absurdity of each situation speak for itself. In 2021, the wage gap had narrowed to 14%. We updated selected campaign assets accordingly. Slightly less unequal. Just as absurd."
+    }
+  ],
+  "more": [
+    "images/covers/fifteen-percent-wide.jpg"
+  ],
+  "wide": {
+    "src": "images/covers/fifteen-percent-wide.jpg"
+  },
+  "challenge": "How do you make the wage gap impossible to ignore?"
+}

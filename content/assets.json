@@ -394,5 +394,41 @@
   1000,
   1414,
   null
+ ],
+ "fp-office": [
+  "fp-office.jpg",
+  2000,
+  1000,
+  null
+ ],
+ "fp-coffee": [
+  "fp-coffee.jpg",
+  1400,
+  1978,
+  null
+ ],
+ "fp-lunch": [
+  "fp-lunch.jpg",
+  1400,
+  1978,
+  null
+ ],
+ "fp-coffee-anim": [
+  "fp-coffee-anim.gif",
+  480,
+  360,
+  "fp-coffee-anim-still.jpg"
+ ],
+ "fp-sheet1": [
+  "fp-sheet1.gif",
+  380,
+  380,
+  "fp-sheet1-still.jpg"
+ ],
+ "fp-sheet2": [
+  "fp-sheet2.gif",
+  380,
+  380,
+  "fp-sheet2-still.jpg"
  ]
 }

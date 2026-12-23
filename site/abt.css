@@ -1042,3 +1042,16 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-jrow.jr-st>:nth-child(4){margin-top:clamp(70px,10vw,170px)}
 .cs-jrow.jr-st>*{will-change:transform}
 @media (max-width:700px){.cs-jrow.jr-st>*{margin-top:0!important;transform:none!important}}
+
+/* stories: colourful ones on top of the black ones */
+.cs-jrow.jr-st{display:grid;grid-template-columns:1fr 1fr;gap:var(--s2) var(--s1);align-items:start;padding-bottom:0}
+.cs-jrow.jr-st>*{margin:0!important;transform:none}
+.cs-jrow.jr-st .jr-pile{position:relative;padding-bottom:16%}
+.cs-jrow.jr-st .jr-pile>.jr-f{position:relative;z-index:2;width:66%;margin:0!important;flex:none!important;will-change:transform}
+.cs-jrow.jr-st .jr-pile>.jr-b{position:absolute;z-index:1;right:0;top:12%;width:66%;margin:0!important;flex:none!important;will-change:transform}
+@media (max-width:700px){.cs-jrow.jr-st{grid-template-columns:1fr}.cs-jrow.jr-st .jr-pile>.jr-f,.cs-jrow.jr-st .jr-pile>.jr-b{width:74%}}
+
+/* deck rail: thumbnails keep true 16:9, the rail scrolls with the active slide */
+.cs-jdeck .jk-rail{overflow:hidden;justify-content:flex-start;gap:8px}
+.cs-jdeck .jk-th{flex:none;min-height:0;align-items:center}
+.cs-jdeck .jk-th img{height:auto;width:100%;aspect-ratio:16/9;object-fit:cover}

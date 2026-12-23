@@ -2,7 +2,7 @@
 window.App = window.App || {};
 /* Where a picture or film lives: images/<case>/<file>. The file name starts with the case it belongs to. */
 App.img = function (name) {
-  var dirs = [["gz-", "more-green-less-heat"], ["sv-", "stormvloed"], ["sd-", "summer-of-dreams"], ["sc-", "suffrage-cake"], ["kbw-", "kinderboekenweek"], ["ooo-", "out-of-office"], ["fc-", "flat-country"]];
+  var dirs = [["gz-", "more-green-less-heat"], ["sv-", "stormvloed"], ["sd-", "summer-of-dreams"], ["sc-", "suffrage-cake"], ["kbw-", "kinderboekenweek"], ["ooo-", "out-of-office"], ["fc-", "flat-country"], ["fp-", "fifteen-percent"]];
   for (var i = 0; i < dirs.length; i++) if (name.indexOf(dirs[i][0]) === 0) return "images/" + dirs[i][1] + "/" + name;
   return "images/just-identity/" + name;
 };
@@ -53,7 +53,7 @@ App.img = function (name) {
   /* Across borders: which projects belong to which filter. Move a name to change it. */
   App.BORDERS = {
     swiss: ["tibits", "kleine-brunegg", "kolliker-immobilien", "walk-in-closet", "anergo"],
-    dutch: ["flat-country", "nederland-leest", "datamonster", "suffrage-cake", "agom", "kinderboekenweek", "ourdomain", "just-identity", "bevrijdingsfestival", "naturalis-bugs", "hans-brinker", "mytomorrows", "opkop", "stormvloed", "de-sleutels", "naturalis-closed", "out-of-office"],
+    dutch: ["flat-country", "nederland-leest", "datamonster", "suffrage-cake", "fifteen-percent", "agom", "kinderboekenweek", "ourdomain", "just-identity", "bevrijdingsfestival", "naturalis-bugs", "hans-brinker", "mytomorrows", "opkop", "stormvloed", "de-sleutels", "naturalis-closed", "out-of-office"],
     international: ["arte-re", "summer-of-brothers-sisters", "citizenm"]
   };
 

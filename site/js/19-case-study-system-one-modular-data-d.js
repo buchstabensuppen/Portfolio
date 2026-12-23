@@ -32,7 +32,7 @@
     if (p.slug === "just-identity") return JUST.text;
     if (p.slug === "flat-country") return FC.text;
     const t = (p.blocks || []).filter(b => b.type === "text" && b.body).map(b => b.body);
-    const own = { "nederland-leest": [t[0], t[1], t[2]], "arte-re": [t[0], t[1], null], "out-of-office": [t[0], t[1], t[2]], "kinderboekenweek": [t[0], t[1], t[2]], "stormvloed": [t[0], t[1], t[2]], "summer-of-dreams": [t[0], t[1], t[2]], "suffrage-cake": [t[0], t[1], t[2]], "more-green-less-heat": [t[0], t[1], t[2]] }[p.slug] || [];
+    const own = { "nederland-leest": [t[0], t[1], t[2]], "arte-re": [t[0], t[1], null], "out-of-office": [t[0], t[1], t[2]], "kinderboekenweek": [t[0], t[1], t[2]], "stormvloed": [t[0], t[1], t[2]], "summer-of-dreams": [t[0], t[1], t[2]], "suffrage-cake": [t[0], t[1], t[2]], "fifteen-percent": [t[0], t[1], t[2]], "more-green-less-heat": [t[0], t[1], t[2]] }[p.slug] || [];
     return (p.slug === "out-of-office" ? ["Problem", "Solution", "Execution"] : ["Challenge", "Idea", "Execution"]).map((h, i) => [h, own[i] || "To come."]);
   };
   const block = ([h, t]) => el("div", { class: "o-t" }, el("h3", {}, h), el("p", {}, t));
@@ -243,25 +243,31 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
           hd.append(av, el("span", { class: "jg-nm" }, el("b", {}, "JUST"), el("small", {}, "Den Haag")), el("span", { class: "jg-more", "aria-hidden": "true" }, "\u00b7\u00b7\u00b7"));
           const ft = el("div", { class: "jg-ft", "aria-hidden": "true" }); ft.innerHTML = '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#000" stroke-width="1.8"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#000" stroke-width="1.8"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#000" stroke-width="1.8"><path d="M22 3L10 14M22 3l-7 18-5-7-7-5z"/></svg><svg class="jg-bm" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#000" stroke-width="1.8"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>';
           const a = asset(k); a.style.margin = "0";
-          post.append(hd, a, ft, el("div", { class: "jg-meta", "aria-hidden": "true" }, el("p", { class: "jg-likes" }, "Liked by just.agency and 96 others"), el("p", {}, el("b", {}, "just.agency "), "Friday tips"), el("p", { class: "jg-time" }, "Friday")));
+          post.append(hd, a, ft, el("div", { class: "jg-meta", "aria-hidden": "true" }, el("p", { class: "jg-likes" }, "Liked by just.agency and 96 others")));
           sec.append(post);
         });
         return sec;
       },
       jscarf: (k) => el("section", { class: "cs-sec cs-jscarf" }, asset(k)),
       jrow: (cls, ...ks) => {
-        const sec = el("section", { class: "cs-sec cs-jrow " + cls }); ks.forEach(k => { const a = asset(k); a.style.flex = (F[k][1] / F[k][2]).toFixed(3) + " 1 0"; sec.append(a); });
-        if (cls.indexOf("jr-st") >= 0 && !calm) {
-          /* the stories drift at different speeds as you scroll, like a feed moving past */
-          const SP = [-90, 60, -40, 110]; let seen = false, q = 0;
-          const draw = () => {
-            if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
-            const r = sec.getBoundingClientRect(), p = Math.max(0, Math.min(1, 1 - (r.top + r.height / 2 - 56) / (innerHeight - 56 + r.height / 2) * 1)) - .5;
-            [...sec.children].forEach((c, i) => { c.style.transform = "translateY(" + (p * SP[i % 4]).toFixed(1) + "px)"; });
-          };
-          const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
-          addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); requestAnimationFrame(draw);
+        const sec = el("section", { class: "cs-sec cs-jrow " + cls });
+        if (cls.indexOf("jr-st") >= 0) {
+          /* each colourful story sits on top of a black one: only part of the black story shows, so all of them can be big */
+          const piles = [];
+          for (let i = 0; i < ks.length; i += 2) { const pile = el("div", { class: "jr-pile" }), fr = asset(ks[i]), bk = ks[i + 1] ? asset(ks[i + 1]) : null; fr.classList.add("jr-f"); if (bk) { bk.classList.add("jr-b"); pile.append(bk); } pile.append(fr); sec.append(pile); piles.push([fr, bk]); }
+          if (!calm) {
+            let seen = false, q = 0;
+            const draw = () => {
+              if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
+              const r = sec.getBoundingClientRect(), p = Math.max(0, Math.min(1, 1 - (r.top + r.height / 2 - 56) / (innerHeight - 56 + r.height / 2))) - .5;
+              piles.forEach(([f, b], i) => { f.style.transform = "translateY(" + (p * -30).toFixed(1) + "px)"; if (b) b.style.transform = "translateY(" + (p * (i ? 70 : 50)).toFixed(1) + "px)"; });
+            };
+            const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
+            addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); requestAnimationFrame(draw);
+          }
+          return sec;
         }
+        ks.forEach(k => { const a = asset(k); a.style.flex = (F[k][1] / F[k][2]).toFixed(3) + " 1 0"; sec.append(a); });
         return sec;
       },
       jstkpair: (k) => {
@@ -291,7 +297,7 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
           if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
           const r = sec.getBoundingClientRect(), span = r.height - st.offsetHeight, p = span > 0 ? K((-r.top + 56) / span) : 0, t = p * (N - 1);
           sl.forEach((f, i) => { const e = i === 0 ? 1 : E(K(t - (i - 1))); f.style.transform = "translateY(" + ((1 - e) * 100).toFixed(2) + "%)"; f.style.zIndex = i + 1; });
-          const ai = Math.min(N - 1, Math.round(t)); cnt.textContent = (ai + 1) + " / " + N; th.forEach((x, j) => x.classList.toggle("on", j === ai));
+          const ai = Math.min(N - 1, Math.round(t)); cnt.textContent = (ai + 1) + " / " + N; th.forEach((x, j) => x.classList.toggle("on", j === ai)); const ac = th[ai], rl = ac && ac.parentNode; if (rl) rl.scrollTop = Math.max(0, ac.offsetTop - (rl.clientHeight - ac.offsetHeight) / 2);
         };
         const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
         addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); requestAnimationFrame(draw); return sec;

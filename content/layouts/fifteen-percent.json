@@ -1,0 +1,39 @@
+{
+  "blocks": [
+    [
+      "open",
+      "fp-office"
+    ],
+    [
+      "text",
+      0
+    ],
+    [
+      "text",
+      1
+    ],
+    [
+      "trio",
+      "fp-coffee-anim",
+      "fp-sheet1",
+      "fp-sheet2"
+    ],
+    [
+      "text",
+      2
+    ],
+    [
+      "pair",
+      "fp-coffee",
+      "fp-lunch"
+    ]
+  ],
+  "zoom": [
+    "fp-office",
+    "fp-coffee-anim",
+    "fp-sheet1",
+    "fp-sheet2",
+    "fp-coffee",
+    "fp-lunch"
+  ]
+}
