@@ -1325,3 +1325,15 @@ main.cs-page>.cs-room+.cs-rec{--gap:var(--s1)}
 .cs-dsk.calm .cs-dsk-st,.cs-phs.calm .cs-phs-st{position:static;height:auto;padding:0}
 .cs-phs.calm .cs-phs-st{overflow:auto}
 @media(prefers-reduced-motion:reduce){.cs-dsk,.cs-phs{height:auto}.cs-dsk-st,.cs-phs-st{position:static;height:auto}.cs-phs-st{overflow:auto}}
+/* 23.12 modern phone + display mockups */
+.cs-ph{aspect-ratio:414/868;padding:10px;box-sizing:border-box;background:#0a0a0b;border:2px solid #55565b;border-radius:clamp(30px,3.6vw,48px);overflow:visible}
+.cs-ph-s{width:100%;height:100%;overflow:hidden;border-radius:clamp(22px,2.9vw,38px);background:#000;position:relative}
+.cs-ph-i{position:absolute;top:3.1%;left:50%;width:27%;height:3.1%;transform:translateX(-50%);background:#000;border-radius:99px;z-index:2}
+.cs-dsk-w{border:10px solid #0a0a0b;border-radius:18px;box-sizing:border-box;outline:2px solid #55565b;outline-offset:-2px}
+/* 23.12 modern browser bar over recordings (covers baked-in Safari strip: 48/946 of height) */
+.cs-rvw{position:relative;display:block;line-height:0}
+.cs-rvb{position:absolute;left:0;right:0;top:0;height:5.2%;background:#f6f6f7;display:flex;align-items:center;gap:.5%;padding:0 1.6%;box-sizing:border-box;line-height:1;z-index:2;pointer-events:none;font-style:normal}
+.cs-rvb b{width:1%;aspect-ratio:1;border-radius:50%;background:#d2d3d7;display:block;flex:none;margin-right:.35%}
+.cs-rvb u{text-decoration:none;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:34%;height:62%;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#6b6c72;font:500 clamp(5px,.95vw,12px)/1 system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+.cs-recs.sm .cs-rvb u{font-size:clamp(4px,.6vw,8px)}
+.cs-rec .cs-rvw,.cs-recs .cs-rvw{width:100%}
