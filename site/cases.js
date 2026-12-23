@@ -514,6 +514,14 @@ window.CASE_LAYOUTS = {
     2
    ],
    [
+    "full",
+    "slogan1"
+   ],
+   [
+    "full",
+    "slogan2"
+   ],
+   [
     "jtype"
    ],
    [
