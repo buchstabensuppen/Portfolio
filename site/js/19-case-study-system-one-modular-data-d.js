@@ -166,23 +166,20 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         card.append(A, B, sh); lay.append(card);
         const sec = el("section", { class: "cs-sec cs-jfonts" }, el("div", { class: "jf-stick" }, base, ov, lay));
         if (calm) { sec.classList.add("calm"); ov.remove(); lay.remove(); return sec; }
-        const K = x => Math.max(0, Math.min(1, x)), IO = x => x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2, W = 6, T1 = .26, T2 = .31;
+        const K = x => Math.max(0, Math.min(1, x)), IO = x => x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2, W = 6, TF = .74, TC = .80;
         const mk = w => { const x = w.toFixed(2); return "repeating-linear-gradient(90deg,#000 0px " + x + "px,transparent " + x + "px " + W + "px)"; };
         let seen = false, q = 0, cur = -2;
         const draw = () => {
           if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
           const r = sec.getBoundingClientRect(), span = r.height - sec.firstChild.offsetHeight, p = span > 0 ? K((-r.top + 56) / span) : 0;
-          /* phase 1: the card turns */
-          const pc = K(p / T1), f = IO(K((pc - .12) / .76)), wB = W * f;
-          B.style.webkitMaskImage = B.style.maskImage = f <= 0 ? "linear-gradient(#0000,#0000)" : f >= 1 ? "linear-gradient(#000,#000)" : mk(wB);
-          A.style.webkitMaskImage = A.style.maskImage = f >= 1 ? "linear-gradient(#0000,#0000)" : f <= 0 ? "linear-gradient(#000,#000)" : "repeating-linear-gradient(90deg,transparent 0px " + wB.toFixed(2) + "px,#000 " + wB.toFixed(2) + "px " + W + "px)";
-          card.style.transform = "rotateX(" + (6 * Math.sin(Math.PI * pc)).toFixed(2) + "deg) rotateY(" + (-62 + 124 * pc).toFixed(2) + "deg)";
-          sh.style.backgroundPosition = (100 - pc * 100).toFixed(1) + "% 0"; sh.style.opacity = (.5 * Math.sin(Math.PI * pc)).toFixed(3);
-          /* phase 2: card gives way to the film's last frame */
-          lay.style.opacity = (1 - K((p - T1) / (T2 - T1))).toFixed(3); lay.style.visibility = p > T2 ? "hidden" : "visible";
-          /* phase 3: the typefaces */
-          const i = p < T2 ? -1 : Math.min(N - 1, Math.floor(K((p - T2) / (1 - T2)) * N));
+          /* phase 1: the typefaces come in on the film's last frame */
+          const i = p >= TC ? -1 : Math.min(N - 1, Math.floor(K(p / TF) * N));
           if (i !== cur) { cur = i; ov.classList.toggle("on", i >= 0); sl.forEach((d, j) => { d.style.opacity = j === i ? 1 : 0; }); }
+          /* phase 2: the postcard turns to close the block */
+          const pc = K((p - TC) / (1 - TC)), f = IO(K((pc - .12) / .76)), wB = W * f;
+          lay.style.opacity = K((p - TF) / (TC - TF)).toFixed(3); lay.style.visibility = p < TF * .98 ? "hidden" : "visible";
+          card.style.transform = "rotateX(" + (5 * Math.sin(Math.PI * pc)).toFixed(2) + "deg) rotateY(" + (-12 + 192 * IO(K(pc / .92))).toFixed(2) + "deg)";
+          sh.style.backgroundPosition = (100 - pc * 100).toFixed(1) + "% 0"; sh.style.opacity = (.5 * Math.sin(Math.PI * pc)).toFixed(3);
         };
         const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
         addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); requestAnimationFrame(draw); return sec;
