@@ -476,93 +476,16 @@ window.CASE_LAYOUTS = {
  "just-identity": {
   "blocks": [
    [
-    "open",
-    "pile"
-   ],
-   [
     "text",
     0
-   ],
-   [
-    "full",
-    "logo"
-   ],
-   [
-    "pair",
-    "deck",
-    "slide"
    ],
    [
     "text",
     1
    ],
    [
-    "asym",
-    "ask",
-    [
-     "st-do",
-     "hashtag"
-    ]
-   ],
-   [
-    "two3",
-    "j",
-    "r"
-   ],
-   [
-    "detail",
-    "st-yes",
-    "l"
-   ],
-   [
     "text",
     2
-   ],
-   [
-    "bleed",
-    "door"
-   ],
-   [
-    "trio",
-    "v-lasting",
-    "v-sync",
-    "v-process"
-   ],
-   [
-    "two3",
-    "egos",
-    "l"
-   ],
-   [
-    "detail",
-    "tip-mobile",
-    "r"
-   ],
-   [
-    "full",
-    "tips"
-   ],
-   [
-    "seq",
-    [
-     "question",
-     "arrow-purple",
-     "arrow-green",
-     "st-82"
-    ]
-   ],
-   [
-    "pair",
-    "book",
-    "socks"
-   ],
-   [
-    "asym",
-    "stairs",
-    [
-     "flag",
-     "st-smile"
-    ]
    ]
   ],
   "intro": {
