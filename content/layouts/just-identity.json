@@ -1,6 +1,10 @@
 {
   "blocks": [
     [
+      "full",
+      "stickerpile"
+    ],
+    [
       "text",
       0
     ],
@@ -49,10 +53,14 @@
       "slogan1"
     ],
     [
-      "pair",
+      "jbook",
       "book",
-      "poster",
-      "jbp"
+      "hiring.mp4",
+      "hiring.jpg",
+      "Hiring film for JUST"
+    ],
+    [
+      "jlent"
     ],
     [
       "cakes",
@@ -73,15 +81,16 @@
       ]
     ],
     [
+      "full",
+      "stickerpile"
+    ],
+    [
       "detail",
       "stickers",
       "jd-stk"
     ],
     [
       "jstamps"
-    ],
-    [
-      "junite"
     ],
     [
       "jdeck"
@@ -93,12 +102,6 @@
     [
       "full",
       "social2"
-    ],
-    [
-      "jclip",
-      "hiring.mp4",
-      "hiring.jpg",
-      "Hiring film for JUST"
     ],
     [
       "full",

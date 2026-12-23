@@ -476,6 +476,10 @@ window.CASE_LAYOUTS = {
  "just-identity": {
   "blocks": [
    [
+    "full",
+    "stickerpile"
+   ],
+   [
     "text",
     0
    ],
@@ -524,10 +528,14 @@ window.CASE_LAYOUTS = {
     "slogan1"
    ],
    [
-    "pair",
+    "jbook",
     "book",
-    "poster",
-    "jbp"
+    "hiring.mp4",
+    "hiring.jpg",
+    "Hiring film for JUST"
+   ],
+   [
+    "jlent"
    ],
    [
     "cakes",
@@ -548,15 +556,16 @@ window.CASE_LAYOUTS = {
     ]
    ],
    [
+    "full",
+    "stickerpile"
+   ],
+   [
     "detail",
     "stickers",
     "jd-stk"
    ],
    [
     "jstamps"
-   ],
-   [
-    "junite"
    ],
    [
     "jdeck"
@@ -568,12 +577,6 @@ window.CASE_LAYOUTS = {
    [
     "full",
     "social2"
-   ],
-   [
-    "jclip",
-    "hiring.mp4",
-    "hiring.jpg",
-    "Hiring film for JUST"
    ],
    [
     "full",
