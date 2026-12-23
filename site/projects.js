@@ -289,7 +289,7 @@ window.PROJECTS = [
     "location": "The Netherlands",
     "cover": {
       "src": "images/covers/fifteen-percent.jpg",
-      "ratio": "5:7",
+      "ratio": "4:3",
       "alt": ""
     },
     "collaborators": [

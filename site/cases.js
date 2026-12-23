@@ -645,19 +645,25 @@ window.CASE_LAYOUTS = {
     1
    ],
    [
-    "trio",
-    "fp-coffee-anim",
-    "fp-sheet1",
-    "fp-sheet2"
+    "vwide",
+    "1257635718",
+    "",
+    "15% less, the film"
    ],
    [
     "text",
     2
    ],
    [
-    "pair",
+    "trio",
+    "fp-coffee-anim",
     "fp-coffee",
     "fp-lunch"
+   ],
+   [
+    "pair",
+    "fp-sheet1",
+    "fp-sheet2"
    ]
   ],
   "zoom": [
