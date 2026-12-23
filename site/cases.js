@@ -850,13 +850,13 @@ window.CASE_LAYOUTS = {
     0
    ],
    [
+    "text",
+    1
+   ],
+   [
     "rec",
     1,
     "citizenM, screen recording, login"
-   ],
-   [
-    "text",
-    1
    ],
    [
     "recs",
