@@ -652,5 +652,10 @@
   1000,
   687,
   "cm-mock-still.jpg"
+ ],
+ "cm-lobby": [
+  "cm-lobby.jpg",
+  1024,
+  683
  ]
 }

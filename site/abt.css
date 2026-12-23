@@ -1189,3 +1189,7 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-scrub video{display:block;width:min(94vw,1200px,calc((100vh - 48px) * 1.68));height:auto;background:#000}
 .cs-scrub.calm{height:auto}.cs-scrub.calm .cs-scrub-st{position:static;height:auto}
 @media(max-width:700px){.cs-scrub{height:420vh}.cs-scrub video{width:100%}}
+
+.cs-two3.cm-sm .cs-a{width:clamp(260px,32vw,480px)}
+.cs-two3.cm-sm.r{padding-right:clamp(0px,10vw,160px)}
+@media(max-width:760px){.cs-two3.cm-sm .cs-a{width:72%}.cs-two3.cm-sm.r{padding-right:4%}}

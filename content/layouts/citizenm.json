@@ -9,6 +9,11 @@
    0
   ],
   [
+   "two3",
+   "cm-lobby",
+   "r cm-sm"
+  ],
+  [
    "text",
    1
   ],
@@ -45,6 +50,7 @@
  ],
  "zoom": [
   "cm-mock",
+  "cm-lobby",
   "cm-sign",
   "cm-banana",
   "cm-finger",
