@@ -757,12 +757,6 @@ window.CASE_LAYOUTS = {
     0
    ],
    [
-    "pair",
-    "re-hunter",
-    "re-courier",
-    "re-hs"
-   ],
-   [
     "two3",
     "re-poster",
     "r re-sm"
@@ -770,16 +764,6 @@ window.CASE_LAYOUTS = {
    [
     "text",
     1
-   ],
-   [
-    "pair",
-    "re-trolley",
-    "re-boxes",
-    "re-hs"
-   ],
-   [
-    "text",
-    2
    ],
    [
     "vwide",
@@ -800,6 +784,16 @@ window.CASE_LAYOUTS = {
     "ARTE Re:, film 3"
    ],
    [
+    "text",
+    2
+   ],
+   [
+    "pair",
+    "re-hunter",
+    "re-courier",
+    "re-hs"
+   ],
+   [
     "pair",
     "re-worker",
     "re-follow",
@@ -809,12 +803,10 @@ window.CASE_LAYOUTS = {
   "zoom": [
    "re-parent",
    "re-poster",
-   "re-trolley",
-   "re-boxes",
-   "re-worker",
-   "re-follow",
    "re-hunter",
-   "re-courier"
+   "re-courier",
+   "re-worker",
+   "re-follow"
   ]
  }
 };
