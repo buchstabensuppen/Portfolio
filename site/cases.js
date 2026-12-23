@@ -704,6 +704,10 @@ window.CASE_LAYOUTS = {
     1
    ],
    [
+    "full",
+    "sb-street"
+   ],
+   [
     "text",
     2
    ],
@@ -712,10 +716,6 @@ window.CASE_LAYOUTS = {
     "1257653966",
     "",
     "Summer of Brothers & Sisters, the film"
-   ],
-   [
-    "full",
-    "sb-street"
    ],
    [
     "full",
