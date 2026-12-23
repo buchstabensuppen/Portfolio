@@ -798,11 +798,6 @@ window.CASE_LAYOUTS = {
     "re-worker",
     "re-follow",
     "re-hs"
-   ],
-   [
-    "two3",
-    "re-banner",
-    "l re-gif"
    ]
   ],
   "zoom": [
