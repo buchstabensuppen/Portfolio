@@ -1286,3 +1286,5 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-blackhero img{width:min(58vw,720px);height:auto;display:block}
 .cs-blackhero{width:auto!important;margin-left:calc(var(--m,20px)*-1)!important;margin-right:calc(var(--m,20px)*-1)!important}
 .cs-blackhero img{width:min(58vw,720px)!important;max-width:none!important;height:auto!important;flex:none}
+.cs-blackhero{height:min(58vh,520px)!important}
+.cs-blackhero img{width:min(44vw,520px)!important}
