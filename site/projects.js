@@ -143,7 +143,7 @@ window.PROJECTS = [
     "categories": [
       "campaigns"
     ],
-    "discipline": "Naming & Campaign",
+    "discipline": "Campaign",
     "cover": {
       "src": "images/covers/arte-re.gif",
       "ratio": "480:480",

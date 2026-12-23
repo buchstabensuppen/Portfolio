@@ -266,6 +266,22 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         sec.querySelectorAll(".jg-likes").forEach(n => { n.textContent = "Liked by others"; });
         return sec;
       },
+      rewords: () => {
+        const W = ["act", "ply", "port", "gards", "consider"];
+        const sec = el("section", { class: "cs-sec cs-rew", "aria-label": "Re: act, ply, port, gards, consider" });
+        const st = el("div", { class: "rw-st" }), line = el("p", { class: "rw-l", "aria-hidden": "true" }), pre = el("span", { class: "rw-p" }, "Re:"), box = el("span", { class: "rw-s" });
+        const ws = W.map((w, i) => el("span", { class: "rw-w" }, w));
+        ws.forEach(w => box.append(w)); line.append(pre, box); st.append(line); sec.append(st);
+        if (calm || !("IntersectionObserver" in window)) { sec.classList.add("rw-still"); ws.forEach(w => { w.style.transform = "none"; w.style.position = "static"; }); return sec; }
+        let cur = -1;
+        const set = i => { if (i === cur) return; cur = i; ws.forEach((w, k) => { w.style.transform = "translateY(" + (k < i ? -105 : k > i ? 105 : 0) + "%)"; w.style.opacity = k === i ? 1 : 0; }); };
+        set(0);
+        let tick = false;
+        const upd = () => { tick = false; const r = sec.getBoundingClientRect(), total = r.height - innerHeight; const p = total > 0 ? Math.min(.999, Math.max(0, -r.top / total)) : 0; set(Math.floor(p * W.length)); };
+        addEventListener("scroll", () => { if (!tick) { tick = true; requestAnimationFrame(upd); } }, { passive: true });
+        requestAnimationFrame(upd);
+        return sec;
+      },
       fpposts: (cls, ...ks) => {
         const sec = B.jposts("fp-po " + cls, ...ks);
         sec.querySelectorAll(".jg-av").forEach(av => { av.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#000"/><circle cx="16" cy="16" r="4.2" fill="#fff"/></svg>'; });

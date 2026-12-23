@@ -43,3 +43,5 @@
 - Starts automatically with SOUND once about half of the film is in view, pauses when it scrolls away (Vimeo postMessage API: setVolume 1 + play). A click on the film toggles play/pause. Browsers may block autoplay with sound (e.g. Safari); then one click starts it.
 - Same behaviour for all Vimeo blocks (`vmFrame` is the shared helper). Unlisted films need the hash from the embed link.
 - Both trees (site/js and the publish tree index.html) must get the same change.
+
+- ARTE Re: creative element = scroll-driven "Re:" + act/ply/port/gards/consider (brand colours #fa481c, #eeeef1, #001726; Gotham not available, Helvetica Neue Bold stand-in). Only in this case.
