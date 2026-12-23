@@ -521,11 +521,11 @@ window.CASE_LAYOUTS = {
     2
    ],
    [
-    "full",
-    "slogan1"
+    "jask"
    ],
    [
-    "jask"
+    "full",
+    "slogan1"
    ],
    [
     "pair",

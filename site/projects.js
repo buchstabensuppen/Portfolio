@@ -705,7 +705,8 @@ window.PROJECTS = [
     ],
     "more": [
       "media/placeholders/just-identity-2.svg"
-    ]
+    ],
+    "challenge": "How do you turn a creative mentality into a visual identity?"
   },
   {
     "slug": "bevrijdingsfestival",
