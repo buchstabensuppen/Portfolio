@@ -866,3 +866,7 @@ main.cs-page>section.cs-nav{margin-bottom:0!important;margin-top:0!important}
 
 .cs-jstkp .jlp-body{transform:none}
 .cs-jstkp .jlp-body::after{bottom:-3%;height:3%}
+
+/* jmark: svg centred without relying on flex/percent-height resolution (Safari) */
+.cs-jmark svg{position:absolute;left:50%;top:50%;height:72%;width:auto;aspect-ratio:358/540;transform:translate(-50%,-50%);max-height:none}
+
