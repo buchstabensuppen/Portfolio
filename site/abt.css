@@ -1337,3 +1337,20 @@ main.cs-page>.cs-room+.cs-rec{--gap:var(--s1)}
 .cs-rvb u{text-decoration:none;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:34%;height:62%;background:#fff;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#6b6c72;font:500 clamp(5px,.95vw,12px)/1 system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
 .cs-recs.sm .cs-rvb u{font-size:clamp(4px,.6vw,8px)}
 .cs-rec .cs-rvw,.cs-recs .cs-rvw{width:100%}
+/* 23.12 modern phone browser, rounded desktop browsers, tight gaps */
+.cs-ph-s{--pb:#000;--pf:#fff;background:var(--pb)}
+.cs-ph-c{position:absolute;left:0;right:0;top:0;bottom:0;overflow:hidden}
+.cs-ph-b .cs-ph-c{top:6.4%;bottom:14.6%}
+.cs-ph-t{position:absolute;left:0;right:0;top:0;height:6.4%;display:flex;align-items:flex-end;padding:0 0 1.2% 9%;box-sizing:border-box;color:var(--pf);font:600 clamp(9px,.95vw,13px)/1 system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;z-index:1}
+.cs-ph-u{position:absolute;left:0;right:0;bottom:0;height:14.6%;display:flex;justify-content:center;align-items:flex-start;padding-top:2.4%;box-sizing:border-box;background:var(--pb)}
+.cs-ph-u u{text-decoration:none;display:flex;align-items:center;justify-content:center;width:62%;height:44%;border-radius:99px;background:color-mix(in srgb,var(--pf) 14%,transparent);color:var(--pf);font:500 clamp(8px,.85vw,12px)/1 system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;opacity:.92}
+.cs-ph-u s{position:absolute;bottom:3.2%;left:50%;width:34%;height:4%;transform:translateX(-50%);background:var(--pf);border-radius:99px;opacity:.9}
+.cs-rvw{border-radius:12px;overflow:hidden}
+.cs-rvb{background:#0b0b0c!important}
+.cs-rvb b{background:#3b3c40!important}
+.cs-rvb u{background:#1b1c1f!important;color:#8e9097!important}
+.cs-dsk-w{border-radius:22px}
+main.cs-page{--dh:min(calc(min(100vw - 2*var(--m,20px),1100px)/1.6),calc(100vh - 120px));--sd:calc((100vh - var(--dh))/2);--sp:calc((100vh - min(72vh,740px))/2)}
+main.cs-page>section.cs-dsk{margin-top:calc(var(--s1) - var(--sd) - 22px)}
+main.cs-page>section.cs-phs{margin-top:calc(var(--s1) - (var(--sd) - 22px) - (var(--sp) + 22px))}
+main.cs-page>section.cs-phs+section{margin-top:calc(var(--s1) - (var(--sp) - 22px))}
