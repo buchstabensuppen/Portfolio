@@ -3,12 +3,12 @@
  "curious": [
   "favourites"
  ],
- "title": "Arte RE:",
- "client": "Arte TV",
+ "title": "ARTE Re:",
+ "client": "ARTE TV",
  "categories": [
   "campaigns"
  ],
- "discipline": "Campaign",
+ "discipline": "Naming & Campaign",
  "cover": {
   "src": "images/covers/arte-re.jpg",
   "ratio": "563:563",
@@ -17,44 +17,53 @@
  "collaborators": [
   "Creative direction",
   "Copywriting",
-  "Photography",
   "Photography"
  ],
  "credits": [
   [
-   "Design and art direction",
+   "Client",
+   "ARTE TV"
+  ],
+  [
+   "Agency",
+   "KesselsKramer"
+  ],
+  [
+   "Art Direction & Design",
    "Stephanie Lüscher"
   ],
   [
-   "Creative director",
+   "Creative Direction",
    "Gijs van den Berg"
   ],
   [
-   "Copywriter",
+   "Copywriting",
    "Sophie Rijnaard"
   ],
   [
    "Photography",
    "Bastian Thiery + Jan Höfer"
-  ],
-  [
-   "Realised at",
-   "KesselsKramer"
   ]
  ],
  "blocks": [
   {
    "type": "text",
-   "heading": "Arte RE:",
-   "body": "Arte: RE, short for ‘regards’, is a documentary series that sheds light on Europe’s untold stories. Re: offers a fresh look at current events that move Europe in 30 minute episodes."
+   "heading": "Challenge",
+   "body": "ARTE launched a documentary series exploring authentic, intimate and human stories from across Europe. Each 30-minute episode sheds light on the people, perspectives and current events that shape the continent. With such a diverse range of topics, the challenge was to create a recognisable identity that could unite these stories while encouraging viewers to look beyond their own perspectives."
   },
   {
    "type": "text",
-   "heading": "",
-   "body": "In the campaigns that went live over the course of 3 years, we challenge our audience to reconsider their worldview."
+   "heading": "Idea",
+   "body": "Re: is short for regards, but also stands for react, reply and report. More than just a name, Re: is an invitation to reconsider. It reflects the documentary series’ ambition to offer fresh perspectives on familiar subjects and open up conversations around the issues that move Europe. The conversation doesn’t end when the episode does. Through social media, viewers are invited to respond, discuss and explore the featured topics further."
+  },
+  {
+   "type": "text",
+   "heading": "Execution",
+   "body": "Over the course of three years, we developed a series of campaigns that challenged audiences to reconsider their worldview. Rather than reducing Europe to a single narrative, the campaigns embraced its many different realities and perspectives. The name Re: provided a consistent conceptual foundation across the changing subjects, inviting viewers to question their assumptions and take another look. Different stories. Different perspectives. Always a reason to reconsider."
   }
  ],
  "more": [
   "media/placeholders/arte-re-2.svg"
- ]
+ ],
+ "challenge": "How do you make people look twice?"
 }
