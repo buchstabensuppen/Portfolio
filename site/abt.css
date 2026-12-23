@@ -631,3 +631,14 @@ main.cs-page>section.cs-nav{margin-bottom:0!important;margin-top:0!important}
 
 /* Text blocks keep the same rhythm in every case: no full-screen height, no extra padding (also with the big-statement text style ta22). */
 .cs-root.ta22 main.cs-page>section.cs-text{min-height:0;padding-top:0;padding-bottom:0;display:block}
+
+/* JUST logo blocks: black stage, 16:9, vector logo and short mark */
+.cs-jl{position:relative;background:#000;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.cs-jl svg{display:block;width:62%;height:auto;max-height:70%;overflow:visible}
+.cs-jmark svg{width:auto;height:72%;cursor:pointer}
+.cs-jmark{outline-offset:-4px}
+.cs-jl .jl-l{transform-box:fill-box}
+.cs-jmark .jm-bar{transform-box:fill-box;transform-origin:50% 0}
+.cs-jmark .jm-hook{transform-box:fill-box;transform-origin:50% 100%;transition:fill .5s}
+.cs-jmark .jm-hint{position:absolute;left:16px;bottom:12px;margin:0;font-size:12px;color:#fff;opacity:.5}
+@media (hover:none){.cs-jmark .jm-hint{content:"Tap"}}

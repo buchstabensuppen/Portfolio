@@ -480,6 +480,12 @@ window.CASE_LAYOUTS = {
     0
    ],
    [
+    "jword"
+   ],
+   [
+    "jmark"
+   ],
+   [
     "text",
     1
    ],
