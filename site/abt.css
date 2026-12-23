@@ -1228,3 +1228,6 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-url-t{white-space:nowrap}
 
 .cs-url-c{margin-left:-.7em}
+
+.cs-openwin{width:min(100%,1100px);margin-left:auto;margin-right:auto}
+.cs-openwin .cs-ow{margin:0;width:100%}

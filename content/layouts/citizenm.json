@@ -23,6 +23,10 @@
    "citizenm.design"
   ],
   [
+   "openwin",
+   "cm-open"
+  ],
+  [
    "text",
    2
   ],
@@ -123,6 +127,7 @@
   ]
  ],
  "zoom": [
+  "cm-open",
   "cm-mock",
   "cm-lobby",
   "cm-hair",
