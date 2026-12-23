@@ -35,6 +35,12 @@
   ],
   [
    "pair",
+   "re-hunter",
+   "re-courier",
+   "re-hs"
+  ],
+  [
+   "pair",
    "re-trolley",
    "re-boxes",
    "re-hs"
@@ -43,12 +49,6 @@
    "two3",
    "re-poster",
    "r re-sm"
-  ],
-  [
-   "pair",
-   "re-hunter",
-   "re-courier",
-   "re-hs"
   ],
   [
    "pair",
@@ -68,11 +68,11 @@
  ],
  "zoom": [
   "re-parent",
+  "re-hunter",
+  "re-courier",
   "re-trolley",
   "re-boxes",
   "re-poster",
-  "re-hunter",
-  "re-courier",
   "re-worker",
   "re-follow"
  ]
