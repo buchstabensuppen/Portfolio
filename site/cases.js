@@ -757,8 +757,9 @@ window.CASE_LAYOUTS = {
     0
    ],
    [
-    "full",
-    "re-logo"
+    "two3",
+    "re-logo",
+    "r re-lg"
    ],
    [
     "text",

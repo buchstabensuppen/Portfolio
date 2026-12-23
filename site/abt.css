@@ -1139,3 +1139,7 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 @media(max-width:760px){.cs-pair.re-hs>:nth-child(2){margin-top:clamp(20px,6vw,48px)}}
 .cs-two3.re-gif .cs-a{width:clamp(240px,34vw,520px)}
 @media(max-width:760px){.cs-two3.re-gif .cs-a{width:80%}}
+
+.cs-two3.re-lg .cs-a{width:clamp(280px,36vw,540px)}
+.cs-two3.re-lg.r{padding-right:clamp(0px,10vw,160px)}
+@media(max-width:760px){.cs-two3.re-lg .cs-a{width:72%}.cs-two3.re-lg.r{padding-right:4%}}
