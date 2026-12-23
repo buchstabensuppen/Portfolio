@@ -39,7 +39,9 @@
       "Start with logic. End with magic."
     ],
     [
-      "jfonts"
+      "detail",
+      "cardstill",
+      "jd-card"
     ],
     [
       "text",
@@ -78,6 +80,17 @@
       "jlent"
     ],
     [
+      "full",
+      "stickerpile"
+    ],
+    [
+      "jstkpair",
+      "stickers"
+    ],
+    [
+      "jstamps"
+    ],
+    [
       "cakes",
       [
         "ic-infinity.mp4",
@@ -94,17 +107,6 @@
         "ic-arrow.jpg",
         "Arrow, animation"
       ]
-    ],
-    [
-      "full",
-      "stickerpile"
-    ],
-    [
-      "jstkpair",
-      "stickers"
-    ],
-    [
-      "jstamps"
     ],
     [
       "jdeck"

@@ -870,3 +870,27 @@ main.cs-page>section.cs-nav{margin-bottom:0!important;margin-top:0!important}
 /* jmark: svg centred without relying on flex/percent-height resolution (Safari) */
 .cs-jmark svg{position:absolute;left:50%;top:50%;height:72%;width:auto;aspect-ratio:358/540;transform:translate(-50%,-50%);max-height:none}
 
+
+/* laptop: aluminium lid, top view, soft contact shadow */
+.cs-jstkp .jlp-wrap{perspective:none;padding:3% 3% 6%}
+.cs-jstkp .jlp-body{aspect-ratio:1.55;border-radius:2.4% / 3.6%;transform:rotate(-2.2deg);
+ background:linear-gradient(155deg,#eceef0 0%,#d4d6da 38%,#c4c6cb 62%,#d9dbdf 100%);
+ box-shadow:inset 0 0 0 1px rgba(255,255,255,.75),inset 0 0 0 3px rgba(0,0,0,.05),inset 0 -3px 6px rgba(0,0,0,.10),0 1px 2px rgba(0,0,0,.25),0 14px 22px -10px rgba(0,0,0,.38),0 36px 50px -26px rgba(0,0,0,.35)}
+.cs-jstkp .jlp-body::after{display:none}
+.cs-jstkp .jlp-lid{background:none;border-radius:inherit;overflow:hidden}
+.cs-jstkp .jlp-lid::before{content:"";position:absolute;inset:0;background:linear-gradient(112deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 34%,rgba(255,255,255,0) 66%,rgba(255,255,255,.25) 100%);pointer-events:none}
+.cs-jstkp .jlp-hinge{position:absolute;left:6%;right:6%;bottom:0;height:3.4%;background:linear-gradient(#b9bbc0,#9fa1a6);border-radius:0 0 40% 40% / 0 0 100% 100%;opacity:.9}
+.cs-jstkp .jlp-lid img{filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.25))}
+
+/* film + typefaces in one stage */
+.cs-jfilm{height:900vh}
+.cs-jfilm.calm{height:auto}
+.cs-jfilm .jf-stick{overflow:hidden}
+.cs-jfilm .jf-ov{position:absolute;top:0;right:0;width:50%;height:100%;background:#0962f6;opacity:0;pointer-events:none;overflow:hidden}
+.cs-jfilm .jf-ov.on{opacity:1}
+.cs-jfilm .jf-ov.all{width:100%;background:#fff}
+.cs-jfilm .jf-ov .jf-s{position:absolute;inset:0;opacity:0;display:flex;align-items:center;justify-content:center}
+.cs-jfilm .jf-ov .jf-s img{display:block;max-width:86%;max-height:86%;width:auto;height:auto}
+.cs-jfilm.calm .jf-ov{display:none}
+.cs-detail.jd-card .cs-a{width:34%!important;margin-left:auto!important;margin-right:auto!important}
+@media (max-width:700px){.cs-detail.jd-card .cs-a{width:70%!important}}

@@ -514,7 +514,9 @@ window.CASE_LAYOUTS = {
     "Start with logic. End with magic."
    ],
    [
-    "jfonts"
+    "detail",
+    "cardstill",
+    "jd-card"
    ],
    [
     "text",
@@ -553,6 +555,17 @@ window.CASE_LAYOUTS = {
     "jlent"
    ],
    [
+    "full",
+    "stickerpile"
+   ],
+   [
+    "jstkpair",
+    "stickers"
+   ],
+   [
+    "jstamps"
+   ],
+   [
     "cakes",
     [
      "ic-infinity.mp4",
@@ -569,17 +582,6 @@ window.CASE_LAYOUTS = {
      "ic-arrow.jpg",
      "Arrow, animation"
     ]
-   ],
-   [
-    "full",
-    "stickerpile"
-   ],
-   [
-    "jstkpair",
-    "stickers"
-   ],
-   [
-    "jstamps"
    ],
    [
     "jdeck"
