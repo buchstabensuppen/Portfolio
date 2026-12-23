@@ -415,7 +415,7 @@ window.PROJECTS = [
       }
     ],
     "more": [
-      "media/placeholders/summer-of-brothers-sisters-2.svg"
+      "images/covers/summer-of-brothers-sisters-cursor.jpg"
     ],
     "challenge": "How do you capture the chaos of siblinghood?"
   },

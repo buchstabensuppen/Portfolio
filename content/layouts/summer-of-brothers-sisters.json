@@ -2,7 +2,7 @@
  "blocks": [
   [
    "open",
-   "sb-coat-l"
+   "sb-hero"
   ],
   [
    "text",
@@ -17,6 +17,10 @@
    1
   ],
   [
+   "full",
+   "sb-coat-l"
+  ],
+  [
    "trio",
    "sb-coat-p",
    "sb-fridge",
@@ -28,8 +32,8 @@
   ]
  ],
  "zoom": [
-  "sb-coat-l",
   "sb-street",
+  "sb-coat-l",
   "sb-coat-p",
   "sb-fridge",
   "sb-marker"

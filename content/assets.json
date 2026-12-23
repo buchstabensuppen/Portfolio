@@ -466,5 +466,11 @@
   2000,
   1236,
   null
+ ],
+ "sb-hero": [
+  "sb-hero.gif",
+  600,
+  388,
+  "sb-hero-still.jpg"
  ]
 }
