@@ -628,3 +628,6 @@ main.cs-page>section.cs-crumbs{height:0!important;margin:0!important;padding:0!i
 main.cs-page>section.cs-whole{padding-bottom:0!important;margin-bottom:0!important}
 main.cs-page>section.cs-nav{margin-bottom:0!important;margin-top:0!important}
 .cs-whole.nosheet .cs-info{display:none}
+
+/* Text blocks keep the same rhythm in every case: no full-screen height, no extra padding (also with the big-statement text style ta22). */
+.cs-root.ta22 main.cs-page>section.cs-text{min-height:0;padding-top:0;padding-bottom:0;display:block}
