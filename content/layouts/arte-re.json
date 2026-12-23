@@ -2,7 +2,7 @@
  "blocks": [
   [
    "open",
-   "re-parent"
+   "re-logo"
   ],
   [
    "text",
@@ -50,6 +50,10 @@
    "re-worker",
    "re-follow",
    "re-hs"
+  ],
+  [
+   "full",
+   "re-parent"
   ]
  ],
  "zoom": [
