@@ -98,23 +98,37 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         const C = [["#A23EF1", ["Pantone 266C", "Pantone 527U"], "RGB 162/62/241"], ["#FFC852", ["Pantone Yellow 012C", "Pantone Yellow 012U"], "RGB 255/200/82"], ["#FF7A41", ["Pantone 165C", "Pantone 165U"], "RGB 255/122/65"], ["#0064FF", ["Pantone 285C"], "RGB 0/100/255"], ["#00C46D", [], "RGB 0/196/109"], ["#F3A0D6", [], "RGB 243/160/214"]];
         const s = el("section", { class: "cs-sec cs-jpal" }), st = el("div", { class: "jp-stick", role: "img", "aria-label": "JUST colour palette: purple, yellow, orange, blue, green, pink" });
         const T = C.map(([c, n, rgb]) => { const t = el("div", { class: "jp-t" }, el("p", {}, ...n.flatMap(x => [x, el("br")]), rgb)); t.style.background = c; st.append(t); return t; });
+        const I1 = el("img", { class: "jp-i", src: App.img("marks-split.jpg"), alt: "", "aria-hidden": "true" }), I2 = el("img", { class: "jp-i", src: App.img("marks-six.jpg"), alt: "", "aria-hidden": "true" }); if (!calm) st.append(I1, I2);
         s.append(st);
         let seen = false; const L = (a, b, m) => a + (b - a) * m, E = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2, K = x => Math.max(0, Math.min(1, x));
         const draw = () => {
           if (!s.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
           const r = s.getBoundingClientRect(), span = r.height - st.offsetHeight;
-          const p = calm || span <= 0 ? 1 : K(-r.top / span), cols = innerWidth < 700 ? 2 : 3, rows = 6 / cols, m = E(K((p - .74) / .26));
+          const p = calm || span <= 0 ? 1 : K(-r.top / span), cols = innerWidth < 700 ? 2 : 3, rows = 6 / cols, m = E(K((p - .8) / .2));
           const big = Math.min(innerWidth * .05, 60), small = Math.max(12, Math.min(innerWidth * .012, 18));
           T.forEach((t, k) => {
-            const e = calm ? 1 : E(K((p - k * .115) / .115)), cx = k % cols, cy = Math.floor(k / cols);
+            const e = calm ? 1 : E(K((p - .3 - k * .1) / .1)), cx = k % cols, cy = Math.floor(k / cols);
             t.style.left = L(0, cx * 100 / cols, m) + "%"; t.style.top = L(0, cy * 100 / rows, m) + "%"; t.style.width = L(100, 100 / cols, m) + "%"; t.style.height = L(100, 100 / rows, m) + "%";
             t.style.clipPath = "inset(" + (100 * (1 - e)) + "% 0 0 0)"; t.style.fontSize = L(big, small, m) + "px";
           });
+          I1.style.opacity = calm ? 0 : K(1 - (p - .1) / .08); I2.style.opacity = calm ? 0 : Math.min(K((p - .1) / .08), K(1 - (p - .26) / .05));
         };
         let q = 0; const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
         addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); draw(); if (calm) s.classList.add("calm"); return s;
       },
-      jfilm: (src, still, label) => { const v = el("video", { src: App.img(src), poster: App.img(still), playsinline: true, controls: true, preload: "metadata", width: 1600, height: 900, "aria-label": label }); const sec = el("section", { class: "cs-sec cs-film1 cs-jfilm" }, v); if ("IntersectionObserver" in window) { const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) v.pause(); }), { threshold: .1 }); requestAnimationFrame(() => io.observe(v)); } return sec; },
+      jfilm: (src, still, label) => {
+        const v = el("video", { src: App.img(src), poster: App.img(still), playsinline: true, muted: true, preload: "auto", width: 1280, height: 720, "aria-label": label }); v.muted = true;
+        const sec = el("section", { class: "cs-sec cs-jfilm" }, el("div", { class: "jf-stick" }, v));
+        if (calm) { v.controls = true; v.muted = false; sec.classList.add("calm"); return sec; }
+        const K = x => Math.max(0, Math.min(1, x)); let seen = false, q = 0, want = 0;
+        const draw = () => {
+          if (!sec.isConnected) { if (seen) { removeEventListener("scroll", on); removeEventListener("resize", on); } return; } seen = true;
+          const r = sec.getBoundingClientRect(), span = r.height - sec.firstChild.offsetHeight, p = span > 0 ? K((-r.top + 56) / span) : 0;
+          if (v.duration) { const t = p * (v.duration - .05); if (Math.abs(v.currentTime - t) > .01) v.currentTime = t; }
+        };
+        const on = () => { if (!q) q = requestAnimationFrame(() => { q = 0; draw(); }); };
+        addEventListener("scroll", on, { passive: true }); addEventListener("resize", on); v.addEventListener("loadedmetadata", draw); requestAnimationFrame(draw); return sec;
+      },
       emptyplate: (label) => { const s = el("section", { class: "cs-sec cs-empty" }); s.innerHTML = '<div class="ep-bg" role="img" aria-label="' + label + '"><svg viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="270" fill="#f6f2ea"/><circle cx="300" cy="300" r="270" fill="none" stroke="#7a1f2b" stroke-width="6"/><circle cx="300" cy="300" r="176" fill="#fbf8f2" stroke="#d9d2c4" stroke-width="3"/></svg></div><p class="ep-t">That’s all, folks.</p>'; return s; },
       cakes: (...ks) => { const sec = el("section", { class: "cs-sec cs-cakes" }); sec.style.setProperty("--n", ks.length); const io = !calm && "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.play().catch(() => {}); else e.target.pause(); }), { threshold: .3 }) : null; ks.forEach(([src, still, label]) => { const v = el("video", { src: App.img(src), poster: App.img(still), playsinline: true, loop: true, muted: true, preload: "metadata", width: 540, height: 540, "aria-label": label }); v.muted = true; if (calm) v.controls = true; else if (io) io.observe(v); sec.append(v); }); return sec; },
       vwide: (id, hash, label) => { const s = el("section", { class: "cs-sec cs-vimeo cs-vwide" }); const box = el("div", { class: "cs-vbox" }); const f = el("iframe", { src: "https://player.vimeo.com/video/" + id + (hash ? "?h=" + hash + "&" : "?") + "title=0&byline=0&portrait=0&badge=0&loop=1&playsinline=1&api=1&dnt=1", title: label, loading: "lazy", allow: "autoplay; fullscreen; picture-in-picture", allowfullscreen: "" }); box.append(f); if ("IntersectionObserver" in window) new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) { try { f.contentWindow.postMessage(JSON.stringify({ method: "pause" }), "https://player.vimeo.com"); } catch (_) {} } }), { threshold: .1 }).observe(f); s.append(box); return s; },
