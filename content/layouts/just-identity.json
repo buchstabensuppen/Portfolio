@@ -8,9 +8,6 @@
    "jword"
   ],
   [
-   "jpal"
-  ],
-  [
    "detail",
    "door",
    "jd-door"
@@ -19,8 +16,12 @@
    "jmark"
   ],
   [
-   "full",
-   "flag"
+   "jpal"
+  ],
+  [
+   "detail",
+   "flag",
+   "jd-flag"
   ],
   [
    "text",
