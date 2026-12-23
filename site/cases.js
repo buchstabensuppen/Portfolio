@@ -860,12 +860,12 @@ window.CASE_LAYOUTS = {
     1
    ],
    [
-    "text",
-    2
-   ],
-   [
     "urltype",
     "citizenm.design"
+   ],
+   [
+    "text",
+    2
    ],
    [
     "rec",
