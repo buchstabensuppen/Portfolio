@@ -1,0 +1,37 @@
+{
+ "blocks": [
+  [
+   "open",
+   "sb-coat-l"
+  ],
+  [
+   "text",
+   0
+  ],
+  [
+   "full",
+   "sb-street"
+  ],
+  [
+   "text",
+   1
+  ],
+  [
+   "trio",
+   "sb-coat-p",
+   "sb-fridge",
+   "sb-marker"
+  ],
+  [
+   "text",
+   2
+  ]
+ ],
+ "zoom": [
+  "sb-coat-l",
+  "sb-street",
+  "sb-coat-p",
+  "sb-fridge",
+  "sb-marker"
+ ]
+}
