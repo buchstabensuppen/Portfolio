@@ -1242,3 +1242,5 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 .cs-room.calm{background:transparent}.cs-room.calm .cs-rm{mix-blend-mode:normal}
 
 .cs-room{width:100vw;margin-left:calc(50% - 50vw);margin-right:0}
+
+.cs-room{width:auto;margin-left:0;margin-right:0}

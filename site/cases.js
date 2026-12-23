@@ -864,10 +864,6 @@ window.CASE_LAYOUTS = {
     "citizenm.design"
    ],
    [
-    "openwin",
-    "cm-open"
-   ],
-   [
     "text",
     2
    ],
@@ -877,16 +873,14 @@ window.CASE_LAYOUTS = {
     "citizenM, screen recording, login"
    ],
    [
-    "recs",
-    "",
-    [
-     2,
-     "citizenM, screen recording, design for the people"
-    ],
-    [
-     3,
-     "citizenM, screen recording, reading"
-    ]
+    "rec",
+    2,
+    "citizenM, screen recording, design for the people"
+   ],
+   [
+    "rec",
+    3,
+    "citizenM, screen recording, reading"
    ],
    [
     "rec",
@@ -968,7 +962,6 @@ window.CASE_LAYOUTS = {
    ]
   ],
   "zoom": [
-   "cm-open",
    "cm-mock",
    "cm-lobby",
    "cm-hair",
