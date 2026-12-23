@@ -162,6 +162,7 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
         const ov = el("div", { class: "jf-ov", "aria-hidden": "true" }), sl = FT.map((f, i) => { const d = el("div", { class: "jf-s" }, el("img", { src: App.img("ft-" + f[0] + ".svg"), alt: "", width: f[2], height: f[3], loading: "lazy", decoding: "async" })); ov.append(d); return d; });
         const lay = el("div", { class: "jf-lent", role: "img", "aria-label": "Lenticular postcard: Start with logic on one side, End with magic on the other" }), card = el("div", { class: "jx-card" });
         const A = el("img", { class: "jx-a", src: App.img("card-logic.jpg"), alt: "", width: 720, height: 1008, decoding: "async" }), B = el("img", { class: "jx-b", src: App.img("card-magic.jpg"), alt: "", width: 720, height: 1008, decoding: "async" }), sh = el("div", { class: "jx-sheen" });
+        for (let e = 1; e <= 7; e++) { const d = el("div", { class: "jx-edge" }); d.style.transform = "translateZ(" + (-e * 1.1).toFixed(1) + "px)"; card.append(d); }
         card.append(A, B, sh); lay.append(card);
         const sec = el("section", { class: "cs-sec cs-jfonts" }, el("div", { class: "jf-stick" }, base, ov, lay));
         if (calm) { sec.classList.add("calm"); ov.remove(); lay.remove(); return sec; }
@@ -175,7 +176,7 @@ const vmFrame = (id, hash, label) => { const f = el("iframe", { src: "https://pl
           const pc = K(p / T1), f = IO(K((pc - .12) / .76)), wB = W * f;
           B.style.webkitMaskImage = B.style.maskImage = f <= 0 ? "linear-gradient(#0000,#0000)" : f >= 1 ? "linear-gradient(#000,#000)" : mk(wB);
           A.style.webkitMaskImage = A.style.maskImage = f >= 1 ? "linear-gradient(#0000,#0000)" : f <= 0 ? "linear-gradient(#000,#000)" : "repeating-linear-gradient(90deg,transparent 0px " + wB.toFixed(2) + "px,#000 " + wB.toFixed(2) + "px " + W + "px)";
-          card.style.transform = "rotateY(" + (-24 + 48 * pc).toFixed(2) + "deg)";
+          card.style.transform = "rotateX(" + (6 * Math.sin(Math.PI * pc)).toFixed(2) + "deg) rotateY(" + (-62 + 124 * pc).toFixed(2) + "deg)";
           sh.style.backgroundPosition = (100 - pc * 100).toFixed(1) + "% 0"; sh.style.opacity = (.5 * Math.sin(Math.PI * pc)).toFixed(3);
           /* phase 2: card gives way to the film's last frame */
           lay.style.opacity = (1 - K((p - T1) / (T2 - T1))).toFixed(3); lay.style.visibility = p > T2 ? "hidden" : "visible";
