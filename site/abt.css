@@ -1231,3 +1231,14 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 
 .cs-openwin{width:min(100%,1100px);margin-left:auto;margin-right:auto}
 .cs-openwin .cs-ow{margin:0;width:100%}
+
+.cs-room{margin-left:calc(var(--m,20px)*-1);margin-right:calc(var(--m,20px)*-1);background:#000}
+.cs-room .cs-rm{mix-blend-mode:screen;transform:translate3d(0,12vh,0) scale(.55);transition:opacity .35s ease,transform .8s cubic-bezier(.2,1.5,.3,1);animation:csbob 3.4s ease-in-out infinite alternate}
+.cs-room .cs-rm.on{transform:none}
+.cs-room .cs-rm:nth-child(2n){animation-duration:4.1s;animation-delay:-1s}
+.cs-room .cs-rm:nth-child(3n){animation-duration:3.1s;animation-delay:-2s}
+@keyframes csbob{from{translate:0 -.8vh}to{translate:0 .8vh}}
+@media(prefers-reduced-motion:reduce){.cs-room .cs-rm{animation:none}}
+.cs-room.calm{background:transparent}.cs-room.calm .cs-rm{mix-blend-mode:normal}
+
+.cs-room{width:100vw;margin-left:calc(50% - 50vw);margin-right:0}
