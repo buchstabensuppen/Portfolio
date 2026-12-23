@@ -794,12 +794,6 @@ window.CASE_LAYOUTS = {
    ],
    [
     "pair",
-    "re-trolley",
-    "re-boxes",
-    "re-hs"
-   ],
-   [
-    "pair",
     "re-worker",
     "re-follow",
     "re-hs"
@@ -807,19 +801,12 @@ window.CASE_LAYOUTS = {
    [
     "full",
     "re-parent"
-   ],
-   [
-    "two3",
-    "re-banner",
-    "l re-gif"
    ]
   ],
   "zoom": [
    "re-parent",
    "re-hunter",
    "re-courier",
-   "re-trolley",
-   "re-boxes",
    "re-poster",
    "re-worker",
    "re-follow"
