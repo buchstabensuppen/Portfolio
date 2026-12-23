@@ -1307,3 +1307,7 @@ main.cs-page>.cs-sec:first-child:not(.cs-blackhero) :is(.cs-a,.cs-open,.cs-full,
 .cs-rec.p64r{width:min(64%,800px);margin-left:auto;margin-right:0}
 .cs-recs.sm.r{margin-left:auto;margin-right:0;width:min(66%,820px)}
 @media(max-width:760px){.cs-rec.p58l,.cs-rec.p50r,.cs-rec.p50l,.cs-rec.p64r,.cs-recs.sm.r{width:100%}}
+/* 23.12 room tail + video 1 full */
+.cs-room{margin-bottom:-14vh}
+main.cs-page>.cs-room+.cs-rec{--gap:var(--s1)}
+.cs-rec.pfull{width:100%;margin-left:0;margin-right:0}
