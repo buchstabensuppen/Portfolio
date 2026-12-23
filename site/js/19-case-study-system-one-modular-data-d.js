@@ -32,7 +32,7 @@
     if (p.slug === "just-identity") return JUST.text;
     if (p.slug === "flat-country") return FC.text;
     const t = (p.blocks || []).filter(b => b.type === "text" && b.body).map(b => b.body);
-    const own = { "nederland-leest": [t[0], t[1], t[2]], "arte-re": [t[0], t[1], null], "out-of-office": [t[0], t[1], t[2]], "kinderboekenweek": [t[0], t[1], t[2]], "stormvloed": [t[0], t[1], t[2]], "summer-of-dreams": [t[0], t[1], t[2]], "suffrage-cake": [t[0], t[1], t[2]], "fifteen-percent": [t[0], t[1], t[2]], "more-green-less-heat": [t[0], t[1], t[2]] }[p.slug] || [];
+    const own = { "nederland-leest": [t[0], t[1], t[2]], "arte-re": [t[0], t[1], null], "out-of-office": [t[0], t[1], t[2]], "kinderboekenweek": [t[0], t[1], t[2]], "stormvloed": [t[0], t[1], t[2]], "summer-of-dreams": [t[0], t[1], t[2]], "suffrage-cake": [t[0], t[1], t[2]], "fifteen-percent": [t[0], t[1], t[2]], "summer-of-brothers-sisters": [t[0], t[1], t[2]], "more-green-less-heat": [t[0], t[1], t[2]] }[p.slug] || [];
     return (p.slug === "out-of-office" ? ["Problem", "Solution", "Execution"] : ["Challenge", "Idea", "Execution"]).map((h, i) => [h, own[i] || "To come."]);
   };
   const block = ([h, t]) => el("div", { class: "o-t" }, el("h3", {}, h), el("p", {}, t));

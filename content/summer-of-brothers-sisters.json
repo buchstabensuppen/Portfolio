@@ -6,62 +6,66 @@
   "behind"
  ],
  "title": "Summer of Brothers & Sisters",
- "client": "Arte TV",
+ "client": "ARTE TV",
  "categories": [
   "campaigns"
  ],
- "discipline": "Campaign, analog photography",
+ "discipline": "Campaign",
  "cover": {
   "src": "images/covers/summer-of-brothers-sisters.jpg",
   "ratio": "835:540",
   "alt": "Summer of Brothers & Sisters"
  },
  "collaborators": [
-  "Creative direction",
-  "Creative direction",
   "Copywriting",
+  "Creative direction",
   "Photography and film"
  ],
  "credits": [
   [
-   "Design and art direction",
+   "Client",
+   "ARTE TV"
+  ],
+  [
+   "Agency",
+   "KesselsKramer"
+  ],
+  [
+   "Art Direction & Design",
    "Stephanie Lüscher"
   ],
   [
-   "Creative directors",
+   "Creative Direction",
    "Maartje Slijpens + Gijs van den Berg"
   ],
   [
-   "Copywriter",
+   "Copywriting",
    "Brenda Waegemaekers"
   ],
   [
-   "Photography and film",
+   "Photography & Film",
    "Daniel Gebhart"
-  ],
-  [
-   "Realised at",
-   "KesselsKramer"
   ]
  ],
  "blocks": [
   {
    "type": "text",
-   "heading": "Summer of Brothers & Sisters",
-   "body": "Venus & Serena, William & Harry and Beyoncé & Solange all star in ARTE’s ‘Summer of Brothers & Sisters’. Brothers and sisters are often portrayed in a harmonious manner. How can we create a campaign that promotes the programming theme, while staying true to what actually goes down within the family sphere?"
+   "heading": "Challenge",
+   "body": "From Venus and Serena to William and Harry, Beyoncé and Solange, ARTE’s Summer of Brothers & Sisters explored the fascinating relationships between famous siblings. While brothers and sisters are often portrayed in a harmonious light, anyone who grew up with a sibling knows that reality looks a little different. Our challenge was to promote ARTE’s summer programming while staying true to what actually goes on behind closed family doors."
   },
   {
    "type": "text",
-   "heading": "",
-   "body": "In the campaign we see young kids jump from innocence to guilt in the blink of an eye. To trigger a sense of childhood nostalgia we captured all visuals through analog photography and a camcorder."
+   "heading": "Idea",
+   "body": "Nobody gets under your skin quite like your own sibling. Rather than romanticising the sibling bond, we celebrated its wonderfully contradictory nature. The love, the rivalry, the mischief and the ability to switch from innocent angel to guilty accomplice in the blink of an eye. By focusing on recognisable childhood moments, we turned a programming theme about famous siblings into something deeply familiar to anyone with a brother or sister."
   },
   {
    "type": "text",
-   "heading": "",
-   "body": "The warm, messy home video aesthetic takes you back to simpler times at your family home, but mostly: to that one sibling who always got under your skin."
+   "heading": "Execution",
+   "body": "To capture the unfiltered spirit of childhood, we shot the campaign using analogue photography and a camcorder. Imperfect framing, warm colours and a nostalgic home-video aesthetic give the visuals the feeling of rediscovered family memories rather than a polished advertising campaign. The result takes you back to simpler times, to your childhood home and, most importantly, to that one sibling who always knew exactly how to annoy you."
   }
  ],
  "more": [
   "media/placeholders/summer-of-brothers-sisters-2.svg"
- ]
+ ],
+ "challenge": "How do you capture the chaos of siblinghood?"
 }
