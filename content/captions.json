@@ -125,5 +125,15 @@
  "cm-lobby": "citizenM, lobby",
  "cm-hair": "citizenM, shhh... the hairdryer is hiding",
  "cm-open": "citizenM, design philosophy, brand guidelines",
- "cm-shot": "citizenM, the design experience is built around you, the designer"
+ "cm-shot": "citizenM, the design experience is built around you, the designer",
+ "dm-box": "Mijn lieve Datamonster, the game box",
+ "dm-boxopen": "The game box, opened",
+ "dm-boxcontent": "Inside the box",
+ "dm-flat": "Box, key visual postcard, data cards and eye discs",
+ "dm-eyes1": "Laser-cut eyes",
+ "dm-eyes2": "Laser-cut eyes, close up",
+ "dm-kid1": "Building a datamonster",
+ "dm-kid2": "Building a datamonster, step by step",
+ "dm-cards": "Data cards and eye discs",
+ "dm-boxback": "The game box, back"
 }

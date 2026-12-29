@@ -1368,3 +1368,16 @@ main.cs-page>section.cs-phs+section{margin-top:calc(var(--s1) - (var(--sp) - 22p
 .cs-ph-i{top:2.6%;height:2.7%;width:25%}
 /* recordings: nicer arrangement, no empty left corner on the small pair */
 .cs-recs.sm.r{margin-left:0;margin-right:0;width:100%}
+
+/* 29.12 Datamonster */
+.dm-head video{width:100%;height:100%;object-fit:cover;object-position:50% 38%;display:block}
+.dm-kv{display:flex;gap:var(--s1,48px);align-items:flex-start;justify-content:center}
+.dm-kv video{display:block;height:auto;min-width:0}
+.dm-kv .k45{flex:.8 1 0;aspect-ratio:4/5}
+.dm-kv .k916{flex:.5625 1 0;aspect-ratio:9/16}
+.dm-eyes{background:#00248c;width:auto!important;margin-left:calc(var(--m,20px)*-1)!important;margin-right:calc(var(--m,20px)*-1)!important;padding:clamp(48px,9vw,120px) var(--m,20px)}
+.dm-eg{display:grid;grid-template-columns:repeat(4,1fr);gap:0;max-width:1400px;margin:0 auto}
+.dm-e{aspect-ratio:1;overflow:hidden}
+.dm-e video{width:100%;height:100%;display:block;will-change:transform}
+@media(max-width:760px){.dm-eg{grid-template-columns:repeat(2,1fr)}.dm-kv{gap:16px}}
+@media(max-width:760px){.dm-head video{object-position:30% 40%}}

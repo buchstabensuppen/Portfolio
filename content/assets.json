@@ -672,5 +672,65 @@
   "cm-shot.jpg",
   1600,
   918
+ ],
+ "dm-box": [
+  "dm-box.jpg",
+  2000,
+  1334,
+  null
+ ],
+ "dm-boxopen": [
+  "dm-boxopen.jpg",
+  2000,
+  1334,
+  null
+ ],
+ "dm-boxcontent": [
+  "dm-boxcontent.jpg",
+  2000,
+  1334,
+  null
+ ],
+ "dm-flat": [
+  "dm-flat.jpg",
+  2000,
+  1334,
+  null
+ ],
+ "dm-eyes1": [
+  "dm-eyes1.jpg",
+  2000,
+  1334,
+  null
+ ],
+ "dm-eyes2": [
+  "dm-eyes2.jpg",
+  2000,
+  1334,
+  null
+ ],
+ "dm-kid1": [
+  "dm-kid1.jpg",
+  2000,
+  1334,
+  null
+ ],
+ "dm-kid2": [
+  "dm-kid2.jpg",
+  2000,
+  1334,
+  null
+ ],
+ "dm-cards": [
+  "dm-cards.jpg",
+  2000,
+  1334,
+  null
+ ],
+ "dm-boxback": [
+  "dm-boxback.jpg",
+  2000,
+  1334,
+  null
  ]
 }

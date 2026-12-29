@@ -167,6 +167,18 @@ window.PROJECTS = [
       [
         "Graphic Design",
         "Stephan Keizer"
+      ],
+      [
+        "Photography",
+        "Mike Buiseveld + Justina Nekrašaitė"
+      ],
+      [
+        "Print",
+        "Pantheon Drukkers"
+      ],
+      [
+        "Web Development",
+        "Tizian Fendt"
       ]
     ],
     "challenge": "How do you turn data into a character?"
