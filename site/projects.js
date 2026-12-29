@@ -141,7 +141,7 @@ window.PROJECTS = [
       }
     ],
     "more": [
-      "media/placeholders/datamonster-2.svg"
+      "images/covers/datamonster-cursor.jpg"
     ],
     "cover": {
       "src": "images/covers/datamonster.jpg",

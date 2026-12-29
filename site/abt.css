@@ -1370,7 +1370,7 @@ main.cs-page>section.cs-phs+section{margin-top:calc(var(--s1) - (var(--sp) - 22p
 .cs-recs.sm.r{margin-left:0;margin-right:0;width:100%}
 
 /* 29.12 Datamonster */
-.dm-head video{width:100%;height:100%;object-fit:cover;object-position:50% 38%;display:block}
+.dm-head img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}.dm-head video{width:100%;height:100%;object-fit:cover;object-position:50% 38%;display:block}
 .dm-kv{display:flex;gap:var(--s1,48px);align-items:flex-start;justify-content:center}
 .dm-kv video{display:block;height:auto;min-width:0}
 .dm-kv .k45{flex:.8 1 0;aspect-ratio:4/5}
@@ -1380,4 +1380,4 @@ main.cs-page>section.cs-phs+section{margin-top:calc(var(--s1) - (var(--sp) - 22p
 .dm-e{aspect-ratio:1;overflow:hidden}
 .dm-e video{width:100%;height:100%;display:block;will-change:transform}
 @media(max-width:760px){.dm-eg{grid-template-columns:repeat(2,1fr)}.dm-kv{gap:16px}}
-@media(max-width:760px){.dm-head video{object-position:30% 40%}}
+@media(max-width:760px){.dm-head img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}.dm-head img{object-position:30% 40%}}
