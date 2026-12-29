@@ -144,7 +144,7 @@ window.PROJECTS = [
       "images/covers/datamonster-cursor.jpg"
     ],
     "cover": {
-      "src": "images/covers/datamonster.jpg",
+      "src": "images/covers/datamonster.gif",
       "ratio": "429:540",
       "alt": "Mijn lieve Datamonster"
     },

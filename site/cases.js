@@ -1021,6 +1021,14 @@ window.CASE_LAYOUTS = {
     "dmkv"
    ],
    [
+    "dmwide",
+    "dm-hall"
+   ],
+   [
+    "dmwide",
+    "dm-card"
+   ],
+   [
     "dmeyes"
    ],
    [
