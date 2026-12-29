@@ -1296,8 +1296,8 @@ main.cs-page>section.cs-text+section.cs-zzz{--gap:calc(var(--s3)*1.5)}
 main.cs-page>:is(.cs-rec,.cs-recs,.cs-two3)+:is(.cs-rec,.cs-recs,.cs-two3){--gap:var(--s1)}
 @media(prefers-reduced-motion:reduce){.cs-lap{height:100vh}}
 /* 23.12 all case header images share one height: --hh (guideline: DECISIONS.md "Header height") */
-main.cs-page{--hh:min(58vh,520px)}
-@media(max-width:760px){main.cs-page{--hh:70vw}}
+main.cs-page{--hh:min(72vh,720px)}
+@media(max-width:760px){main.cs-page{--hh:95vw}}
 main.cs-page>.cs-sec:first-child,main.cs-page>.sv-dotanchor+.cs-sec{height:var(--hh)!important;min-height:0!important;overflow:hidden;aspect-ratio:auto!important}
 main.cs-page>.cs-sec:first-child:not(.cs-blackhero) :is(.cs-a,.cs-open,.cs-full,.media,figure,img,video),main.cs-page>.sv-dotanchor+.cs-sec :is(.cs-a,.cs-open,.cs-full,.media,figure,img,video){height:100%!important;width:100%!important;max-height:none!important;aspect-ratio:auto!important;object-fit:cover;object-position:center}
 /* 23.12 smaller recordings: staggered left / right */
