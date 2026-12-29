@@ -117,13 +117,29 @@ window.PROJECTS = [
     "slug": "datamonster",
     "curious": [],
     "title": "Mijn lieve Datamonster",
-    "client": "",
+    "client": "Stichting Toekomstbeeld der Techniek, Rudy van Belkom",
     "categories": [
       "campaigns",
       "pocket"
     ],
-    "discipline": "",
-    "blocks": [],
+    "discipline": "Visual Identity, Campaign & Educational Experience",
+    "blocks": [
+      {
+        "type": "text",
+        "heading": "Challenge",
+        "body": "Every time we go online, we leave behind traces of personal data. But what happens to that information is largely invisible, especially to children.\n\nFor Mijn lieve Datamonster, a theatre production for young audiences, the challenge was to translate complex concepts around data, technology and digital privacy into a visual language that children could immediately understand."
+      },
+      {
+        "type": "text",
+        "heading": "Idea",
+        "body": "What if the internet's appetite for our personal data took the shape of a monster?\n\nWe turned an abstract digital phenomenon into a tangible character. A playful, slightly unsettling monster that grows with every piece of information we share online.\n\nRather than presenting technology as something purely good or bad, the monster embodies our complicated relationship with the digital world. Fascinating, friendly and a little frightening at the same time."
+      },
+      {
+        "type": "text",
+        "heading": "Execution",
+        "body": "I developed a colourful visual universe around the Datamonster, combining expressive typography, playful 3D characters and animation with visual references to the digital world.\n\nBeyond the theatre production, we extended this universe into an interactive educational game for schools, allowing children to explore the world of data and digital privacy through play.\n\nFrom the stage to the classroom, the visual world makes an invisible subject tangible and creates a starting point for conversations about our digital lives."
+      }
+    ],
     "more": [
       "media/placeholders/datamonster-2.svg"
     ],
@@ -131,7 +147,29 @@ window.PROJECTS = [
       "src": "images/covers/datamonster.jpg",
       "ratio": "429:540",
       "alt": "Mijn lieve Datamonster"
-    }
+    },
+    "collaborators": [
+      "Art direction"
+    ],
+    "credits": [
+      [
+        "Client",
+        "Stichting Toekomstbeeld der Techniek, Rudy van Belkom"
+      ],
+      [
+        "Art Direction",
+        "Stephanie Lüscher"
+      ],
+      [
+        "Animation",
+        "Madison Arias"
+      ],
+      [
+        "Graphic Design",
+        "Stephan Keizer"
+      ]
+    ],
+    "challenge": "How do you turn data into a character?"
   },
   {
     "slug": "arte-re",

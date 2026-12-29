@@ -1298,8 +1298,8 @@ main.cs-page>:is(.cs-rec,.cs-recs,.cs-two3)+:is(.cs-rec,.cs-recs,.cs-two3){--gap
 /* 23.12 all case header images share one height: --hh (guideline: DECISIONS.md "Header height") */
 main.cs-page{--hh:min(58vh,520px)}
 @media(max-width:760px){main.cs-page{--hh:70vw}}
-main.cs-page>.cs-sec:first-child{height:var(--hh)!important;min-height:0!important;overflow:hidden;aspect-ratio:auto!important}
-main.cs-page>.cs-sec:first-child:not(.cs-blackhero) :is(.cs-a,.cs-open,.cs-full,.media,figure,img,video){height:100%!important;width:100%!important;max-height:none!important;aspect-ratio:auto!important;object-fit:cover;object-position:center}
+main.cs-page>.cs-sec:first-child,main.cs-page>.sv-dotanchor+.cs-sec{height:var(--hh)!important;min-height:0!important;overflow:hidden;aspect-ratio:auto!important}
+main.cs-page>.cs-sec:first-child:not(.cs-blackhero) :is(.cs-a,.cs-open,.cs-full,.media,figure,img,video),main.cs-page>.sv-dotanchor+.cs-sec :is(.cs-a,.cs-open,.cs-full,.media,figure,img,video){height:100%!important;width:100%!important;max-height:none!important;aspect-ratio:auto!important;object-fit:cover;object-position:center}
 /* 23.12 smaller recordings: staggered left / right */
 .cs-rec.p58l{width:min(58%,720px);margin-left:0;margin-right:auto}
 .cs-rec.p50r{width:min(50%,620px);margin-left:auto;margin-right:0}
@@ -1355,3 +1355,16 @@ main.cs-page>section.cs-dsk{margin-top:calc(var(--s1) - var(--sd) - 22px)}
 main.cs-page>section.cs-phs{margin-top:calc(var(--s1) - (var(--sd) - 22px) - (var(--sp) + 22px))}
 main.cs-page>section.cs-phs+section{margin-top:calc(var(--s1) - (var(--sp) - 22px))}
 .cs-room .cs-rm,.cs-room .cs-rm :is(img,video,picture){border-radius:18px;overflow:hidden}
+/* 29.12 phone: tighter, realistic */
+.cs-ph{padding:6px;border-width:1.5px}
+.cs-ph-b .cs-ph-c{top:5.4%;bottom:9.2%}
+.cs-ph-b .cs-ph-c img{height:100%!important;width:100%!important;object-fit:cover}
+.cs-ph-t{height:5.4%;justify-content:space-between;padding:0 8% 0.8% 10%}
+.cs-ph-t i{display:flex;gap:4px;align-items:flex-end;font-style:normal}
+.cs-ph-t svg{height:clamp(8px,.85vw,11px);width:auto;display:block;fill:var(--pf)}
+.cs-ph-u{height:9.2%;padding-top:1.2%}
+.cs-ph-u u{height:46%;width:58%}
+.cs-ph-u s{bottom:1.6%}
+.cs-ph-i{top:2.6%;height:2.7%;width:25%}
+/* recordings: nicer arrangement, no empty left corner on the small pair */
+.cs-recs.sm.r{margin-left:0;margin-right:0;width:100%}
