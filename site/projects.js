@@ -165,7 +165,7 @@ window.PROJECTS = [
         "Madison Arias"
       ],
       [
-        "Graphic Design",
+        "Graphic Support",
         "Stephan Keizer"
       ],
       [
