@@ -54,3 +54,8 @@ All case pages share one header image height: `--hh` on `main.cs-page` = `min(72
 
 ## Social posts (29.12.2026)
 Every social post mockup on the site uses the 4:5 format for its media (video or image): the post mockups in cases and the post cards in the Datamonster scrollytelling. Icons under a post are always the standard set: heart, comment bubble, paper plane. No other post ratio (1:1, 16:9, 9:16) is used inside a post mockup.
+
+## GitHub (30.12.2026)
+- Everything goes to GitHub, after every round: site, content, docs and the publish tree (publish/pub27: index.html + abt.css of the draft artifact; its images are the same files as in site/images).
+- Check after every push: `git ls-remote origin main` equals `git rev-parse HEAD`.
+- Not pushed on purpose: Jubel.otf (trial licence) until it is licensed.
