@@ -12,7 +12,7 @@ window.PROJECTS = [
     "title": "Greetings from a flat country",
     "client": "Self-initiated",
     "categories": [
-      "campaigns",
+      "branding",
       "pocket"
     ],
     "discipline": "Personal project, photography",
@@ -117,27 +117,27 @@ window.PROJECTS = [
     "slug": "datamonster",
     "curious": [],
     "title": "Mijn lieve Datamonster",
-    "client": "Stichting Toekomstbeeld der Techniek, Rudy van Belkom",
+    "client": "Stichting Toekomstbeeld der Techniek",
     "categories": [
       "campaigns",
-      "pocket"
+      "branding"
     ],
     "discipline": "Visual Identity, Campaign, Educational Game",
     "blocks": [
       {
         "type": "text",
         "heading": "Challenge",
-        "body": "Stichting Toekomstbeeld der Techniek wanted to develop a theatre production that introduces children to the world of data and digital privacy. But how do you explain something as abstract and invisible as the internet’s appetite for our personal information to a young audience? My challenge was to create a visual world that makes this complex subject tangible, engaging and accessible to children."
+        "body": "Stichting Toekomstbeeld der Techniek wanted to develop a theatre production that introduces children to the world of data and artificial intelligence. The story explores what happens when a seemingly helpful personal AI assistant learns so much about us that it begins to influence our lives.\n\nStarring actress Victoria Koblenko and AI expert Rudy van Belkom, the production encourages children to question their relationship with technology and discover how they can stay in control of their personal data.\n\nMy challenge was to create a visual world that makes this complex and largely invisible subject tangible, engaging and accessible to a young audience."
       },
       {
         "type": "text",
         "heading": "Idea",
-        "body": "A monster made entirely of eyes. The Datamonster gives a face to the invisible digital world that is constantly watching us. Playful yet slightly unsettling, the character grows with the information we share online. The eyes became the central visual element of an identity that balances curiosity, humour and a little discomfort, turning an abstract subject into something children can relate to."
+        "body": "A monster made entirely of eyes.\n\nThe title Mijn lieve Datamonster (My Dear Data Monster) captures the contradictory relationship we have with technology. An AI assistant can be helpful, comforting and even feel like a friend. Yet the more we share, the more it knows about us.\n\nThis contradiction became the foundation of the visual concept. A monster that is both lovable and unsettling, made entirely of eyes that are constantly watching. The eyes symbolise the collection of personal data, while the playful character makes the subject approachable for children.\n\nRather than frightening children away from technology, the visual world encourages them to approach it with curiosity and a healthy sense of critical thinking."
       },
       {
         "type": "text",
         "heading": "Execution",
-        "body": "Starting with the main key visual, I developed a visual universe in which the eyes became a recurring graphic element. They found their way onto the theatre stage, into the website, campaign visuals and animations. The concept also extended into a physical educational game for schools, where children can build their own Datamonster and explore the world of data through play. What started as a visual identity for a theatre production grew into an educational experience that extends far beyond the stage."
+        "body": "I developed a colourful and flexible visual universe around the Datamonster. The eyes became the central visual element, finding their way into the main key visual, campaign animations, website and onto the theatre stage itself.\n\nThe concept also extended into a physical educational game for schools. By making choices about which personal information to share and which to keep private, children gradually build their own Datamonster. The more data they share, the bigger their monster becomes.\n\nWhat started as a visual world for a theatre production grew into a broader educational experience, connecting the stage, the digital world and the classroom through one recognisable visual concept.\n\nUltimately, it all comes down to one question:\n\nCan you still tame your Datamonster?"
       }
     ],
     "more": [
@@ -145,7 +145,7 @@ window.PROJECTS = [
     ],
     "cover": {
       "src": "images/covers/datamonster.gif",
-      "ratio": "429:540",
+      "ratio": "480:600",
       "alt": "Mijn lieve Datamonster"
     },
     "collaborators": [
@@ -169,8 +169,12 @@ window.PROJECTS = [
         "Stephan Keizer"
       ],
       [
+        "Featuring",
+        "Victoria Koblenko + Rudy van Belkom"
+      ],
+      [
         "Photography",
-        "Mike Buiseveld + Justina Nekrašaitė"
+        "Mike Muizebelt + Justina Nekrašaitė"
       ],
       [
         "Print",
@@ -1587,7 +1591,7 @@ window.PROJECTS = [
     "title": "Out of Office",
     "client": "KesselsKramer",
     "categories": [
-      "campaigns",
+      "branding",
       "pocket"
     ],
     "discipline": "Activism, digital communication",

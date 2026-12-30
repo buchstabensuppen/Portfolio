@@ -51,3 +51,6 @@ citizenM: screen recordings are self-hosted muted mp4 (1600 px wide, crf 23, no 
 
 ## Header height (23.12.2026)
 All case pages share one header image height: `--hh` on `main.cs-page` = `min(72vh, 720px)` on desktop, `95vw` on mobile (<= 760px). The first block of every case is cut to this height (object-fit: cover, centered). The citizenM header (lips on black) uses the same height. No case may set its own header height.
+
+## Social posts (29.12.2026)
+Every social post mockup on the site uses the 4:5 format for its media (video or image): the post mockups in cases and the post cards in the Datamonster scrollytelling. Icons under a post are always the standard set: heart, comment bubble, paper plane. No other post ratio (1:1, 16:9, 9:16) is used inside a post mockup.

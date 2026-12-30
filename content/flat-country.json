@@ -1,44 +1,44 @@
 {
-  "slug": "flat-country",
-  "curious": [
-    "favourites",
-    "small",
-    "unusual",
-    "heart",
-    "behind"
+ "slug": "flat-country",
+ "curious": [
+  "favourites",
+  "small",
+  "unusual",
+  "heart",
+  "behind"
+ ],
+ "title": "Greetings from a flat country",
+ "client": "Self-initiated",
+ "categories": [
+  "branding",
+  "pocket"
+ ],
+ "discipline": "Personal project, photography",
+ "cover": {
+  "src": "images/covers/flat-country.jpg",
+  "ratio": "491:565",
+  "alt": "Greetings from a flat country"
+ },
+ "collaborators": [
+  "Photography"
+ ],
+ "credits": [
+  [
+   "Art direction",
+   "Stephanie Lüscher"
   ],
-  "title": "Greetings from a flat country",
-  "client": "Self-initiated",
-  "categories": [
-    "campaigns",
-    "pocket"
+  [
+   "Photography",
+   "Pim Top"
   ],
-  "discipline": "Personal project, photography",
-  "cover": {
-    "src": "images/covers/flat-country.jpg",
-    "ratio": "491:565",
-    "alt": "Greetings from a flat country"
-  },
-  "collaborators": [
-    "Photography"
-  ],
-  "credits": [
-    [
-      "Art direction",
-      "Stephanie Lüscher"
-    ],
-    [
-      "Photography",
-      "Pim Top"
-    ],
-    [
-      "Press",
-      "It’s Nice That"
-    ]
-  ],
-  "experience": "flat-country",
-  "challenge": "How to give flatland some peaks?",
-  "more": [
-    "images/flat-country/fc-bitter-front.jpg"
+  [
+   "Press",
+   "It’s Nice That"
   ]
+ ],
+ "experience": "flat-country",
+ "challenge": "How to give flatland some peaks?",
+ "more": [
+  "images/flat-country/fc-bitter-front.jpg"
+ ]
 }

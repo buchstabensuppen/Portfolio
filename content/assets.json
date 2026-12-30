@@ -675,86 +675,92 @@
  ],
  "dm-box": [
   "dm-box.jpg",
-  2000,
-  1334,
+  1600,
+  1067,
   null
  ],
  "dm-boxopen": [
   "dm-boxopen.jpg",
-  2000,
-  1334,
+  1600,
+  1067,
   null
  ],
  "dm-boxcontent": [
   "dm-boxcontent.jpg",
-  2000,
-  1334,
+  1600,
+  1067,
   null
  ],
  "dm-flat": [
   "dm-flat.jpg",
-  2000,
-  1334,
+  1600,
+  1067,
   null
  ],
  "dm-eyes1": [
   "dm-eyes1.jpg",
-  2000,
-  1334,
+  1600,
+  1067,
   null
  ],
  "dm-eyes2": [
   "dm-eyes2.jpg",
-  2000,
-  1334,
+  1600,
+  1067,
   null
  ],
  "dm-kid1": [
   "dm-kid1.jpg",
-  2000,
-  1334,
+  1600,
+  1067,
   null
  ],
  "dm-kid2": [
   "dm-kid2.jpg",
-  2000,
-  1334,
+  1600,
+  1067,
   null
  ],
  "dm-cards": [
   "dm-cards.jpg",
-  2000,
-  1334,
+  1600,
+  1067,
   null
  ],
  "dm-boxback": [
   "dm-boxback.jpg",
-  2000,
-  1334,
+  1600,
+  1067,
   null
  ],
  "dm-th4": [
   "dm-th4.jpg",
-  2000,
-  1333,
+  1600,
+  1066,
   null
  ],
  "dm-th1": [
   "dm-th1.jpg",
-  2000,
-  1333,
+  1600,
+  1066,
   null
  ],
  "dm-th5": [
   "dm-th5.jpg",
-  2000,
-  1333,
+  1600,
+  1066,
   null
  ],
  "dm-th2": [
   "dm-th2.jpg",
-  2000,
-  1333,
+  1600,
+  1066,
+  null
+ ],
+ "dm-th6": [
+  "dm-th6.jpg",
+  1600,
+  1066,
   null
  ]
 }

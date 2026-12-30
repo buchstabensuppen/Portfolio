@@ -355,7 +355,7 @@ function nameEl(){return document.querySelector('.head-name [data-site="name"]')
 function cap(s){s=(s||"").trim();return s?s.charAt(0).toUpperCase()+s.slice(1):""}
 function roleOf(p){var c=(p.credits||[]).filter(function(r){return /stephanie/i.test(r[1])})[0];
   if(c)return cap(c[0]);
-  var cat=(p.categories||[])[0];return cat==="branding"?"Branding":cat==="campaigns"?"Campaign":""}
+  var cat=(p.categories||[])[0];return cat==="branding"?"Design":cat==="campaigns"?"Campaign":""}
 function clear(){clearTimeout(closeT);tok++;blades.forEach(function(b){try{b.getAnimations().forEach(function(a){a.cancel()})}catch(e){}});if(kx){kx.remove();kx=null}blades=[];document.body.classList.remove("kx-on");cur=""}
 function open(texts,key){
   var n=nameEl();if(!n||document.body.classList.contains("xh-on")||document.body.dataset.route==="fan")return;
